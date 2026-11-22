@@ -459,6 +459,11 @@ a { color: inherit; text-decoration: none; }
   .series-body { padding: 0 24px 8vh; }
 }
 
+/* One full-screen card on its own page (Austria & Hungary). */
+.series--single,
+.series--single.series { grid-template-columns: 1fr; grid-template-rows: 1fr; }
+.series--single .series-body { max-width: 640px; }
+
 /* ============ GALLERY PAGE ============ */
 html.gallery-page,
 html.gallery-page body {

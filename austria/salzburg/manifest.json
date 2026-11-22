@@ -1,0 +1,137 @@
+{
+  "cover": null,
+  "frames": [
+    {
+      "thumb": "thumbs/dsc01011.jpg",
+      "full": "DSC01011.JPG",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc01011.md.jpg",
+      "md_w": 1200,
+      "shot": "1/100s \u00b7 f/4.5 \u00b7 ISO 4000 \u00b7 83mm",
+      "title": "Hooded figure in Mirabell Gardens below a misty Hohensalzburg Fortress"
+    },
+    {
+      "thumb": "thumbs/dsc01012.jpg",
+      "full": "DSC01012.JPG",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc01012.md.jpg",
+      "md_w": 1200,
+      "shot": "1/125s \u00b7 f/4.5 \u00b7 ISO 8000 \u00b7 107mm",
+      "title": "Baroque statue group in Mirabell Gardens, the fortress fading into mist"
+    },
+    {
+      "thumb": "thumbs/dsc01015.jpg",
+      "full": "DSC01015.JPG",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc01015.md.jpg",
+      "md_w": 1200,
+      "shot": "1/125s \u00b7 f/5.6 \u00b7 ISO 12800 \u00b7 180mm",
+      "title": "Lanterns glowing in drizzle below a mist-veiled Hohensalzburg Fortress"
+    },
+    {
+      "thumb": "thumbs/dsc01020.jpg",
+      "full": "DSC01020.JPG",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc01020.md.jpg",
+      "md_w": 1200,
+      "shot": "1/20s \u00b7 f/5.6 \u00b7 ISO 10000 \u00b7 47mm",
+      "title": "Figure on a garden bench beneath an autumn-red ivy wall"
+    },
+    {
+      "thumb": "thumbs/dsc01034.jpg",
+      "full": "DSC01034.JPG",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1077,
+      "md": "thumbs/dsc01034.md.jpg",
+      "md_w": 800,
+      "shot": "1/100s \u00b7 f/4.5 \u00b7 ISO 250 \u00b7 92mm",
+      "title": "Fallen red and yellow maple leaves on wet grass"
+    },
+    {
+      "thumb": "thumbs/dsc01302.jpg",
+      "full": "DSC01302.JPG",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc01302.md.jpg",
+      "md_w": 1200,
+      "shot": "1/60s \u00b7 f/4 \u00b7 ISO 200 \u00b7 45mm",
+      "title": "Hohensalzburg Fortress above the Salzach and old town, snowy peaks behind"
+    },
+    {
+      "thumb": "thumbs/dsc01305.jpg",
+      "full": "DSC01305.JPG",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc01305.md.jpg",
+      "md_w": 1200,
+      "shot": "1/80s \u00b7 f/4.5 \u00b7 ISO 400 \u00b7 80mm",
+      "title": "Hohensalzburg Fortress and Nonnberg Abbey's red tower under brooding cloud"
+    },
+    {
+      "thumb": "thumbs/dsc01312.jpg",
+      "full": "DSC01312.JPG",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1077,
+      "md": "thumbs/dsc01312.md.jpg",
+      "md_w": 800,
+      "shot": "1/80s \u00b7 f/4 \u00b7 ISO 2500 \u00b7 76mm",
+      "title": "Rust-red treetops and snow-dusted peaks under a pink dusk sky"
+    },
+    {
+      "thumb": "thumbs/dsc01314.jpg",
+      "full": "DSC01314.JPG",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1077,
+      "md": "thumbs/dsc01314.md.jpg",
+      "md_w": 800,
+      "shot": "1/80s \u00b7 f/5.6 \u00b7 ISO 12800 \u00b7 200mm",
+      "title": "Trolleybuses and traffic crossing an arched bridge over the Salzach"
+    },
+    {
+      "thumb": "thumbs/dsc01317.jpg",
+      "full": "DSC01317.JPG",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1077,
+      "md": "thumbs/dsc01317.md.jpg",
+      "md_w": 800,
+      "shot": "1/80s \u00b7 f/4 \u00b7 ISO 5000 \u00b7 66mm",
+      "title": "Hohensalzburg Fortress above the first lamp-lit streets of evening"
+    },
+    {
+      "thumb": "thumbs/dsc01322.jpg",
+      "full": "DSC01322.JPG",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1077,
+      "md": "thumbs/dsc01322.md.jpg",
+      "md_w": 800,
+      "shot": "1/80s \u00b7 f/4.5 \u00b7 ISO 10000 \u00b7 78mm",
+      "title": "Hohensalzburg Fortress under violet cloud, streets glowing below at dusk"
+    }
+  ]
+}

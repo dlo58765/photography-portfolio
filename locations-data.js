@@ -26,3 +26,14 @@ const ICELAND_LOCATIONS_DATA = {
     "Fjaðrárgljúfur":    { lat: 63.7708, lng: -18.1719, name: "Fjaðrárgljúfur",  number: "10" },
     "Vík":               { lat: 63.4194, lng: -19.0064, name: "Vík",             number: "11" }
 };
+
+// 奧地利・匈牙利地點坐標數據 — key 對應 austria/<slug>/ 資料夾名稱
+const AUSTRIA_LOCATIONS_DATA = {
+    "vienna":       { lat: 48.2085, lng: 16.3731, name: "Vienna",                number: "01" },
+    "schonbrunn":   { lat: 48.1845, lng: 16.3122, name: "Schönbrunn",            number: "02" },
+    "salzburg":     { lat: 47.7981, lng: 13.0465, name: "Salzburg",              number: "03" },
+    "konigssee":    { lat: 47.5650, lng: 12.9780, name: "Königssee",             number: "04" },
+    "hallstatt":    { lat: 47.5622, lng: 13.6493, name: "Hallstatt",             number: "05" },
+    "rathausplatz": { lat: 48.2104, lng: 16.3588, name: "Rathausplatz, Vienna",  number: "06" },
+    "budapest":     { lat: 47.5072, lng: 19.0458, name: "Budapest",              number: "07" }
+};

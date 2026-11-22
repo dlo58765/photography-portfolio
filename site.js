@@ -1,4 +1,4 @@
-// Shared by index.html, norway.html and iceland.html:
+// Shared by index.html, norway.html, iceland.html and austria.html:
 // split-text headings and the custom cursor.
 (() => {
   // ===== Split-text animation for display headings =====

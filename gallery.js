@@ -1,4 +1,4 @@
-// Chapter gallery shared by norway.html and iceland.html.
+// Chapter gallery shared by norway.html, iceland.html and austria.html.
 // Each page sets window.GALLERY = { folder, manifests, chapters } before
 // loading this file. `manifests` is the object make_thumbs.py inlines
 // between the MANIFEST_BEGIN / MANIFEST_END markers.

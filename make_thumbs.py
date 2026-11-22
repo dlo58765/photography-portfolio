@@ -77,13 +77,14 @@ except ImportError:
     HEIC_OK = False
 
 ROOT = Path(__file__).parent
-SOURCE_DIRS = ["Norway", "Iceland"]
+SOURCE_DIRS = ["Norway", "Iceland", "austria"]
 
 # Which HTML files should have their inline manifest block rewritten,
 # and which folder each one pulls from.
 INLINE_TARGETS = {
     "norway.html":  ("Norway",  "NORWAY_MANIFESTS"),
     "iceland.html": ("Iceland", "ICELAND_MANIFESTS"),
+    "austria.html": ("austria", "AUSTRIA_MANIFESTS"),
 }
 
 # Accepted source extensions (case-insensitive). Everything else is ignored.
@@ -376,7 +377,7 @@ def process_folder(folder: Path, label: str) -> tuple[int, int, dict | None]:
     prune_stale_thumbs(thumb_dir, srcs)
 
     # Only chapter folders (those with actual frames) get a manifest.
-    # The series root — Norway/, Iceland/ — usually holds only cover.jpg;
+    # The series root — Norway/, Iceland/, austria/ — usually holds only cover.jpg;
     # writing a manifest there would be misleading.
     manifest = None
     if frames:
