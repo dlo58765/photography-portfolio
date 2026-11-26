@@ -14,18 +14,6 @@
       "title": "Red city bus between ornate fa\u00e7ades and autumn trees at dusk"
     },
     {
-      "thumb": "thumbs/dsc00424.jpg",
-      "full": "DSC00424.JPG",
-      "w": 1600,
-      "h": 1066,
-      "shape": "wide",
-      "full_w": 1616,
-      "md": "thumbs/dsc00424.md.jpg",
-      "md_w": 1200,
-      "shot": "1/30s \u00b7 f/2.8 \u00b7 ISO 2500 \u00b7 28mm",
-      "title": "Equestrian statue silhouetted before the floodlit Neue Burg at night"
-    },
-    {
       "thumb": "thumbs/dsc00470.jpg",
       "full": "DSC00470.JPG",
       "w": 1066,
@@ -36,6 +24,18 @@
       "md_w": 800,
       "shot": "1/125s \u00b7 f/2.8 \u00b7 ISO 12800 \u00b7 28mm",
       "title": "St. Stephen's Cathedral glowing red above a crowded Christmas market"
+    },
+    {
+      "thumb": "thumbs/dsc00470_1_mntt6601.jpg",
+      "full": "DSC00470_1_MNTT6601.jpg",
+      "w": 1600,
+      "h": 1202,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc00470_1_mntt6601.md.jpg",
+      "md_w": 1200,
+      "shot": "1/33s \u00b7 f/1.5 \u00b7 ISO 1250 \u00b7 23mm",
+      "title": "Vienna State Opera glowing gold on the Ring at night"
     },
     {
       "thumb": "thumbs/dsc00497.jpg",
@@ -60,18 +60,6 @@
       "md_w": 800,
       "shot": "1/160s \u00b7 f/4.5 \u00b7 ISO 100 \u00b7 24mm",
       "title": "Fir branches framing Karlskirche's dome and carved column"
-    },
-    {
-      "thumb": "thumbs/dsc00503.jpg",
-      "full": "DSC00503.JPG",
-      "w": 1066,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1077,
-      "md": "thumbs/dsc00503.md.jpg",
-      "md_w": 800,
-      "shot": "1/50s \u00b7 f/10 \u00b7 ISO 100 \u00b7 24mm",
-      "title": "Karlskirche's columned portico rising above a young fir tree"
     },
     {
       "thumb": "thumbs/dsc00514.jpg",
@@ -108,18 +96,6 @@
       "md_w": 800,
       "shot": "1/30s \u00b7 f/1.8 \u00b7 ISO 100 \u00b7 24mm",
       "title": "Side altar painting framed by pink marble columns and pews"
-    },
-    {
-      "thumb": "thumbs/dsc00552.jpg",
-      "full": "DSC00552.JPG",
-      "w": 1600,
-      "h": 1066,
-      "shape": "wide",
-      "full_w": 1616,
-      "md": "thumbs/dsc00552.md.jpg",
-      "md_w": 1200,
-      "shot": "1/30s \u00b7 f/1.8 \u00b7 ISO 100 \u00b7 24mm",
-      "title": "Gilded sunburst altar and ornate pulpit in Karlskirche's nave"
     },
     {
       "thumb": "thumbs/dsc00572.jpg",
@@ -194,6 +170,18 @@
       "title": "St. Stephen's Gothic nave leading to the distant high altar"
     },
     {
+      "thumb": "thumbs/dsc00615.jpg",
+      "full": "DSC00615.JPG",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1077,
+      "md": "thumbs/dsc00615.md.jpg",
+      "md_w": 800,
+      "shot": "1/30s \u00b7 f/1.4 \u00b7 ISO 640 \u00b7 24mm",
+      "title": "St. Stephen's great organ beneath star-ribbed Gothic vaults"
+    },
+    {
       "thumb": "thumbs/dsc00619.jpg",
       "full": "DSC00619.JPG",
       "w": 1066,
@@ -204,6 +192,18 @@
       "md_w": 800,
       "shot": "1/6s \u00b7 f/3.2 \u00b7 ISO 640 \u00b7 24mm",
       "title": "Ribbed vaults and checkerboard floor inside St. Stephen's Cathedral"
+    },
+    {
+      "thumb": "thumbs/dsc00623.jpg",
+      "full": "DSC00623.JPG",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc00623.md.jpg",
+      "md_w": 1200,
+      "shot": "1/50s \u00b7 f/2.5 \u00b7 ISO 100 \u00b7 24mm",
+      "title": "Fiaker horses in tartan bonnets waiting on rain-wet cobbles"
     },
     {
       "thumb": "thumbs/dsc00630.jpg",
@@ -228,30 +228,6 @@
       "md_w": 1200,
       "shot": "1/13s \u00b7 f/4 \u00b7 ISO 100 \u00b7 24mm",
       "title": "Hands cutting into a golden Wiener schnitzel beside potato salad"
-    },
-    {
-      "thumb": "thumbs/dsc00634.jpg",
-      "full": "DSC00634.JPG",
-      "w": 1600,
-      "h": 1066,
-      "shape": "wide",
-      "full_w": 1616,
-      "md": "thumbs/dsc00634.md.jpg",
-      "md_w": 1200,
-      "shot": "1/10s \u00b7 f/4 \u00b7 ISO 100 \u00b7 24mm",
-      "title": "Potato salad with greens beside a plate-sized schnitzel and lemon"
-    },
-    {
-      "thumb": "thumbs/dsc00635.jpg",
-      "full": "DSC00635.JPG",
-      "w": 1066,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1077,
-      "md": "thumbs/dsc00635.md.jpg",
-      "md_w": 800,
-      "shot": "1/30s \u00b7 f/2 \u00b7 ISO 100 \u00b7 24mm",
-      "title": "Blanketed carriage horses waiting beside St. Stephen's Gothic walls"
     },
     {
       "thumb": "thumbs/dsc00644.jpg",
@@ -324,6 +300,18 @@
       "md_w": 1200,
       "shot": "1/30s \u00b7 f/1.4 \u00b7 ISO 125 \u00b7 24mm",
       "title": "Hofburg's domed St. Michael's Wing lit up at blue hour"
+    },
+    {
+      "thumb": "thumbs/dsc00677.jpg",
+      "full": "DSC00677.JPG",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc00677.md.jpg",
+      "md_w": 1200,
+      "shot": "1/10s \u00b7 f/2.5 \u00b7 ISO 800 \u00b7 24mm",
+      "title": "The Neue Burg's floodlit curve reflected on rain-wet Heldenplatz"
     }
   ]
 }

@@ -14,18 +14,6 @@
       "title": "White church tower above a busy street, seen from high above"
     },
     {
-      "thumb": "thumbs/dsc01635.jpg",
-      "full": "DSC01635.JPG",
-      "w": 1600,
-      "h": 1066,
-      "shape": "wide",
-      "full_w": 1616,
-      "md": "thumbs/dsc01635.md.jpg",
-      "md_w": 1200,
-      "shot": "1/125s \u00b7 f/6.3 \u00b7 ISO 400 \u00b7 127mm",
-      "title": "Silhouetted photographer at a high window over grey rooftops"
-    },
-    {
       "thumb": "thumbs/dsc01639.jpg",
       "full": "DSC01639.JPG",
       "w": 1600,
@@ -60,6 +48,18 @@
       "md_w": 800,
       "shot": "1/10s \u00b7 f/18 \u00b7 ISO 2000 \u00b7 115mm",
       "title": "Knitted gnome charms on a windowsill above the city street"
+    },
+    {
+      "thumb": "thumbs/dsc01669_1_img_2588.jpg",
+      "full": "DSC01669_1_IMG_2588.jpg",
+      "w": 1200,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1212,
+      "md": "thumbs/dsc01669_1_img_2588.md.jpg",
+      "md_w": 900,
+      "shot": "1/50s \u00b7 f/2.8 \u00b7 ISO 250 \u00b7 77mm",
+      "title": "St. Stephen's spire above Vienna's rooftops as the sunset clouds turn gold"
     },
     {
       "thumb": "thumbs/dsc01674.jpg",
@@ -132,6 +132,18 @@
       "md_w": 1200,
       "shot": "1/50s \u00b7 f/3.5 \u00b7 ISO 400 \u00b7 49mm",
       "title": "Pink bauble crowning a stall of hand-painted ornaments"
+    },
+    {
+      "thumb": "thumbs/dsc01702.jpg",
+      "full": "DSC01702.JPG",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc01702.md.jpg",
+      "md_w": 1200,
+      "shot": "1/50s \u00b7 f/3.2 \u00b7 ISO 1600 \u00b7 43mm",
+      "title": "The lit Rathaus rising behind the Christkindlmarkt carousel"
     },
     {
       "thumb": "thumbs/dsc01704.jpg",
@@ -314,30 +326,6 @@
       "title": "Chandelier lights beside the sculpted baroque plague column"
     },
     {
-      "thumb": "thumbs/dsc01816.jpg",
-      "full": "DSC01816.JPG",
-      "w": 1066,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1077,
-      "md": "thumbs/dsc01816.md.jpg",
-      "md_w": 800,
-      "shot": "1/100s \u00b7 f/8 \u00b7 ISO 5000 \u00b7 136mm",
-      "title": "Figure before a star-topped Christmas tree in a dark square"
-    },
-    {
-      "thumb": "thumbs/dsc01818.jpg",
-      "full": "DSC01818.JPG",
-      "w": 1066,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1077,
-      "md": "thumbs/dsc01818.md.jpg",
-      "md_w": 800,
-      "shot": "1/40s \u00b7 f/3.2 \u00b7 ISO 8000 \u00b7 31mm",
-      "title": "St. Stephen's Cathedral glowing above a small Christmas market"
-    },
-    {
       "thumb": "thumbs/dsc01820.jpg",
       "full": "DSC01820.JPG",
       "w": 1600,
@@ -348,6 +336,66 @@
       "md_w": 1200,
       "shot": "1/60s \u00b7 f/5.6 \u00b7 ISO 12800 \u00b7 200mm",
       "title": "Red spiral light banners and a glowing orb over shoppers"
+    },
+    {
+      "thumb": "thumbs/dsc01821.jpg",
+      "full": "DSC01821.JPG",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1077,
+      "md": "thumbs/dsc01821.md.jpg",
+      "md_w": 800,
+      "shot": "1/30s \u00b7 f/2.8 \u00b7 ISO 6400 \u00b7 28mm",
+      "title": "St. Stephen's Cathedral glowing above the market stalls at its foot"
+    },
+    {
+      "thumb": "thumbs/dsc01850.jpg",
+      "full": "DSC01850.JPG",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc01850.md.jpg",
+      "md_w": 1200,
+      "shot": "1/500s \u00b7 f/8 \u00b7 ISO 100 \u00b7 107mm",
+      "title": "Sculpted eagle before the green Michaeler dome of the Hofburg"
+    },
+    {
+      "thumb": "thumbs/dsc01850_1_licy9222.jpg",
+      "full": "DSC01850_1_LICY9222.jpg",
+      "w": 1200,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1212,
+      "md": "thumbs/dsc01850_1_licy9222.md.jpg",
+      "md_w": 900,
+      "shot": "1/20s \u00b7 f/2 \u00b7 ISO 2000 \u00b7 14mm",
+      "title": "Caf\u00e9 tables beneath the Kunsthistorisches Museum's cupola, seen from the gallery"
+    },
+    {
+      "thumb": "thumbs/dsc01850_2_rmdz2511.jpg",
+      "full": "DSC01850_2_RMDZ2511.jpg",
+      "w": 1200,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1212,
+      "md": "thumbs/dsc01850_2_rmdz2511.md.jpg",
+      "md_w": 900,
+      "shot": "1/20s \u00b7 f/2 \u00b7 ISO 1000 \u00b7 14mm",
+      "title": "Gilded cupola of the Kunsthistorisches Museum, seen from below"
+    },
+    {
+      "thumb": "thumbs/dsc01902.jpg",
+      "full": "DSC01902.JPG",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1077,
+      "md": "thumbs/dsc01902.md.jpg",
+      "md_w": 800,
+      "shot": "1/60s \u00b7 f/3.5 \u00b7 ISO 6400 \u00b7 53mm",
+      "title": "Klimt-painted panels and marble arches above the Kunsthistorisches Museum's grand staircase"
     },
     {
       "thumb": "thumbs/dsc01931.jpg",
@@ -362,6 +410,18 @@
       "title": "Figure looking up at a caf\u00e9 fa\u00e7ade wrapped in festive lights"
     },
     {
+      "thumb": "thumbs/dsc01942.jpg",
+      "full": "DSC01942.JPG",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc01942.md.jpg",
+      "md_w": 1200,
+      "shot": "1/3s \u00b7 f/13 \u00b7 ISO 1600 \u00b7 24mm",
+      "title": "Tree strung with golden lights in an inner-city square at night"
+    },
+    {
       "thumb": "thumbs/dsc01945.jpg",
       "full": "DSC01945.JPG",
       "w": 1600,
@@ -372,18 +432,6 @@
       "md_w": 1200,
       "shot": "1/30s \u00b7 f/10 \u00b7 ISO 6400 \u00b7 24mm",
       "title": "Bauble-ringed roulette wheel on the Casino Wien fa\u00e7ade"
-    },
-    {
-      "thumb": "thumbs/dsc01949.jpg",
-      "full": "DSC01949.JPG",
-      "w": 1066,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1077,
-      "md": "thumbs/dsc01949.md.jpg",
-      "md_w": 800,
-      "shot": "1/30s \u00b7 f/10 \u00b7 ISO 500 \u00b7 24mm",
-      "title": "Shop window packed with hundreds of small plush teddy bears"
     },
     {
       "thumb": "thumbs/dsc01950.jpg",
@@ -420,6 +468,30 @@
       "md_w": 1200,
       "shot": "1/30s \u00b7 f/2 \u00b7 ISO 100 \u00b7 24mm",
       "title": "Chandelier lights over the Graben and a crowded caf\u00e9 terrace"
+    },
+    {
+      "thumb": "thumbs/dsc01985.jpg",
+      "full": "DSC01985.JPG",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1077,
+      "md": "thumbs/dsc01985.md.jpg",
+      "md_w": 800,
+      "shot": "1/13s \u00b7 f/8 \u00b7 ISO 1600 \u00b7 24mm",
+      "title": "Baroque Plague Column on the Graben, floodlit beneath the Christmas lights"
+    },
+    {
+      "thumb": "thumbs/dsc01994.jpg",
+      "full": "DSC01994.JPG",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1077,
+      "md": "thumbs/dsc01994.md.jpg",
+      "md_w": 800,
+      "shot": "1/60s \u00b7 f/2.8 \u00b7 ISO 1250 \u00b7 24mm",
+      "title": "Floodlit Peterskirche framed at the end of a narrow lane"
     }
   ]
 }

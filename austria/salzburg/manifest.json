@@ -2,16 +2,16 @@
   "cover": null,
   "frames": [
     {
-      "thumb": "thumbs/dsc01011.jpg",
-      "full": "DSC01011.JPG",
-      "w": 1600,
-      "h": 1066,
-      "shape": "wide",
-      "full_w": 1616,
-      "md": "thumbs/dsc01011.md.jpg",
-      "md_w": 1200,
-      "shot": "1/100s \u00b7 f/4.5 \u00b7 ISO 4000 \u00b7 83mm",
-      "title": "Hooded figure in Mirabell Gardens below a misty Hohensalzburg Fortress"
+      "thumb": "thumbs/dsc01004.jpg",
+      "full": "DSC01004.JPG",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1077,
+      "md": "thumbs/dsc01004.md.jpg",
+      "md_w": 800,
+      "shot": "1/13s \u00b7 f/10 \u00b7 ISO 4000 \u00b7 173mm",
+      "title": "Salzburg Cathedral's dome framed by Mirabell's statues, the fortress faint in the mist above"
     },
     {
       "thumb": "thumbs/dsc01012.jpg",
@@ -38,6 +38,18 @@
       "title": "Lanterns glowing in drizzle below a mist-veiled Hohensalzburg Fortress"
     },
     {
+      "thumb": "thumbs/dsc01019.jpg",
+      "full": "DSC01019.JPG",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc01019.md.jpg",
+      "md_w": 1200,
+      "shot": "1/50s \u00b7 f/4.5 \u00b7 ISO 12800 \u00b7 67mm",
+      "title": "A blazing orange tree beside Mirabell Palace on a grey November evening"
+    },
+    {
       "thumb": "thumbs/dsc01020.jpg",
       "full": "DSC01020.JPG",
       "w": 1600,
@@ -50,6 +62,18 @@
       "title": "Figure on a garden bench beneath an autumn-red ivy wall"
     },
     {
+      "thumb": "thumbs/dsc01020_1_jdyu0213.jpg",
+      "full": "DSC01020_1_JDYU0213.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc01020_1_jdyu0213.md.jpg",
+      "md_w": 1200,
+      "shot": "1/20s \u00b7 f/2.2 \u00b7 ISO 800 \u00b7 139mm",
+      "title": "Mirabell Gardens at blue hour, Hohensalzburg Fortress lit above the old town"
+    },
+    {
       "thumb": "thumbs/dsc01034.jpg",
       "full": "DSC01034.JPG",
       "w": 1066,
@@ -60,6 +84,18 @@
       "md_w": 800,
       "shot": "1/100s \u00b7 f/4.5 \u00b7 ISO 250 \u00b7 92mm",
       "title": "Fallen red and yellow maple leaves on wet grass"
+    },
+    {
+      "thumb": "thumbs/dsc01299.jpg",
+      "full": "DSC01299.JPG",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc01299.md.jpg",
+      "md_w": 1200,
+      "shot": "1/20s \u00b7 f/13 \u00b7 ISO 320 \u00b7 107mm",
+      "title": "Hohensalzburg Fortress above autumn trees, snow-dusted mountains in the cloud behind"
     },
     {
       "thumb": "thumbs/dsc01302.jpg",
@@ -86,6 +122,18 @@
       "title": "Hohensalzburg Fortress and Nonnberg Abbey's red tower under brooding cloud"
     },
     {
+      "thumb": "thumbs/dsc01305_1_spxf4428.jpg",
+      "full": "DSC01305_1_SPXF4428.jpg",
+      "w": 1600,
+      "h": 1202,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc01305_1_spxf4428.md.jpg",
+      "md_w": 1200,
+      "shot": "1/100s \u00b7 f/1.5 \u00b7 ISO 250 \u00b7 47mm",
+      "title": "Snow-capped Untersberg rising beyond Salzburg's rooftops at dusk"
+    },
+    {
       "thumb": "thumbs/dsc01312.jpg",
       "full": "DSC01312.JPG",
       "w": 1066,
@@ -110,18 +158,6 @@
       "title": "Trolleybuses and traffic crossing an arched bridge over the Salzach"
     },
     {
-      "thumb": "thumbs/dsc01317.jpg",
-      "full": "DSC01317.JPG",
-      "w": 1066,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1077,
-      "md": "thumbs/dsc01317.md.jpg",
-      "md_w": 800,
-      "shot": "1/80s \u00b7 f/4 \u00b7 ISO 5000 \u00b7 66mm",
-      "title": "Hohensalzburg Fortress above the first lamp-lit streets of evening"
-    },
-    {
       "thumb": "thumbs/dsc01322.jpg",
       "full": "DSC01322.JPG",
       "w": 1066,
@@ -132,6 +168,30 @@
       "md_w": 800,
       "shot": "1/80s \u00b7 f/4.5 \u00b7 ISO 10000 \u00b7 78mm",
       "title": "Hohensalzburg Fortress under violet cloud, streets glowing below at dusk"
+    },
+    {
+      "thumb": "thumbs/dsc01322_1_img_2090.jpg",
+      "full": "DSC01322_1_IMG_2090.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc01322_1_img_2090.md.jpg",
+      "md_w": 1200,
+      "shot": "1/40s \u00b7 f/1.8 \u00b7 ISO 400 \u00b7 48mm",
+      "title": "Hohensalzburg Fortress above the lamp-lit old town under a golden sunset"
+    },
+    {
+      "thumb": "thumbs/dsc01322_2_img_2095.jpg",
+      "full": "DSC01322_2_IMG_2095.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc01322_2_img_2095.md.jpg",
+      "md_w": 1200,
+      "shot": "1/30s \u00b7 f/1.8 \u00b7 ISO 1250 \u00b7 24mm",
+      "title": "Salzburg's old town glowing amber beneath the last blue of evening"
     }
   ]
 }
