@@ -926,13 +926,14 @@ html.gallery-page body::before {
   background: var(--accent);
 }
 
-/* 6-col track so we can express 3+3 (two portraits), 6 (full-bleed wide),
- * 2+2+2 (triptych), or 3+3 (square pair). Each tile picks its span + ratio
- * from the shape class emitted by addTile(). */
+/* 6-col track: wides span all 6 (full bleed), portraits and squares pair up
+ * 3+3. Each tile picks its span + ratio from the shape class emitted by
+ * addTile(); layoutGrid() centres a vertical that has no partner. */
 .chapter-grid {
+  --grid-gap: 24px;
   display: grid;
   grid-template-columns: repeat(6, 1fr);
-  gap: 16px;
+  gap: var(--grid-gap);
 }
 .chapter-grid .grid-item {
   grid-column: span 3;         /* default: half-width portrait pair */
@@ -955,6 +956,15 @@ html.gallery-page body::before {
 .chapter-grid .grid-item.shape-wide:nth-of-type(4n) {
   aspect-ratio: 21 / 9;
 }
+/* A vertical with no partner keeps the pair width, centred on its own row,
+ * instead of leaving the other half of the row empty. */
+.chapter-grid .grid-item.t-center {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: calc(50% - var(--grid-gap) / 2);
+}
+/* A square paired with a portrait takes the portrait's crop so both end level. */
+.chapter-grid .grid-item.t-match { aspect-ratio: 4 / 5; }
 
 @media (max-width: 1100px) {
   .chapter { padding: 8vh 0; }
@@ -984,7 +994,12 @@ html.gallery-page body::before {
   .chapters { padding: 2vh 24px; }
   /* Collapse the 6-col rhythm to a single stream on phones; each shape
    * keeps its own aspect so vertical photos still read as vertical. */
-  .chapter-grid { grid-template-columns: 1fr; gap: 12px; }
+  .chapter-grid { grid-template-columns: 1fr; --grid-gap: 12px; }
+  .chapter-grid .grid-item.t-center {
+    grid-column: auto;
+    justify-self: stretch;
+    width: auto;
+  }
   .chapter-grid .grid-item,
   .chapter-grid .grid-item.shape-portrait,
   .chapter-grid .grid-item.shape-square,

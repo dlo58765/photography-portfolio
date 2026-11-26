@@ -220,8 +220,8 @@
     });
 
     const cell = document.createElement('a');
-    // Shape drives the grid layout: portraits stay single-column,
-    // wides span 2 cols, squares span 1 col but taller.
+    // Shape drives the grid layout: wides take a full row, portraits and
+    // squares a half row; layoutGrid() then centres any unpaired one.
     cell.className = `grid-item shape-${rel.shape || 'square'}`;
     cell.href = fullSrc;
     const img = document.createElement('img');
@@ -235,7 +235,9 @@
         img.removeAttribute('srcset');
         img.src = fullSrc;
       } else {
+        const parent = cell.parentNode;
         cell.remove();
+        if (parent) layoutGrid(parent);   // re-pair the tiles around the gap
       }
     };
     img.sizes = rel.shape === 'wide' ? TILE_SIZES.wide : TILE_SIZES.other;
@@ -251,6 +253,32 @@
       openLightbox(chapter.slug, frameIdx);
     });
     grid.appendChild(cell);
+  }
+
+  // ===== Pair up the tiles =====
+  // Wides take a full row and verticals sit two to a row, in shooting order.
+  // A vertical without a partner (alone between two wides, or the odd one
+  // out of a run) would leave half its row empty, so it is centred on its
+  // own row at the same half width instead. In a portrait + square pair the
+  // square takes the portrait's 4:5 crop so both tiles end level.
+  function layoutGrid(grid) {
+    const tiles = Array.from(grid.querySelectorAll('.grid-item:not(.empty)'));
+    tiles.forEach((t) => t.classList.remove('t-center', 't-match'));
+    const isSquare = (t) => t.classList.contains('shape-square');
+    let run = [];
+    const flush = () => {
+      for (let i = 0; i + 1 < run.length; i += 2) {
+        const a = run[i], b = run[i + 1];
+        if (isSquare(a) !== isSquare(b)) (isSquare(a) ? a : b).classList.add('t-match');
+      }
+      if (run.length % 2 === 1) run[run.length - 1].classList.add('t-center');
+      run = [];
+    };
+    tiles.forEach((t) => {
+      if (t.classList.contains('shape-wide')) flush();
+      else run.push(t);
+    });
+    flush();
   }
 
   // ===== Build chapter nav =====
@@ -351,6 +379,7 @@
       addTile(grid, rel, i + 1, chapter);
       total++;
     });
+    layoutGrid(grid);
 
     if (frames.length === 0) {
       const empty = document.createElement('div');
