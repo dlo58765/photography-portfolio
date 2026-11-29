@@ -2,52 +2,88 @@
   "cover": null,
   "frames": [
     {
-      "thumb": "thumbs/01_img_4935.jpg",
-      "full": "01_IMG_4935.jpg",
+      "thumb": "thumbs/01_img_4938.jpg",
+      "full": "01_IMG_4938.jpg",
       "w": 1600,
       "h": 1200,
       "shape": "wide",
       "full_w": 1616,
-      "md": "thumbs/01_img_4935.md.jpg",
+      "md": "thumbs/01_img_4938.md.jpg",
       "md_w": 1200,
-      "shot": "1/33s \u00b7 f/1.8 \u00b7 ISO 800 \u00b7 24mm",
-      "title": "The Oriental Art Center's concert hall before the May Day concert"
+      "shot": "1/25s \u00b7 f/1.8 \u00b7 ISO 640 \u00b7 24mm",
+      "title": "Terraced balconies and organ pipes in the concert hall before Vienna Waltz Night"
     },
     {
-      "thumb": "thumbs/02_img20260503214548.jpg",
-      "full": "02_IMG20260503214548.jpg",
+      "thumb": "thumbs/02_img_4937.jpg",
+      "full": "02_IMG_4937.jpg",
       "w": 1200,
       "h": 1600,
       "shape": "portrait",
       "full_w": 1212,
-      "md": "thumbs/02_img20260503214548.md.jpg",
+      "md": "thumbs/02_img_4937.md.jpg",
+      "md_w": 900,
+      "shot": "1/50s \u00b7 f/2.2 \u00b7 ISO 1000 \u00b7 24mm",
+      "title": "A ticket for Vienna Waltz Night, the May Day concert at the Oriental Art Center"
+    },
+    {
+      "thumb": "thumbs/03_img20260503214548.jpg",
+      "full": "03_IMG20260503214548.jpg",
+      "w": 1200,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1212,
+      "md": "thumbs/03_img20260503214548.md.jpg",
       "md_w": 900,
       "shot": "1/8s \u00b7 f/2 \u00b7 ISO 2000 \u00b7 14mm",
       "title": "Searchlights rising between lit columns in Pudong after the concert"
     },
     {
-      "thumb": "thumbs/03_img_4946.jpg",
-      "full": "03_IMG_4946.jpg",
+      "thumb": "thumbs/04_img_4946.jpg",
+      "full": "04_IMG_4946.jpg",
       "w": 1600,
       "h": 1200,
       "shape": "wide",
       "full_w": 1616,
-      "md": "thumbs/03_img_4946.md.jpg",
+      "md": "thumbs/04_img_4946.md.jpg",
       "md_w": 1200,
       "shot": "1/250s \u00b7 f/1.8 \u00b7 ISO 160 \u00b7 24mm",
       "title": "The Bund and Lujiazui rebuilt in toy bricks in a Nanjing Road shop"
     },
     {
-      "thumb": "thumbs/04_img_4954.jpg",
-      "full": "04_IMG_4954.jpg",
+      "thumb": "thumbs/05_img_4951.jpg",
+      "full": "05_IMG_4951.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/05_img_4951.md.jpg",
+      "md_w": 1200,
+      "shot": "1/149s \u00b7 f/1.8 \u00b7 ISO 64 \u00b7 24mm",
+      "title": "Late-night players at a China Welfare Lottery kiosk on Nanjing Road"
+    },
+    {
+      "thumb": "thumbs/06_img_4954.jpg",
+      "full": "06_IMG_4954.jpg",
       "w": 1200,
       "h": 1600,
       "shape": "portrait",
       "full_w": 1212,
-      "md": "thumbs/04_img_4954.md.jpg",
+      "md": "thumbs/06_img_4954.md.jpg",
       "md_w": 900,
       "shot": "1/192s \u00b7 f/1.8 \u00b7 ISO 80 \u00b7 24mm",
       "title": "A late-night counter of old-Shanghai soft egg cakes on Nanjing Road"
+    },
+    {
+      "thumb": "thumbs/07_img_4961.jpg",
+      "full": "07_IMG_4961.jpg",
+      "w": 1200,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1212,
+      "md": "thumbs/07_img_4961.md.jpg",
+      "md_w": 900,
+      "shot": "1/3484s \u00b7 f/1.8 \u00b7 ISO 100 \u00b7 24mm",
+      "title": "An iced coconut latte from Luckin outside its Nanjing Road store on the last morning"
     }
   ]
 }
