@@ -459,10 +459,21 @@ a { color: inherit; text-decoration: none; }
   .series-body { padding: 0 24px 8vh; }
 }
 
-/* One full-screen card on its own page (Austria & Hungary). */
+/* One full-screen card on its own page (Austria & Hungary, Shanghai). */
 .series--single,
 .series--single.series { grid-template-columns: 1fr; grid-template-rows: 1fr; }
 .series--single .series-body { max-width: 640px; }
+
+/* A cover can carry a vertical version for portrait screens (phones): add
+ * class "has-portrait" and set --cover-portrait to its url in the inline
+ * style. Wide screens keep the landscape background-image. */
+@media (orientation: portrait) {
+  .gallery-hero-bg.has-portrait,
+  .series-bg.has-portrait {
+    background-image: var(--cover-portrait) !important;
+    background-position: center !important;
+  }
+}
 
 /* ============ GALLERY PAGE ============ */
 html.gallery-page,

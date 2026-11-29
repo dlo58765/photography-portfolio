@@ -37,3 +37,12 @@ const AUSTRIA_LOCATIONS_DATA = {
     "rathausplatz": { lat: 48.2104, lng: 16.3588, name: "Rathausplatz, Vienna",  number: "06" },
     "budapest":     { lat: 47.5072, lng: 19.0458, name: "Budapest",              number: "07" }
 };
+
+// 上海地點坐標數據 — key 對應 shanghai/<slug>/ 資料夾名稱
+const SHANGHAI_LOCATIONS_DATA = {
+    "north-bund": { lat: 31.2478, lng: 121.4905, name: "North Bund",                       number: "01" },
+    "the-bund":   { lat: 31.2385, lng: 121.4890, name: "The Bund",                         number: "02" },
+    "jingan":     { lat: 31.2235, lng: 121.4456, name: "Jing’an Temple",                   number: "03" },
+    "yuyuan":     { lat: 31.2272, lng: 121.4921, name: "Yu Garden",                        number: "04" },
+    "encore":     { lat: 31.2249, lng: 121.5370, name: "Shanghai Oriental Art Center",     number: "05" }
+};

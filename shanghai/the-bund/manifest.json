@@ -1,0 +1,149 @@
+{
+  "cover": null,
+  "frames": [
+    {
+      "thumb": "thumbs/01_img_4486.jpg",
+      "full": "01_IMG_4486.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/01_img_4486.md.jpg",
+      "md_w": 1200,
+      "shot": "1/50s \u00b7 f/1.8 \u00b7 ISO 160 \u00b7 24mm",
+      "title": "The May Day queue outside Da Hu Chun, the Nanjing Road shengjian house since 1932"
+    },
+    {
+      "thumb": "thumbs/02_img_4492.jpg",
+      "full": "02_IMG_4492.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/02_img_4492.md.jpg",
+      "md_w": 1200,
+      "shot": "1/396s \u00b7 f/1.8 \u00b7 ISO 100 \u00b7 24mm",
+      "title": "Shrimp wontons in a clear broth, with skewers on the side"
+    },
+    {
+      "thumb": "thumbs/03_img_4504.jpg",
+      "full": "03_IMG_4504.jpg",
+      "w": 1200,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1212,
+      "md": "thumbs/03_img_4504.md.jpg",
+      "md_w": 900,
+      "shot": "1/25s \u00b7 f/1.8 \u00b7 ISO 640 \u00b7 48mm",
+      "title": "The Oriental Pearl Tower above the May Day crowds on the Bund"
+    },
+    {
+      "thumb": "thumbs/04_img_4513.jpg",
+      "full": "04_IMG_4513.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/04_img_4513.md.jpg",
+      "md_w": 1200,
+      "shot": "1/47s \u00b7 f/1.8 \u00b7 ISO 400 \u00b7 45mm",
+      "title": "The Bund's floodlit fa\u00e7ades above the holiday crowd"
+    },
+    {
+      "thumb": "thumbs/05_img_4529.jpg",
+      "full": "05_IMG_4529.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/05_img_4529.md.jpg",
+      "md_w": 1200,
+      "shot": "1/35s \u00b7 f/1.8 \u00b7 ISO 800 \u00b7 28mm",
+      "title": "Lujiazui's lights running across the Huangpu from the Bund"
+    },
+    {
+      "thumb": "thumbs/06_img_4574.jpg",
+      "full": "06_IMG_4574.jpg",
+      "w": 1200,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1212,
+      "md": "thumbs/06_img_4574.md.jpg",
+      "md_w": 900,
+      "shot": "1/50s \u00b7 f/1.8 \u00b7 ISO 50 \u00b7 48mm",
+      "title": "Old Shanghai lanes in black and white, framed on a grey wall"
+    },
+    {
+      "thumb": "thumbs/07_dsc09745.jpg",
+      "full": "07_DSC09745.jpg",
+      "w": 1600,
+      "h": 1069,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/07_dsc09745.md.jpg",
+      "md_w": 1200,
+      "shot": "1/30s \u00b7 f/3.2 \u00b7 ISO 125 \u00b7 28mm",
+      "title": "The Custom House clock tower and its neighbours in the late afternoon"
+    },
+    {
+      "thumb": "thumbs/08_dsc09762.jpg",
+      "full": "08_DSC09762.jpg",
+      "w": 1069,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1080,
+      "md": "thumbs/08_dsc09762.md.jpg",
+      "md_w": 802,
+      "shot": "1/13s \u00b7 f/9 \u00b7 ISO 100 \u00b7 50mm",
+      "title": "The Custom House clock tower lit against a grey evening sky"
+    },
+    {
+      "thumb": "thumbs/09_dsc09787.jpg",
+      "full": "09_DSC09787.jpg",
+      "w": 1600,
+      "h": 1069,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/09_dsc09787.md.jpg",
+      "md_w": 1200,
+      "shot": "1/60s \u00b7 f/4 \u00b7 ISO 500 \u00b7 55mm",
+      "title": "Crowds along the Bund promenade as the lamps come on"
+    },
+    {
+      "thumb": "thumbs/10_dsc09790.jpg",
+      "full": "10_DSC09790.jpg",
+      "w": 1600,
+      "h": 1069,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/10_dsc09790.md.jpg",
+      "md_w": 1200,
+      "shot": "1/160s \u00b7 f/5 \u00b7 ISO 5000 \u00b7 138mm",
+      "title": "A river cruiser full of passengers turning on the Huangpu"
+    },
+    {
+      "thumb": "thumbs/11_dsc09792.jpg",
+      "full": "11_DSC09792.jpg",
+      "w": 1069,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1080,
+      "md": "thumbs/11_dsc09792.md.jpg",
+      "md_w": 802,
+      "shot": "1/60s \u00b7 f/4 \u00b7 ISO 800 \u00b7 57mm",
+      "title": "Shanghai Tower above the Pudong riverfront, 'I \u2665 Shanghai' lit on a tower face"
+    },
+    {
+      "thumb": "thumbs/12_dsc09797.jpg",
+      "full": "12_DSC09797.jpg",
+      "w": 1600,
+      "h": 1069,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/12_dsc09797.md.jpg",
+      "md_w": 1200,
+      "shot": "1/50s \u00b7 f/3.5 \u00b7 ISO 800 \u00b7 46mm",
+      "title": "The domed bank and the Custom House clock tower glowing at blue hour"
+    }
+  ]
+}

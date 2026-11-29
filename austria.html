@@ -38,7 +38,9 @@
 
     <main>
       <section class="gallery-hero">
-        <div class="gallery-hero-bg" style="background-image: url('austria/thumbs/cover.jpg');"></div>
+        <!-- Wide screens: the landscape cover, cropped from near the top and zoomed from the top edge so the Rathaus
+             spire stays in frame. Portrait screens swap in the vertical cover-portrait (see .has-portrait in styles.css). -->
+        <div class="gallery-hero-bg has-portrait" style="background-image: url('austria/thumbs/cover.jpg'); --cover-portrait: url('austria/thumbs/cover-portrait.jpg'); background-position: center 4%; transform-origin: center top;"></div>
         <div class="gallery-hero-overlay"></div>
         <div class="gallery-hero-inner reveal">
           <p class="eyebrow">CHAPTER 03 · ADVENT</p>
@@ -65,10 +67,10 @@
       <nav class="chapter-rail" id="chapter-rail" aria-label="Chapter shortcuts"></nav>
 
       <section class="gallery-footer reveal">
-        <p class="eyebrow">BACK TO THE BEGINNING</p>
-        <h2 class="display-sm">Return to <em>Norway.</em></h2>
-        <a class="btn btn-large" href="norway.html">
-          <span>Read Chapter 01</span>
+        <p class="eyebrow">NEXT CHAPTER</p>
+        <h2 class="display-sm">Onward, to <em>Shanghai.</em></h2>
+        <a class="btn btn-large" href="shanghai.html">
+          <span>Read Chapter 04</span>
           <span class="btn-arrow">→</span>
         </a>
       </section>
@@ -1375,6 +1377,18 @@
                                 "md_w": 1200,
                                 "shot": "1/30s · f/2.8 · ISO 640 · 28mm",
                                 "title": "Crowds beneath the lit Wiener Christkindlmarkt arch and carousel"
+                        },
+                        {
+                                "thumb": "thumbs/dsc01709.jpg",
+                                "full": "DSC01709.JPG",
+                                "w": 1066,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1077,
+                                "md": "thumbs/dsc01709.md.jpg",
+                                "md_w": 800,
+                                "shot": "1/40s · f/3.5 · ISO 800 · 40mm",
+                                "title": "The Rathaus spire above the Wiener Christkindlmarkt arch, the carousel glowing below"
                         },
                         {
                                 "thumb": "thumbs/dsc01713.jpg",

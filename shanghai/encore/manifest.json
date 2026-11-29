@@ -1,0 +1,53 @@
+{
+  "cover": null,
+  "frames": [
+    {
+      "thumb": "thumbs/01_img_4935.jpg",
+      "full": "01_IMG_4935.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/01_img_4935.md.jpg",
+      "md_w": 1200,
+      "shot": "1/33s \u00b7 f/1.8 \u00b7 ISO 800 \u00b7 24mm",
+      "title": "The Oriental Art Center's concert hall before the May Day concert"
+    },
+    {
+      "thumb": "thumbs/02_img20260503214548.jpg",
+      "full": "02_IMG20260503214548.jpg",
+      "w": 1200,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1212,
+      "md": "thumbs/02_img20260503214548.md.jpg",
+      "md_w": 900,
+      "shot": "1/8s \u00b7 f/2 \u00b7 ISO 2000 \u00b7 14mm",
+      "title": "Searchlights rising between lit columns in Pudong after the concert"
+    },
+    {
+      "thumb": "thumbs/03_img_4946.jpg",
+      "full": "03_IMG_4946.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/03_img_4946.md.jpg",
+      "md_w": 1200,
+      "shot": "1/250s \u00b7 f/1.8 \u00b7 ISO 160 \u00b7 24mm",
+      "title": "The Bund and Lujiazui rebuilt in toy bricks in a Nanjing Road shop"
+    },
+    {
+      "thumb": "thumbs/04_img_4954.jpg",
+      "full": "04_IMG_4954.jpg",
+      "w": 1200,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1212,
+      "md": "thumbs/04_img_4954.md.jpg",
+      "md_w": 900,
+      "shot": "1/192s \u00b7 f/1.8 \u00b7 ISO 80 \u00b7 24mm",
+      "title": "A late-night counter of old-Shanghai soft egg cakes on Nanjing Road"
+    }
+  ]
+}

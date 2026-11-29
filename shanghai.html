@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en" class="gallery-page">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shanghai · RexChen Photography</title>
+    <meta name="description" content="Shanghai — a photographic chapter by RexChen. Both banks of the Huangpu lit up at night, gold temple roofs among glass towers, and the lanterns of the Old City over the May Day holiday." />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Shanghai · RexChen Photography" />
+    <meta property="og:description" content="Shanghai — the Huangpu at night, Jing’an Temple and the lanterns of Yu Garden." />
+    <meta property="og:image" content="https://dlo58765.github.io/photography-portfolio/shanghai/thumbs/cover.jpg" />
+    <meta name="theme-color" content="#0a0a0c" />
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230a0a0c'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='38' font-style='italic' fill='%23c8a96b' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Visitor stats: GoatCounter (no cookies; skips localhost) -->
+    <script data-goatcounter="https://dlo58765.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  </head>
+  <body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"><span class="cursor-label">VIEW</span></div>
+
+    <svg class="grain-svg" xmlns="http://www.w3.org/2000/svg">
+      <filter id="grain-filter">
+        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" />
+        <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.35 0" />
+      </filter>
+      <rect width="100%" height="100%" filter="url(#grain-filter)" />
+    </svg>
+
+    <a class="gallery-back" href="index.html#spring">← Back</a>
+    <a class="gallery-map" href="map.html?series=shanghai" title="View locations on map">🗺️ Map</a>
+
+    <main>
+      <section class="gallery-hero">
+        <!-- The hero is a wide strip, so the 3:2 cover is cropped: keep the band from the rooftop flags down to the
+             building bases (crowd below is cut), centre the clock tower on phones, and zoom from the top edge. -->
+        <div class="gallery-hero-bg" style="background-image: url('shanghai/thumbs/cover.jpg'); background-position: 33% 38%; transform-origin: center top;"></div>
+        <div class="gallery-hero-overlay"></div>
+        <div class="gallery-hero-inner reveal">
+          <p class="eyebrow">CHAPTER 04 · MAY DAY</p>
+          <h1 class="display">Shanghai,<br /><em>a river lit on both banks.</em></h1>
+          <p class="lead">Four days over the May Day holiday, from a room above the Huangpu. Every night the towers of Pudong lit up across the water while the old Bund glowed gold beside them — and in between, a dawn walk through the riverside gardens, gold temple roofs among glass towers, and lanterns over the lanes of the Old City.</p>
+          <div class="gallery-meta">
+            <div><span>Location</span>Shanghai, China</div>
+            <div><span>Season</span>Spring, MMXXVI</div>
+            <div><span>Instrument</span>Sony A7 V</div>
+            <div><span>Frames</span><span id="frame-count">—</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery-intro reveal">
+        <p class="eyebrow">THE ROUTE · IN CHAPTERS</p>
+        <h2 class="display-sm">Between the river <em>and the old city.</em></h2>
+        <p class="gallery-lead">From a room on the North Bund across to the Bund itself, west to Jing’an Temple, south into the Old City around Yu Garden, and a last evening in Pudong. Each stop below is its own short chapter.</p>
+        <nav class="chapter-nav" id="chapter-nav"></nav>
+      </section>
+
+      <div class="chapters" id="chapters"></div>
+
+      <nav class="chapter-rail" id="chapter-rail" aria-label="Chapter shortcuts"></nav>
+
+      <section class="gallery-footer reveal">
+        <p class="eyebrow">BACK TO THE BEGINNING</p>
+        <h2 class="display-sm">Return to <em>Norway.</em></h2>
+        <a class="btn btn-large" href="norway.html">
+          <span>Read Chapter 01</span>
+          <span class="btn-arrow">→</span>
+        </a>
+      </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+      <button class="lightbox-close" aria-label="Close"><span class="lightbox-close-text">esc &nbsp;/&nbsp; click to close</span></button>
+      <button class="lightbox-nav lightbox-prev" aria-label="Previous frame">&#8249;</button>
+      <img alt="" />
+      <button class="lightbox-nav lightbox-next" aria-label="Next frame">&#8250;</button>
+      <div class="lightbox-caption"></div>
+    </div>
+
+    <script src="site.js"></script>
+    <script>
+      // MANIFEST_BEGIN — generated by make_thumbs.py, do not edit
+      window.SHANGHAI_MANIFESTS = {
+        "encore": {
+                "cover": null,
+                "frames": [
+                        {
+                                "thumb": "thumbs/01_img_4935.jpg",
+                                "full": "01_IMG_4935.jpg",
+                                "w": 1600,
+                                "h": 1200,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/01_img_4935.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/33s · f/1.8 · ISO 800 · 24mm",
+                                "title": "The Oriental Art Center's concert hall before the May Day concert"
+                        },
+                        {
+                                "thumb": "thumbs/02_img20260503214548.jpg",
+                                "full": "02_IMG20260503214548.jpg",
+                                "w": 1200,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1212,
+                                "md": "thumbs/02_img20260503214548.md.jpg",
+                                "md_w": 900,
+                                "shot": "1/8s · f/2 · ISO 2000 · 14mm",
+                                "title": "Searchlights rising between lit columns in Pudong after the concert"
+                        },
+                        {
+                                "thumb": "thumbs/03_img_4946.jpg",
+                                "full": "03_IMG_4946.jpg",
+                                "w": 1600,
+                                "h": 1200,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/03_img_4946.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/250s · f/1.8 · ISO 160 · 24mm",
+                                "title": "The Bund and Lujiazui rebuilt in toy bricks in a Nanjing Road shop"
+                        },
+                        {
+                                "thumb": "thumbs/04_img_4954.jpg",
+                                "full": "04_IMG_4954.jpg",
+                                "w": 1200,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1212,
+                                "md": "thumbs/04_img_4954.md.jpg",
+                                "md_w": 900,
+                                "shot": "1/192s · f/1.8 · ISO 80 · 24mm",
+                                "title": "A late-night counter of old-Shanghai soft egg cakes on Nanjing Road"
+                        }
+                ]
+        },
+        "jingan": {
+                "cover": null,
+                "frames": [
+                        {
+                                "thumb": "thumbs/01_dsc09638.jpg",
+                                "full": "01_DSC09638.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/01_dsc09638.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/200s · f/6.3 · ISO 100 · 109mm",
+                                "title": "Gilded characters of Jing'an Temple's name above the main gate"
+                        },
+                        {
+                                "thumb": "thumbs/02_dsc09641.jpg",
+                                "full": "02_DSC09641.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/02_dsc09641.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/250s · f/6.3 · ISO 100 · 83mm",
+                                "title": "A bronze pagoda and gilded lion pillar against a glass tower"
+                        },
+                        {
+                                "thumb": "thumbs/03_dsc09645.jpg",
+                                "full": "03_DSC09645.jpg",
+                                "w": 1069,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1080,
+                                "md": "thumbs/03_dsc09645.md.jpg",
+                                "md_w": 802,
+                                "shot": "1/80s · f/4.5 · ISO 640 · 65mm",
+                                "title": "A seated Buddha above gilded attendants in a red-draped hall"
+                        },
+                        {
+                                "thumb": "thumbs/04_dsc09653.jpg",
+                                "full": "04_DSC09653.jpg",
+                                "w": 1069,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1080,
+                                "md": "thumbs/04_dsc09653.md.jpg",
+                                "md_w": 802,
+                                "shot": "1/200s · f/7.1 · ISO 100 · 35mm",
+                                "title": "Tiered eaves of a temple pavilion beneath the office towers"
+                        },
+                        {
+                                "thumb": "thumbs/05_dsc09660.jpg",
+                                "full": "05_DSC09660.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/05_dsc09660.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/200s · f/5.6 · ISO 640 · 200mm",
+                                "title": "Gilded dragons beneath a carved stone balustrade"
+                        },
+                        {
+                                "thumb": "thumbs/06_dsc09666.jpg",
+                                "full": "06_DSC09666.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/06_dsc09666.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/160s · f/20 · ISO 640 · 200mm",
+                                "title": "A golden roof-ridge fish leaping before a wall of blue glass"
+                        },
+                        {
+                                "thumb": "thumbs/07_dsc09697.jpg",
+                                "full": "07_DSC09697.jpg",
+                                "w": 1069,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1080,
+                                "md": "thumbs/07_dsc09697.md.jpg",
+                                "md_w": 802,
+                                "shot": "1/100s · f/4.5 · ISO 200 · 51mm",
+                                "title": "A figure at the marble balustrade beneath a ginkgo in full spring leaf"
+                        },
+                        {
+                                "thumb": "thumbs/08_dsc09709.jpg",
+                                "full": "08_DSC09709.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/08_dsc09709.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/200s · f/6.3 · ISO 100 · 65mm",
+                                "title": "Golden temple roofs and a lion pillar among the skyscrapers"
+                        },
+                        {
+                                "thumb": "thumbs/09_dsc09729.jpg",
+                                "full": "09_DSC09729.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/09_dsc09729.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/80s · f/4.5 · ISO 100 · 28mm",
+                                "title": "The temple courtyard and its bronze incense pagoda from above"
+                        },
+                        {
+                                "thumb": "thumbs/10_dsc09730.jpg",
+                                "full": "10_DSC09730.jpg",
+                                "w": 1069,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1080,
+                                "md": "thumbs/10_dsc09730.md.jpg",
+                                "md_w": 802,
+                                "shot": "1/160s · f/5.6 · ISO 100 · 137mm",
+                                "title": "A golden stupa rising in front of a glass skyscraper"
+                        },
+                        {
+                                "thumb": "thumbs/11_dsc09738.jpg",
+                                "full": "11_DSC09738.jpg",
+                                "w": 1069,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1080,
+                                "md": "thumbs/11_dsc09738.md.jpg",
+                                "md_w": 802,
+                                "shot": "1/50s · f/3.5 · ISO 400 · 48mm",
+                                "title": "A white jade Guanyin before a carved wooden halo"
+                        },
+                        {
+                                "thumb": "thumbs/12_img_4573.jpg",
+                                "full": "12_IMG_4573.jpg",
+                                "w": 1200,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1212,
+                                "md": "thumbs/12_img_4573.md.jpg",
+                                "md_w": 900,
+                                "shot": "1/50s · f/1.8 · ISO 160 · 24mm",
+                                "title": "Fresh-meat mooncakes stamped in red at a heritage bakery counter"
+                        }
+                ]
+        },
+        "north-bund": {
+                "cover": null,
+                "frames": [
+                        {
+                                "thumb": "thumbs/01_dsc09477.jpg",
+                                "full": "01_DSC09477.jpg",
+                                "w": 1600,
+                                "h": 1066,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/01_dsc09477.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/30s · f/2.8 · ISO 640 · 28mm",
+                                "title": "The Maglev waiting at its platform, the fast way in from the airport"
+                        },
+                        {
+                                "thumb": "thumbs/02_dsc09479.jpg",
+                                "full": "02_DSC09479.jpg",
+                                "w": 1600,
+                                "h": 1066,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/02_dsc09479.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/200s · f/5.6 · ISO 5000 · 176mm",
+                                "title": "A traveller passing the Maglev on a rain-grey platform"
+                        },
+                        {
+                                "thumb": "thumbs/03_dsc09481.jpg",
+                                "full": "03_DSC09481.jpg",
+                                "w": 1600,
+                                "h": 1066,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/03_dsc09481.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/40s · f/3.2 · ISO 1250 · 36mm",
+                                "title": "Lujiazui across the Huangpu on the first night, the Oriental Pearl Tower lit pink"
+                        },
+                        {
+                                "thumb": "thumbs/04_dsc09482.jpg",
+                                "full": "04_DSC09482.jpg",
+                                "w": 1600,
+                                "h": 1066,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/04_dsc09482.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/100s · f/5 · ISO 12800 · 125mm",
+                                "title": "The Bund's lit façades curving along the river, seen from high above"
+                        },
+                        {
+                                "thumb": "thumbs/05_dsc09491.jpg",
+                                "full": "05_DSC09491.jpg",
+                                "w": 1600,
+                                "h": 1066,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/05_dsc09491.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/160s · f/4 · ISO 12800 · 28mm",
+                                "title": "A silhouette framing Lujiazui from the North Bund riverside"
+                        },
+                        {
+                                "thumb": "thumbs/06_dsc09496.jpg",
+                                "full": "06_DSC09496.jpg",
+                                "w": 1600,
+                                "h": 1066,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/06_dsc09496.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/160s · f/3.2 · ISO 10000 · 41mm",
+                                "title": "A moored fireboat beneath the pink Oriental Pearl Tower"
+                        },
+                        {
+                                "thumb": "thumbs/07_dsc09506.jpg",
+                                "full": "07_DSC09506.jpg",
+                                "w": 1600,
+                                "h": 1066,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/07_dsc09506.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/60s · f/5.6 · ISO 12800 · 200mm",
+                                "title": "Spring flowerbeds on the North Bund facing the floodlit Bund across the water"
+                        },
+                        {
+                                "thumb": "thumbs/08_dsc09518.jpg",
+                                "full": "08_DSC09518.jpg",
+                                "w": 1066,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1077,
+                                "md": "thumbs/08_dsc09518.md.jpg",
+                                "md_w": 800,
+                                "shot": "1/40s · f/3.2 · ISO 2000 · 37mm",
+                                "title": "The Oriental Pearl Tower's pink reflection breaking on the Huangpu"
+                        },
+                        {
+                                "thumb": "thumbs/09_dsc09521.jpg",
+                                "full": "09_DSC09521.jpg",
+                                "w": 1600,
+                                "h": 1066,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/09_dsc09521.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/100s · f/4.5 · ISO 12800 · 98mm",
+                                "title": "Uplit trees along the riverside promenade at night"
+                        },
+                        {
+                                "thumb": "thumbs/10_dsc09525.jpg",
+                                "full": "10_DSC09525.jpg",
+                                "w": 1600,
+                                "h": 1066,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/10_dsc09525.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/60s · f/4 · ISO 200 · 34mm",
+                                "title": "First light through the hotel window, the Oriental Pearl Tower in the haze"
+                        },
+                        {
+                                "thumb": "thumbs/11_dsc09526.jpg",
+                                "full": "11_DSC09526.jpg",
+                                "w": 1600,
+                                "h": 1066,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/11_dsc09526.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/80s · f/4.5 · ISO 100 · 30mm",
+                                "title": "The sun coming up over the Huangpu as it bends south past Lujiazui"
+                        },
+                        {
+                                "thumb": "thumbs/12_dsc09528.jpg",
+                                "full": "12_DSC09528.jpg",
+                                "w": 1600,
+                                "h": 1066,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/12_dsc09528.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/50s · f/3.5 · ISO 100 · 36mm",
+                                "title": "Lujiazui in the soft haze of a May Day morning"
+                        },
+                        {
+                                "thumb": "thumbs/13_img_4385.jpg",
+                                "full": "13_IMG_4385.jpg",
+                                "w": 1600,
+                                "h": 1200,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/13_img_4385.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/2577s · f/1.8 · ISO 100 · 24mm",
+                                "title": "Hongkou's old rooftops and new towers in the early sun"
+                        },
+                        {
+                                "thumb": "thumbs/14_dsc09533.jpg",
+                                "full": "14_DSC09533.jpg",
+                                "w": 1066,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1077,
+                                "md": "thumbs/14_dsc09533.md.jpg",
+                                "md_w": 800,
+                                "shot": "1/400s · f/8 · ISO 100 · 39mm",
+                                "title": "Early runners on the riverside path beneath the Lujiazui skyline"
+                        },
+                        {
+                                "thumb": "thumbs/15_dsc09539.jpg",
+                                "full": "15_DSC09539.jpg",
+                                "w": 1600,
+                                "h": 1066,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/15_dsc09539.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/250s · f/4 · ISO 200 · 62mm",
+                                "title": "Blue hydrangeas beneath young trees in the riverside gardens"
+                        },
+                        {
+                                "thumb": "thumbs/16_dsc09542.jpg",
+                                "full": "16_DSC09542.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/16_dsc09542.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/1000s · f/5.6 · ISO 200 · 164mm",
+                                "title": "A barge passing the glass globes of the Shanghai International Convention Centre"
+                        },
+                        {
+                                "thumb": "thumbs/17_dsc09555.jpg",
+                                "full": "17_DSC09555.jpg",
+                                "w": 1069,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1080,
+                                "md": "thumbs/17_dsc09555.md.jpg",
+                                "md_w": 802,
+                                "shot": "1/1250s · f/5 · ISO 200 · 28mm",
+                                "title": "A tower of pink flowers framing the Oriental Pearl Tower"
+                        },
+                        {
+                                "thumb": "thumbs/18_dsc09557.jpg",
+                                "full": "18_DSC09557.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/18_dsc09557.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/1600s · f/5 · ISO 200 · 144mm",
+                                "title": "Cargo ships passing the towers above the Bund in the morning haze"
+                        },
+                        {
+                                "thumb": "thumbs/19_dsc09564.jpg",
+                                "full": "19_DSC09564.jpg",
+                                "w": 1069,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1080,
+                                "md": "thumbs/19_dsc09564.md.jpg",
+                                "md_w": 802,
+                                "shot": "1/800s · f/5 · ISO 200 · 39mm",
+                                "title": "The Oriental Pearl Tower framed by trees above a ring of flowerbeds"
+                        },
+                        {
+                                "thumb": "thumbs/20_dsc09579.jpg",
+                                "full": "20_DSC09579.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/20_dsc09579.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/800s · f/5 · ISO 200 · 91mm",
+                                "title": "A mirrored sculpture holding the gardens and the morning sky"
+                        },
+                        {
+                                "thumb": "thumbs/21_dsc09588.jpg",
+                                "full": "21_DSC09588.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/21_dsc09588.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/800s · f/4.5 · ISO 200 · 78mm",
+                                "title": "A tabby kitten in the morning sun on the riverside"
+                        },
+                        {
+                                "thumb": "thumbs/22_dsc09601.jpg",
+                                "full": "22_DSC09601.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/22_dsc09601.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/500s · f/4.5 · ISO 200 · 107mm",
+                                "title": "Foxgloves and delphiniums in the riverside gardens"
+                        }
+                ]
+        },
+        "the-bund": {
+                "cover": null,
+                "frames": [
+                        {
+                                "thumb": "thumbs/01_img_4486.jpg",
+                                "full": "01_IMG_4486.jpg",
+                                "w": 1600,
+                                "h": 1200,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/01_img_4486.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/50s · f/1.8 · ISO 160 · 24mm",
+                                "title": "The May Day queue outside Da Hu Chun, the Nanjing Road shengjian house since 1932"
+                        },
+                        {
+                                "thumb": "thumbs/02_img_4492.jpg",
+                                "full": "02_IMG_4492.jpg",
+                                "w": 1600,
+                                "h": 1200,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/02_img_4492.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/396s · f/1.8 · ISO 100 · 24mm",
+                                "title": "Shrimp wontons in a clear broth, with skewers on the side"
+                        },
+                        {
+                                "thumb": "thumbs/03_img_4504.jpg",
+                                "full": "03_IMG_4504.jpg",
+                                "w": 1200,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1212,
+                                "md": "thumbs/03_img_4504.md.jpg",
+                                "md_w": 900,
+                                "shot": "1/25s · f/1.8 · ISO 640 · 48mm",
+                                "title": "The Oriental Pearl Tower above the May Day crowds on the Bund"
+                        },
+                        {
+                                "thumb": "thumbs/04_img_4513.jpg",
+                                "full": "04_IMG_4513.jpg",
+                                "w": 1600,
+                                "h": 1200,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/04_img_4513.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/47s · f/1.8 · ISO 400 · 45mm",
+                                "title": "The Bund's floodlit façades above the holiday crowd"
+                        },
+                        {
+                                "thumb": "thumbs/05_img_4529.jpg",
+                                "full": "05_IMG_4529.jpg",
+                                "w": 1600,
+                                "h": 1200,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/05_img_4529.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/35s · f/1.8 · ISO 800 · 28mm",
+                                "title": "Lujiazui's lights running across the Huangpu from the Bund"
+                        },
+                        {
+                                "thumb": "thumbs/06_img_4574.jpg",
+                                "full": "06_IMG_4574.jpg",
+                                "w": 1200,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1212,
+                                "md": "thumbs/06_img_4574.md.jpg",
+                                "md_w": 900,
+                                "shot": "1/50s · f/1.8 · ISO 50 · 48mm",
+                                "title": "Old Shanghai lanes in black and white, framed on a grey wall"
+                        },
+                        {
+                                "thumb": "thumbs/07_dsc09745.jpg",
+                                "full": "07_DSC09745.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/07_dsc09745.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/30s · f/3.2 · ISO 125 · 28mm",
+                                "title": "The Custom House clock tower and its neighbours in the late afternoon"
+                        },
+                        {
+                                "thumb": "thumbs/08_dsc09762.jpg",
+                                "full": "08_DSC09762.jpg",
+                                "w": 1069,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1080,
+                                "md": "thumbs/08_dsc09762.md.jpg",
+                                "md_w": 802,
+                                "shot": "1/13s · f/9 · ISO 100 · 50mm",
+                                "title": "The Custom House clock tower lit against a grey evening sky"
+                        },
+                        {
+                                "thumb": "thumbs/09_dsc09787.jpg",
+                                "full": "09_DSC09787.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/09_dsc09787.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/60s · f/4 · ISO 500 · 55mm",
+                                "title": "Crowds along the Bund promenade as the lamps come on"
+                        },
+                        {
+                                "thumb": "thumbs/10_dsc09790.jpg",
+                                "full": "10_DSC09790.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/10_dsc09790.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/160s · f/5 · ISO 5000 · 138mm",
+                                "title": "A river cruiser full of passengers turning on the Huangpu"
+                        },
+                        {
+                                "thumb": "thumbs/11_dsc09792.jpg",
+                                "full": "11_DSC09792.jpg",
+                                "w": 1069,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1080,
+                                "md": "thumbs/11_dsc09792.md.jpg",
+                                "md_w": 802,
+                                "shot": "1/60s · f/4 · ISO 800 · 57mm",
+                                "title": "Shanghai Tower above the Pudong riverfront, 'I ♥ Shanghai' lit on a tower face"
+                        },
+                        {
+                                "thumb": "thumbs/12_dsc09797.jpg",
+                                "full": "12_DSC09797.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/12_dsc09797.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/50s · f/3.5 · ISO 800 · 46mm",
+                                "title": "The domed bank and the Custom House clock tower glowing at blue hour"
+                        }
+                ]
+        },
+        "yuyuan": {
+                "cover": null,
+                "frames": [
+                        {
+                                "thumb": "thumbs/01_dsc09801.jpg",
+                                "full": "01_DSC09801.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/01_dsc09801.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/30s · f/2.8 · ISO 640 · 30mm",
+                                "title": "The lit eaves of the Old City God Temple bazaar at nightfall"
+                        },
+                        {
+                                "thumb": "thumbs/02_dsc09815.jpg",
+                                "full": "02_DSC09815.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/02_dsc09815.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/30s · f/2.8 · ISO 500 · 28mm",
+                                "title": "A gilded hall glowing above the evening crowd at Yuyuan"
+                        },
+                        {
+                                "thumb": "thumbs/03_img_4586.jpg",
+                                "full": "03_IMG_4586.jpg",
+                                "w": 1200,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1212,
+                                "md": "thumbs/03_img_4586.md.jpg",
+                                "md_w": 900,
+                                "shot": "1/50s · f/2.2 · ISO 160 · 37mm",
+                                "title": "Xiaolongbao in their bamboo steamers"
+                        },
+                        {
+                                "thumb": "thumbs/04_img_4587.jpg",
+                                "full": "04_IMG_4587.jpg",
+                                "w": 1200,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1212,
+                                "md": "thumbs/04_img_4587.md.jpg",
+                                "md_w": 900,
+                                "shot": "1/51s · f/2.2 · ISO 200 · 30mm",
+                                "title": "A bowl of hairy-crab roe beside a steamer of xiaolongbao"
+                        },
+                        {
+                                "thumb": "thumbs/05_dsc09821.jpg",
+                                "full": "05_DSC09821.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/05_dsc09821.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/80s · f/4.5 · ISO 12800 · 61mm",
+                                "title": "Layered eaves and lanterns crowding the Old City's lanes"
+                        },
+                        {
+                                "thumb": "thumbs/06_dsc09825.jpg",
+                                "full": "06_DSC09825.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/06_dsc09825.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/50s · f/3.5 · ISO 1000 · 50mm",
+                                "title": "Paper lotus lanterns floating above a lane of carved balconies"
+                        },
+                        {
+                                "thumb": "thumbs/07_dsc09840.jpg",
+                                "full": "07_DSC09840.jpg",
+                                "w": 1069,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1080,
+                                "md": "thumbs/07_dsc09840.md.jpg",
+                                "md_w": 802,
+                                "shot": "1/160s · f/2.8 · ISO 2500 · 28mm",
+                                "title": "Glowing paper blossoms hung between the eaves, seen from below"
+                        },
+                        {
+                                "thumb": "thumbs/08_dsc09862.jpg",
+                                "full": "08_DSC09862.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/08_dsc09862.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/40s · f/3.2 · ISO 1000 · 39mm",
+                                "title": "A pagoda-roofed hall behind a tree of white blossom lights"
+                        },
+                        {
+                                "thumb": "thumbs/09_dsc09869.jpg",
+                                "full": "09_DSC09869.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/09_dsc09869.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/30s · f/2.8 · ISO 1000 · 28mm",
+                                "title": "Lotus lanterns on the pond before the teahouse"
+                        },
+                        {
+                                "thumb": "thumbs/10_img_4606.jpg",
+                                "full": "10_IMG_4606.jpg",
+                                "w": 1200,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1212,
+                                "md": "thumbs/10_img_4606.md.jpg",
+                                "md_w": 900,
+                                "shot": "1/27s · f/1.8 · ISO 640 · 24mm",
+                                "title": "The teahouse rising over the misted pond"
+                        },
+                        {
+                                "thumb": "thumbs/11_dsc09885.jpg",
+                                "full": "11_DSC09885.jpg",
+                                "w": 1600,
+                                "h": 1069,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/11_dsc09885.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/30s · f/2.8 · ISO 6400 · 28mm",
+                                "title": "A figure at the railing above the misted pond, the teahouse glowing beyond"
+                        },
+                        {
+                                "thumb": "thumbs/12_img_4625.jpg",
+                                "full": "12_IMG_4625.jpg",
+                                "w": 1200,
+                                "h": 1600,
+                                "shape": "portrait",
+                                "full_w": 1212,
+                                "md": "thumbs/12_img_4625.md.jpg",
+                                "md_w": 900,
+                                "shot": "1/34s · f/1.8 · ISO 400 · 24mm",
+                                "title": "The teahouse framed through a carved stone window, flowers below"
+                        },
+                        {
+                                "thumb": "thumbs/13_img_4628.jpg",
+                                "full": "13_IMG_4628.jpg",
+                                "w": 1600,
+                                "h": 1200,
+                                "shape": "wide",
+                                "full_w": 1616,
+                                "md": "thumbs/13_img_4628.md.jpg",
+                                "md_w": 1200,
+                                "shot": "1/39s · f/1.8 · ISO 640 · 24mm",
+                                "title": "The lit pavilions around the lotus pond at Yu Garden"
+                        }
+                ]
+        }
+};
+      // MANIFEST_END
+
+      // =====================================================================
+      // EDIT ME — Chapter data. Each entry becomes one section on the page.
+      //   number   : shown as "STOP 01" style eyebrow
+      //   slug     : subfolder name under /shanghai/ (e.g. 'the-bund')
+      //   city     : big italic word in the title
+      //   region   : small line under the title (district/area)
+      //   dates    : e.g. "Day 01 – 02"
+      //   summary  : short paragraph, the "why" of this place
+      //   notes    : array of quick bullet facts (kept short)
+      //
+      // Frames come from the MANIFEST block above, which make_thumbs.py
+      // rewrites. Just drop new .jpg files into the chapter folder and
+      // re-run the script.
+      // =====================================================================
+      const CHAPTERS = [
+        {
+          number: '01',
+          slug: 'north-bund',
+          city: 'North Bund',
+          region: 'Hongkou · Above the Huangpu',
+          dates: 'Day 01 – 02',
+          summary: 'In from the airport on the Maglev, to a room high above the river on the North Bund. On the first night Lujiazui lit up across the water, the Oriental Pearl Tower pink among the towers, and the old Bund curved away gold along the far bank. Out of the window at first light the sun came up through the haze and the river went silver, and the morning walk along the riverside was all hydrangeas, foxgloves and early runners — and a kitten taking the sun.',
+          notes: [
+            'Shanghai Maglev — the airport line, the world’s first commercial maglev, at up to 300 km/h',
+            'North Bund — the Hongkou riverfront where the Suzhou Creek meets the Huangpu',
+            'Lujiazui — the Pudong skyline across the river, from the Oriental Pearl Tower to Shanghai Tower',
+          ],
+        },
+        {
+          number: '02',
+          slug: 'the-bund',
+          city: 'The Bund',
+          region: 'Waitan · Nanjing Road & the Old Riverfront',
+          dates: 'Day 02 – 03',
+          summary: 'May Day night began on Nanjing Road, with a queue out the door of the old shengjian house and shrimp wontons in a clear broth around the corner. Then down to the Bund, where the whole city seemed to be out on the promenade, faces turned to the lights of Pudong, the stone banks and trading houses floodlit gold behind them. The next afternoon, the old lanes again in black-and-white photographs on a grey wall; by evening, the Custom House clock tower in the last grey daylight, cruisers turning on the river, and the old façades lighting up one by one as the sky went blue.',
+          notes: [
+            'The Bund — the 1.5 km riverfront of 1920s banks and trading houses',
+            'Custom House — its clock tower has chimed over the river since 1927',
+            'Shanghai Tower — at 632 m, the tallest building in China',
+            'Shengjian — pan-fried pork buns, crisp-bottomed and full of soup',
+          ],
+        },
+        {
+          number: '03',
+          slug: 'jingan',
+          city: 'Jing’an Temple',
+          region: 'Jing’an · West Nanjing Road',
+          dates: 'Day 03',
+          summary: 'Midday on West Nanjing Road, where a Buddhist temple holds its ground among the office towers. Golden roofs, lion pillars and a bronze incense pagoda stand against walls of blue glass, and a ginkgo in full spring leaf leans over the marble balustrades; inside the halls, a seated Buddha and a white jade Guanyin, and carved dragons gilded beneath the balustrades. On the way out, a heritage bakery counter of fresh-meat mooncakes, stamped in red and warm from the oven.',
+          notes: [
+            'Jing’an Temple — founded in the third century, rebuilt in wood and gold on the same site',
+            'The golden roofs — set directly against the skyscrapers of West Nanjing Road',
+            'The jade Guanyin — carved from white jade, in its own hall',
+            'Fresh-meat mooncakes — a Shanghai pastry of flaky crust and pork filling, eaten hot',
+          ],
+        },
+        {
+          number: '04',
+          slug: 'yuyuan',
+          city: 'Yu Garden',
+          region: 'Huangpu · The Old City',
+          dates: 'Day 03',
+          summary: 'Night in the Old City. Xiaolongbao in their steamers first, and a bowl of golden hairy-crab roe beside them, then out into lanes of tiered eaves strung with lanterns — paper lotus flowers and blossoms floating overhead, a tree of white lights before a pagoda roof. The teahouse stood over its pond in a drift of mist, framed through a carved stone window, the lotus lanterns lit on the water below.',
+          notes: [
+            'Yu Garden — a Ming-dynasty classical garden at the heart of the old walled city',
+            'Huxinting — the teahouse on the pond, reached by a zigzag bridge',
+            'Xiaolongbao — Shanghai’s soup dumplings, steamed in bamboo baskets',
+            'Xiefen — hairy-crab roe and meat, stirred into noodles or rice',
+          ],
+        },
+        {
+          number: '05',
+          slug: 'encore',
+          city: 'Encore',
+          region: 'Pudong · Nanjing Road',
+          dates: 'Day 04',
+          summary: 'The last evening, across the river at the Oriental Art Center for the May Day concert. Afterwards, searchlights rising between the lit columns outside, then back to Nanjing Road at midnight — the Bund rebuilt in toy bricks in a shop window, and one more late snack before the trip was over.',
+          notes: [
+            'Shanghai Oriental Art Center — the Pudong concert hall shaped like a five-petal flower',
+            'Nanjing Road — the city’s main shopping street, still busy at midnight',
+          ],
+        },
+      ];
+
+      window.GALLERY = { folder: 'shanghai', manifests: window.SHANGHAI_MANIFESTS, chapters: CHAPTERS };
+    </script>
+    <script src="gallery.js"></script>
+  </body>
+</html>

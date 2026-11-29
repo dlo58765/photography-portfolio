@@ -77,7 +77,7 @@ except ImportError:
     HEIC_OK = False
 
 ROOT = Path(__file__).parent
-SOURCE_DIRS = ["Norway", "Iceland", "austria"]
+SOURCE_DIRS = ["Norway", "Iceland", "austria", "shanghai"]
 
 # Which HTML files should have their inline manifest block rewritten,
 # and which folder each one pulls from.
@@ -85,6 +85,7 @@ INLINE_TARGETS = {
     "norway.html":  ("Norway",  "NORWAY_MANIFESTS"),
     "iceland.html": ("Iceland", "ICELAND_MANIFESTS"),
     "austria.html": ("austria", "AUSTRIA_MANIFESTS"),
+    "shanghai.html": ("shanghai", "SHANGHAI_MANIFESTS"),
 }
 
 # Accepted source extensions (case-insensitive). Everything else is ignored.
@@ -92,6 +93,11 @@ JPEG_EXTS = {".jpg", ".jpeg"}
 PNG_EXT   = ".png"
 HEIC_EXTS = {".heic", ".heif"}
 ALL_EXTS  = JPEG_EXTS | {PNG_EXT} | HEIC_EXTS
+
+# cover.* is the series / chapter cover. cover-portrait.* is an optional
+# vertical version a page can swap in on portrait screens (phones): it gets
+# the same hero-sized thumb as the cover and is never listed as a frame.
+COVER_STEMS = {"cover", "cover-portrait"}
 
 THUMB_MAX  = 1600     # px on the long edge — grid tiles
 MEDIUM_MAX = 1200     # px on the long edge — phone-sized srcset candidate
@@ -206,7 +212,7 @@ def load_captions(folder: Path) -> dict[str, str]:
 def is_heavy(src: Path) -> bool:
     """True if the lightbox should get a .lg.jpg instead of the original."""
     return (src.suffix.lower() not in HEIC_EXTS
-            and src.stem.lower() != "cover"
+            and src.stem.lower() not in COVER_STEMS
             and src.stat().st_size > HEAVY_BYTES)
 
 
@@ -216,7 +222,7 @@ def thumb_names(src: Path) -> set[str]:
     names = {f"{stem_lower}.jpg"}
     if src.suffix.lower() in HEIC_EXTS:
         names.add(f"{stem_lower}.full.jpg")
-    if stem_lower != "cover":
+    if stem_lower not in COVER_STEMS:
         names.add(f"{stem_lower}.md.jpg")
     if is_heavy(src):
         names.add(f"{stem_lower}.lg.jpg")
@@ -356,7 +362,7 @@ def process_folder(folder: Path, label: str) -> tuple[int, int, dict | None]:
     for name in sorted(set(captions) - {s.name.lower() for s in srcs}):
         print(f"  [captions] {label}: no photo named {name}")
     for src in srcs:
-        is_cover = src.stem.lower() == "cover"
+        is_cover = src.stem.lower() in COVER_STEMS
         result = process_image(src, thumb_dir, is_cover)
         if result is None:
             skipped += 1
@@ -367,7 +373,8 @@ def process_folder(folder: Path, label: str) -> tuple[int, int, dict | None]:
         else:
             skipped += 1
         if is_cover:
-            cover_entry = entry
+            if src.stem.lower() == "cover":   # cover-portrait is referenced from the HTML only
+                cover_entry = entry
         else:
             title = captions.get(src.name.lower())
             if title:
@@ -377,7 +384,7 @@ def process_folder(folder: Path, label: str) -> tuple[int, int, dict | None]:
     prune_stale_thumbs(thumb_dir, srcs)
 
     # Only chapter folders (those with actual frames) get a manifest.
-    # The series root — Norway/, Iceland/, austria/ — usually holds only cover.jpg;
+    # The series root — Norway/, Iceland/, austria/, shanghai/ — usually holds only cover.jpg;
     # writing a manifest there would be misleading.
     manifest = None
     if frames:
