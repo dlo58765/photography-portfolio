@@ -1,0 +1,100 @@
+{
+  "cover": null,
+  "frames": [
+    {
+      "thumb": "thumbs/01_img_9014.jpg",
+      "full": "01_IMG_9014.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/01_img_9014.md.jpg",
+      "md_w": 1200,
+      "shot": "1/3817s \u00b7 f/1.8 \u00b7 ISO 64 \u00b7 48mm",
+      "title": "Black sand flats and a river mouth below golden pasture"
+    },
+    {
+      "thumb": "thumbs/02_dsc00695.jpg",
+      "full": "02_DSC00695.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/02_dsc00695.md.jpg",
+      "md_w": 1200,
+      "shot": "1/160s \u00b7 f/5.6 \u00b7 ISO 64 \u00b7 50mm",
+      "title": "Cliffs curving along the bay toward snow-capped peaks"
+    },
+    {
+      "thumb": "thumbs/03_8.jpg",
+      "full": "03_8.jpg",
+      "w": 1069,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1080,
+      "md": "thumbs/03_8.md.jpg",
+      "md_w": 802,
+      "shot": "1/160s \u00b7 f/6.3 \u00b7 ISO 64 \u00b7 227mm",
+      "title": "Hooded walker in sunlit golden grass above the water"
+    },
+    {
+      "thumb": "thumbs/04_9.jpg",
+      "full": "04_9.jpg",
+      "w": 1600,
+      "h": 1069,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/04_9.md.jpg",
+      "md_w": 1200,
+      "shot": "1/160s \u00b7 f/5.6 \u00b7 ISO 64 \u00b7 58mm",
+      "title": "Golden grass slopes and black sand flats below snowy peaks"
+    },
+    {
+      "thumb": "thumbs/05_10.jpg",
+      "full": "05_10.jpg",
+      "w": 1600,
+      "h": 1067,
+      "shape": "wide",
+      "full_w": 2508,
+      "md": "thumbs/05_10.md.jpg",
+      "md_w": 1200,
+      "title": "Lone walker on a grassy path beside the water"
+    },
+    {
+      "thumb": "thumbs/06_6.jpg",
+      "full": "06_6.jpg",
+      "w": 1600,
+      "h": 1069,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/06_6.md.jpg",
+      "md_w": 1200,
+      "shot": "1/200s \u00b7 f/5.6 \u00b7 ISO 64 \u00b7 57mm",
+      "title": "Twin-arched sea stack in calm blue water"
+    },
+    {
+      "thumb": "thumbs/07_dsc00718.jpg",
+      "full": "07_DSC00718.jpg",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1365,
+      "md": "thumbs/07_dsc00718.md.jpg",
+      "md_w": 800,
+      "shot": "1/200s \u00b7 f/5.6 \u00b7 ISO 64 \u00b7 50mm",
+      "title": "Hv\u00edtserkur from the shingle beach, its arches in low sun"
+    },
+    {
+      "thumb": "thumbs/08_dsc00719.jpg",
+      "full": "08_DSC00719.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/08_dsc00719.md.jpg",
+      "md_w": 1200,
+      "shot": "1/60s \u00b7 f/6.3 \u00b7 ISO 64 \u00b7 250mm",
+      "title": "Late sun on a red cabin beneath a shadowed mountain"
+    }
+  ]
+}

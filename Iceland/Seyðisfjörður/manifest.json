@@ -1,0 +1,101 @@
+{
+  "cover": null,
+  "frames": [
+    {
+      "thumb": "thumbs/01_dsc01144.jpg",
+      "full": "01_DSC01144.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/01_dsc01144.md.jpg",
+      "md_w": 1200,
+      "shot": "1/200s \u00b7 f/4 \u00b7 ISO 500 \u00b7 105mm",
+      "title": "Empty Ring Road curving through J\u00f6kuldalur at first light"
+    },
+    {
+      "thumb": "thumbs/02_img_0161.jpg",
+      "full": "02_IMG_0161.jpg",
+      "w": 1200,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1536,
+      "md": "thumbs/02_img_0161.md.jpg",
+      "md_w": 900,
+      "shot": "1/121s \u00b7 f/1.8 \u00b7 ISO 125 \u00b7 24mm",
+      "title": "A waterfall stepping down a basalt wall beside the Ring Road"
+    },
+    {
+      "thumb": "thumbs/03_dsc01168.jpg",
+      "full": "03_DSC01168.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/03_dsc01168.md.jpg",
+      "md_w": 1200,
+      "shot": "1/1600s \u00b7 f/4 \u00b7 ISO 1600 \u00b7 60mm",
+      "title": "Timber houses and the blue church across the lagoon"
+    },
+    {
+      "thumb": "thumbs/04_dsc01180.jpg",
+      "full": "04_DSC01180.jpg",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1365,
+      "md": "thumbs/04_dsc01180.md.jpg",
+      "md_w": 800,
+      "shot": "1/1600s \u00b7 f/4 \u00b7 ISO 1600 \u00b7 105mm",
+      "title": "The pale-blue church at the end of the rainbow street"
+    },
+    {
+      "thumb": "thumbs/05_img_0202.jpg",
+      "full": "05_IMG_0202.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/05_img_0202.md.jpg",
+      "md_w": 1200,
+      "shot": "1/658s \u00b7 f/1.8 \u00b7 ISO 64 \u00b7 48mm",
+      "title": "Rainbow lane between old timber houses"
+    },
+    {
+      "thumb": "thumbs/06_img_0207.jpg",
+      "full": "06_IMG_0207.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/06_img_0207.md.jpg",
+      "md_w": 1200,
+      "shot": "1/1869s \u00b7 f/1.8 \u00b7 ISO 100 \u00b7 31mm",
+      "title": "Mist on the fjord, the ferry moored at the head of town"
+    },
+    {
+      "thumb": "thumbs/07_dsc01191.jpg",
+      "full": "07_DSC01191.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/07_dsc01191.md.jpg",
+      "md_w": 1200,
+      "shot": "1/4000s \u00b7 f/4 \u00b7 ISO 1600 \u00b7 105mm",
+      "title": "The Norr\u00f6na ferry at the quay in low cloud"
+    },
+    {
+      "thumb": "thumbs/08_dsc01194.jpg",
+      "full": "08_DSC01194.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/08_dsc01194.md.jpg",
+      "md_w": 1200,
+      "shot": "1/4000s \u00b7 f/4 \u00b7 ISO 1600 \u00b7 61mm",
+      "title": "Fresh snow falling on the Fjar\u00f0arhei\u00f0i pass road"
+    }
+  ]
+}

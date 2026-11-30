@@ -24,26 +24,28 @@
       "title": "Harbour lights at blue hour beneath a snowy ridge"
     },
     {
-      "thumb": "thumbs/3.jpg",
-      "full": "3.jpg",
+      "thumb": "thumbs/3_1_dsc00824.jpg",
+      "full": "3_1_DSC00824.jpg",
       "w": 1600,
-      "h": 900,
+      "h": 1066,
       "shape": "wide",
-      "full_w": 2730,
-      "md": "thumbs/3.md.jpg",
+      "full_w": 2048,
+      "md": "thumbs/3_1_dsc00824.md.jpg",
       "md_w": 1200,
-      "title": "Autumn trees and houses below snow-dusted hills"
+      "shot": "1/125s \u00b7 f/9 \u00b7 ISO 125 \u00b7 24mm",
+      "title": "Sunbeams over Eyjafj\u00f6r\u00f0ur beside a glass pavilion"
     },
     {
-      "thumb": "thumbs/4.jpg",
-      "full": "4.jpg",
+      "thumb": "thumbs/3_dsc00844.jpg",
+      "full": "3_DSC00844.jpg",
       "w": 1600,
-      "h": 1201,
+      "h": 1066,
       "shape": "wide",
-      "full_w": 2364,
-      "md": "thumbs/4.md.jpg",
+      "full_w": 2048,
+      "md": "thumbs/3_dsc00844.md.jpg",
       "md_w": 1200,
-      "title": "Curved timber-clad building at a street corner"
+      "shot": "1/125s \u00b7 f/6.3 \u00b7 ISO 125 \u00b7 164mm",
+      "title": "Autumn colour and red roofs below snow-dusted slopes"
     },
     {
       "thumb": "thumbs/5.jpg",
@@ -79,29 +81,6 @@
       "title": "Round timber-clad building reflected in still water"
     },
     {
-      "thumb": "thumbs/8.jpg",
-      "full": "thumbs/8.lg.jpg",
-      "w": 1600,
-      "h": 1200,
-      "shape": "wide",
-      "full_w": 2560,
-      "md": "thumbs/8.md.jpg",
-      "md_w": 1200,
-      "shot": "1/53s \u00b7 f/2.8 \u00b7 ISO 640 \u00b7 80mm",
-      "title": "Ginger-and-white cat against a green wall"
-    },
-    {
-      "thumb": "thumbs/9.jpg",
-      "full": "9.jpg",
-      "w": 1201,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1774,
-      "md": "thumbs/9.md.jpg",
-      "md_w": 901,
-      "title": "Heritage sign with old street photos beside the road"
-    },
-    {
       "thumb": "thumbs/10.jpg",
       "full": "10.jpg",
       "w": 1201,
@@ -111,6 +90,18 @@
       "md": "thumbs/10.md.jpg",
       "md_w": 901,
       "title": "Akureyrarkirkja's twin towers above a long stairway"
+    },
+    {
+      "thumb": "thumbs/10_1_dsc00820.jpg",
+      "full": "10_1_DSC00820.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/10_1_dsc00820.md.jpg",
+      "md_w": 1200,
+      "shot": "1/250s \u00b7 f/5.6 \u00b7 ISO 125 \u00b7 36mm",
+      "title": "Small boats in the marina below snow-capped peaks"
     }
   ]
 }

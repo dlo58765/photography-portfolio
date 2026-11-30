@@ -1,0 +1,124 @@
+{
+  "cover": null,
+  "frames": [
+    {
+      "thumb": "thumbs/01_22.jpg",
+      "full": "thumbs/01_22.lg.jpg",
+      "w": 1600,
+      "h": 1067,
+      "shape": "wide",
+      "full_w": 2560,
+      "md": "thumbs/01_22.md.jpg",
+      "md_w": 1200,
+      "shot": "1/1250s \u00b7 f/5.6 \u00b7 ISO 500 \u00b7 24mm",
+      "title": "Roped hikers crossing dark ground toward snowy peaks"
+    },
+    {
+      "thumb": "thumbs/02_dsc01577.jpg",
+      "full": "02_DSC01577.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/02_dsc01577.md.jpg",
+      "md_w": 1200,
+      "shot": "1/200s \u00b7 f/5 \u00b7 ISO 2500 \u00b7 24mm",
+      "title": "Scalloped blue ice glowing where daylight leaks in"
+    },
+    {
+      "thumb": "thumbs/03_img_1011.jpg",
+      "full": "03_IMG_1011.jpg",
+      "w": 1200,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1536,
+      "md": "thumbs/03_img_1011.md.jpg",
+      "md_w": 900,
+      "shot": "1/121s \u00b7 f/1.8 \u00b7 ISO 125 \u00b7 24mm",
+      "title": "Blue ice arch over the cave mouth, visitors for scale"
+    },
+    {
+      "thumb": "thumbs/04_img_1027.jpg",
+      "full": "04_IMG_1027.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/04_img_1027.md.jpg",
+      "md_w": 1200,
+      "shot": "1/99s \u00b7 f/2.2 \u00b7 ISO 200 \u00b7 14mm",
+      "title": "Meltwater pouring into a fluted ice canyon below a sunlit rim"
+    },
+    {
+      "thumb": "thumbs/05_25.jpg",
+      "full": "05_25.jpg",
+      "w": 1201,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1774,
+      "md": "thumbs/05_25.md.jpg",
+      "md_w": 901,
+      "title": "Meltwater falling through the roof of an ice cave"
+    },
+    {
+      "thumb": "thumbs/06_dsc01582.jpg",
+      "full": "06_DSC01582.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/06_dsc01582.md.jpg",
+      "md_w": 1200,
+      "shot": "1/100s \u00b7 f/5 \u00b7 ISO 2500 \u00b7 24mm",
+      "title": "Bright jackets in a dark, scalloped ice chamber"
+    },
+    {
+      "thumb": "thumbs/07_img_1061.jpg",
+      "full": "07_IMG_1061.jpg",
+      "w": 900,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1152,
+      "md": "thumbs/07_img_1061.md.jpg",
+      "md_w": 675,
+      "shot": "1/60s \u00b7 f/2.2 \u00b7 ISO 500 \u00b7 14mm",
+      "title": "A lone caver dwarfed by a shaft of banded ice"
+    },
+    {
+      "thumb": "thumbs/08_img_1072.jpg",
+      "full": "08_IMG_1072.jpg",
+      "w": 1200,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1536,
+      "md": "thumbs/08_img_1072.md.jpg",
+      "md_w": 900,
+      "shot": "1/60s \u00b7 f/1.8 \u00b7 ISO 400 \u00b7 24mm",
+      "title": "Steps cut in the ice, climbing toward daylight"
+    },
+    {
+      "thumb": "thumbs/09_img_1100.jpg",
+      "full": "09_IMG_1100.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/09_img_1100.md.jpg",
+      "md_w": 1200,
+      "shot": "1/1818s \u00b7 f/1.8 \u00b7 ISO 80 \u00b7 24mm",
+      "title": "Meltwater channels carved into ash-covered ice"
+    },
+    {
+      "thumb": "thumbs/10_img_1104.jpg",
+      "full": "10_IMG_1104.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/10_img_1104.md.jpg",
+      "md_w": 1200,
+      "shot": "1/4608s \u00b7 f/1.8 \u00b7 ISO 64 \u00b7 48mm",
+      "title": "Roped groups crossing the ash-black glacier toward \u00d6r\u00e6fi's peaks"
+    }
+  ]
+}

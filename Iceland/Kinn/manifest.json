@@ -1,0 +1,190 @@
+{
+  "cover": null,
+  "frames": [
+    {
+      "thumb": "thumbs/01_img_9624.jpg",
+      "full": "01_IMG_9624.jpg",
+      "w": 1200,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1536,
+      "md": "thumbs/01_img_9624.md.jpg",
+      "md_w": 900,
+      "shot": "1/99s \u00b7 f/2.8 \u00b7 ISO 64 \u00b7 77mm",
+      "title": "Waterfall below rust-red autumn slopes"
+    },
+    {
+      "thumb": "thumbs/02_img_9639.jpg",
+      "full": "02_IMG_9639.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/02_img_9639.md.jpg",
+      "md_w": 1200,
+      "shot": "1/204s \u00b7 f/1.8 \u00b7 ISO 64 \u00b7 24mm",
+      "title": "Green lagoon beneath jagged, snow-dusted peaks"
+    },
+    {
+      "thumb": "thumbs/03_dsc00987.jpg",
+      "full": "03_DSC00987.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/03_dsc00987.md.jpg",
+      "md_w": 1200,
+      "shot": "1/30s \u00b7 f/5.6 \u00b7 ISO 100 \u00b7 70mm",
+      "title": "Basalt headland and a snow-capped peak along an empty shore"
+    },
+    {
+      "thumb": "thumbs/04_s__458924041_0.jpg",
+      "full": "04_S__458924041_0.jpg",
+      "w": 1600,
+      "h": 1067,
+      "shape": "wide",
+      "full_w": 2508,
+      "md": "thumbs/04_s__458924041_0.md.jpg",
+      "md_w": 1200,
+      "title": "Fresh snow on jagged peaks above mossy cliffs"
+    },
+    {
+      "thumb": "thumbs/05_img_9654.jpg",
+      "full": "05_IMG_9654.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/05_img_9654.md.jpg",
+      "md_w": 1200,
+      "shot": "1/397s \u00b7 f/1.8 \u00b7 ISO 64 \u00b7 48mm",
+      "title": "Waterfalls spilling off a sea cliff onto black sand"
+    },
+    {
+      "thumb": "thumbs/06_4.jpg",
+      "full": "06_4.jpg",
+      "w": 1067,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1672,
+      "md": "thumbs/06_4.md.jpg",
+      "md_w": 800,
+      "title": "Dark-coated fox foraging in seaweed on black sand"
+    },
+    {
+      "thumb": "thumbs/07_5.jpg",
+      "full": "07_5.jpg",
+      "w": 1067,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1672,
+      "md": "thumbs/07_5.md.jpg",
+      "md_w": 800,
+      "title": "Fox nosing through seaweed on a dim beach"
+    },
+    {
+      "thumb": "thumbs/08_dsc01086.jpg",
+      "full": "08_DSC01086.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/08_dsc01086.md.jpg",
+      "md_w": 1200,
+      "shot": "1/2500s \u00b7 f/6.3 \u00b7 ISO 16000 \u00b7 400mm",
+      "title": "Arctic fox glancing up from the seaweed line"
+    },
+    {
+      "thumb": "thumbs/09_dsc01097.jpg",
+      "full": "09_DSC01097.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/09_dsc01097.md.jpg",
+      "md_w": 1200,
+      "shot": "1/4000s \u00b7 f/6.3 \u00b7 ISO 16000 \u00b7 76mm",
+      "title": "Curious cows in a flowering field below the farm"
+    },
+    {
+      "thumb": "thumbs/10_s__458924040_0.jpg",
+      "full": "10_S__458924040_0.jpg",
+      "w": 1600,
+      "h": 1067,
+      "shape": "wide",
+      "full_w": 2508,
+      "md": "thumbs/10_s__458924040_0.md.jpg",
+      "md_w": 1200,
+      "title": "Snow-dusted layered mountain above dark autumn moorland"
+    },
+    {
+      "thumb": "thumbs/11_dsc01107.jpg",
+      "full": "11_DSC01107.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/11_dsc01107.md.jpg",
+      "md_w": 1200,
+      "shot": "1/640s \u00b7 f/6.3 \u00b7 ISO 4000 \u00b7 55mm",
+      "title": "Braided river channels running out to the bay"
+    },
+    {
+      "thumb": "thumbs/12_img_9766.jpg",
+      "full": "12_IMG_9766.jpg",
+      "w": 900,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1152,
+      "md": "thumbs/12_img_9766.md.jpg",
+      "md_w": 675,
+      "shot": "1/60s \u00b7 f/2.8 \u00b7 ISO 320 \u00b7 77mm",
+      "title": "Stepped cascade through a mossy gorge"
+    },
+    {
+      "thumb": "thumbs/13_2.jpg",
+      "full": "13_2.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2730,
+      "md": "thumbs/13_2.md.jpg",
+      "md_w": 1200,
+      "title": "Tiered waterfall in a mossy gorge below a snowy peak"
+    },
+    {
+      "thumb": "thumbs/14_1.jpg",
+      "full": "14_1.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2730,
+      "md": "thumbs/14_1.md.jpg",
+      "md_w": 1200,
+      "title": "Hiker pointing to a long cascade in a steep valley"
+    },
+    {
+      "thumb": "thumbs/15_img_9810.jpg",
+      "full": "15_IMG_9810.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/15_img_9810.md.jpg",
+      "md_w": 1200,
+      "shot": "1/108s \u00b7 f/1.8 \u00b7 ISO 125 \u00b7 25mm",
+      "title": "Gorge opening onto the lowlands and the sea"
+    },
+    {
+      "thumb": "thumbs/16_3.jpg",
+      "full": "16_3.jpg",
+      "w": 900,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1536,
+      "md": "thumbs/16_3.md.jpg",
+      "md_w": 675,
+      "title": "Hiking boots dangling over a ravine of stepped falls"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "cover": null,
+  "frames": [
+    {
+      "thumb": "thumbs/01_dsc00905.jpg",
+      "full": "01_DSC00905.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/01_dsc00905.md.jpg",
+      "md_w": 1200,
+      "shot": "1/200s \u00b7 f/13 \u00b7 ISO 400 \u00b7 24mm",
+      "title": "Hrafnabjargafoss, a wide horseshoe a few kilometres upstream"
+    },
+    {
+      "thumb": "thumbs/02_s__458924045_0.jpg",
+      "full": "02_S__458924045_0.jpg",
+      "w": 1600,
+      "h": 1067,
+      "shape": "wide",
+      "full_w": 2508,
+      "md": "thumbs/02_s__458924045_0.md.jpg",
+      "md_w": 1200,
+      "title": "Ice-glazed rocks at the brink of a wide waterfall"
+    },
+    {
+      "thumb": "thumbs/03_img_9414.jpg",
+      "full": "03_IMG_9414.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/03_img_9414.md.jpg",
+      "md_w": 1200,
+      "shot": "1/720s \u00b7 f/2.2 \u00b7 ISO 40 \u00b7 14mm",
+      "title": "Side channels spilling into the gorge at Hrafnabjargafoss"
+    },
+    {
+      "thumb": "thumbs/04_img_9438.jpg",
+      "full": "04_IMG_9438.jpg",
+      "w": 900,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1152,
+      "md": "thumbs/04_img_9438.md.jpg",
+      "md_w": 675,
+      "shot": "1/2833s \u00b7 f/1.8 \u00b7 ISO 100 \u00b7 24mm",
+      "title": "Aldeyjarfoss under a broken blue sky"
+    },
+    {
+      "thumb": "thumbs/05_img_9447.jpg",
+      "full": "05_IMG_9447.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/05_img_9447.md.jpg",
+      "md_w": 1200,
+      "shot": "1/3413s \u00b7 f/1.8 \u00b7 ISO 100 \u00b7 24mm",
+      "title": "Looking up at the falls from the churning river"
+    },
+    {
+      "thumb": "thumbs/06_dsc00932.jpg",
+      "full": "06_DSC00932.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/06_dsc00932.md.jpg",
+      "md_w": 1200,
+      "shot": "1/100s \u00b7 f/5 \u00b7 ISO 100 \u00b7 24mm",
+      "title": "Skj\u00e1lfandaflj\u00f3t plunging into a bowl of basalt columns"
+    },
+    {
+      "thumb": "thumbs/07_dsc00934.jpg",
+      "full": "07_DSC00934.jpg",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1365,
+      "md": "thumbs/07_dsc00934.md.jpg",
+      "md_w": 800,
+      "shot": "1/160s \u00b7 f/6.3 \u00b7 ISO 100 \u00b7 97mm",
+      "title": "White water between walls of hexagonal basalt"
+    }
+  ]
+}

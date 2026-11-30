@@ -2,61 +2,6 @@
   "cover": null,
   "frames": [
     {
-      "thumb": "thumbs/1.jpg",
-      "full": "1.jpg",
-      "w": 1600,
-      "h": 900,
-      "shape": "wide",
-      "full_w": 2730,
-      "md": "thumbs/1.md.jpg",
-      "md_w": 1200,
-      "title": "Hiker pointing to a long cascade in a steep valley"
-    },
-    {
-      "thumb": "thumbs/2.jpg",
-      "full": "2.jpg",
-      "w": 1600,
-      "h": 900,
-      "shape": "wide",
-      "full_w": 2730,
-      "md": "thumbs/2.md.jpg",
-      "md_w": 1200,
-      "title": "Tiered waterfall in a mossy gorge below a snowy peak"
-    },
-    {
-      "thumb": "thumbs/3.jpg",
-      "full": "3.jpg",
-      "w": 900,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1536,
-      "md": "thumbs/3.md.jpg",
-      "md_w": 675,
-      "title": "Hiking boots dangling over a ravine of stepped falls"
-    },
-    {
-      "thumb": "thumbs/4.jpg",
-      "full": "4.jpg",
-      "w": 1067,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1672,
-      "md": "thumbs/4.md.jpg",
-      "md_w": 800,
-      "title": "Dark-coated fox foraging in seaweed on black sand"
-    },
-    {
-      "thumb": "thumbs/5.jpg",
-      "full": "5.jpg",
-      "w": 1067,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1672,
-      "md": "thumbs/5.md.jpg",
-      "md_w": 800,
-      "title": "Fox nosing through seaweed on a dim beach"
-    },
-    {
       "thumb": "thumbs/s__458907700_0.jpg",
       "full": "S__458907700_0.jpg",
       "w": 1600,
@@ -90,26 +35,40 @@
       "title": "Looking down on the horseshoe falls, snowy hills beyond"
     },
     {
-      "thumb": "thumbs/s__458924040_0.jpg",
-      "full": "S__458924040_0.jpg",
+      "thumb": "thumbs/s__458907702_0_1_dsc00945.jpg",
+      "full": "S__458907702_0_1_DSC00945.jpg",
       "w": 1600,
-      "h": 1067,
+      "h": 1066,
       "shape": "wide",
-      "full_w": 2508,
-      "md": "thumbs/s__458924040_0.md.jpg",
+      "full_w": 2048,
+      "md": "thumbs/s__458907702_0_1_dsc00945.md.jpg",
       "md_w": 1200,
-      "title": "Snow-dusted layered mountain above dark autumn moorland"
+      "shot": "1/200s \u00b7 f/6.3 \u00b7 ISO 100 \u00b7 28mm",
+      "title": "The full horseshoe of Go\u00f0afoss below snow-dusted hills"
     },
     {
-      "thumb": "thumbs/s__458924041_0.jpg",
-      "full": "S__458924041_0.jpg",
+      "thumb": "thumbs/s__458907702_0_2_dsc00956.jpg",
+      "full": "S__458907702_0_2_DSC00956.jpg",
       "w": 1600,
-      "h": 1067,
+      "h": 1066,
       "shape": "wide",
-      "full_w": 2508,
-      "md": "thumbs/s__458924041_0.md.jpg",
+      "full_w": 2048,
+      "md": "thumbs/s__458907702_0_2_dsc00956.md.jpg",
       "md_w": 1200,
-      "title": "Fresh snow on jagged peaks above mossy cliffs"
+      "shot": "1/160s \u00b7 f/5.6 \u00b7 ISO 100 \u00b7 61mm",
+      "title": "The river racing through its gorge below the falls"
+    },
+    {
+      "thumb": "thumbs/s__458907702_0_3_dsc00965.jpg",
+      "full": "S__458907702_0_3_DSC00965.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/s__458907702_0_3_dsc00965.md.jpg",
+      "md_w": 1200,
+      "shot": "1/200s \u00b7 f/5.6 \u00b7 ISO 100 \u00b7 24mm",
+      "title": "The western curtain pouring into the turquoise pool"
     },
     {
       "thumb": "thumbs/s__458924042_0.jpg",
@@ -143,17 +102,6 @@
       "md": "thumbs/s__458924044_0.md.jpg",
       "md_w": 1200,
       "title": "Spray rising as the river pours over a dark cliff"
-    },
-    {
-      "thumb": "thumbs/s__458924045_0.jpg",
-      "full": "S__458924045_0.jpg",
-      "w": 1600,
-      "h": 1067,
-      "shape": "wide",
-      "full_w": 2508,
-      "md": "thumbs/s__458924045_0.md.jpg",
-      "md_w": 1200,
-      "title": "Ice-glazed rocks at the brink of a wide waterfall"
     }
   ]
 }

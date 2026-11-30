@@ -13,26 +13,16 @@
       "title": "Car on the road above a steaming blue pool"
     },
     {
-      "thumb": "thumbs/2.jpg",
-      "full": "2.jpg",
+      "thumb": "thumbs/3_img_0012.jpg",
+      "full": "3_IMG_0012.jpg",
       "w": 1600,
       "h": 900,
       "shape": "wide",
-      "full_w": 2730,
-      "md": "thumbs/2.md.jpg",
+      "full_w": 2048,
+      "md": "thumbs/3_img_0012.md.jpg",
       "md_w": 1200,
-      "title": "Steam over a blue pool, lake and lone peak beyond"
-    },
-    {
-      "thumb": "thumbs/3.jpg",
-      "full": "3.jpg",
-      "w": 1600,
-      "h": 900,
-      "shape": "wide",
-      "full_w": 2730,
-      "md": "thumbs/3.md.jpg",
-      "md_w": 1200,
-      "title": "Two cars on the road, steam vents rising beyond"
+      "shot": "1/99s \u00b7 f/2.8 \u00b7 ISO 32 \u00b7 77mm",
+      "title": "Geothermal plumes billowing beside the Ring Road"
     },
     {
       "thumb": "thumbs/5.jpg",
@@ -55,6 +45,30 @@
       "md": "thumbs/6.md.jpg",
       "md_w": 1200,
       "title": "Grassy mounds with black scars along the hazy lake"
+    },
+    {
+      "thumb": "thumbs/6_1_img_9915.jpg",
+      "full": "6_1_IMG_9915.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/6_1_img_9915.md.jpg",
+      "md_w": 1200,
+      "shot": "1/1311s \u00b7 f/1.8 \u00b7 ISO 100 \u00b7 24mm",
+      "title": "Steam pouring from the vents of Hverir below N\u00e1mafjall"
+    },
+    {
+      "thumb": "thumbs/6_2_img_9917.jpg",
+      "full": "6_2_IMG_9917.jpg",
+      "w": 900,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1152,
+      "md": "thumbs/6_2_img_9917.md.jpg",
+      "md_w": 675,
+      "shot": "1/1059s \u00b7 f/1.8 \u00b7 ISO 100 \u00b7 24mm",
+      "title": "A steaming fumarole crusted with red rock and sulphur"
     },
     {
       "thumb": "thumbs/7.jpg",
@@ -112,17 +126,6 @@
       "title": "Close view of a woolly sheep with curled horns"
     },
     {
-      "thumb": "thumbs/12.jpg",
-      "full": "12.jpg",
-      "w": 1201,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1774,
-      "md": "thumbs/12.md.jpg",
-      "md_w": 901,
-      "title": "Black-dipped ice cream cone at a caf\u00e9 table"
-    },
-    {
       "thumb": "thumbs/13.jpg",
       "full": "13.jpg",
       "w": 1201,
@@ -178,15 +181,40 @@
       "title": "Bathers walking the poolside in front of the bathhouse"
     },
     {
-      "thumb": "thumbs/s__458907748_0.jpg",
-      "full": "S__458907748_0.jpg",
-      "w": 900,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1536,
-      "md": "thumbs/s__458907748_0.md.jpg",
-      "md_w": 675,
-      "title": "Glass of yellow drink on the lagoon's wooden edge"
+      "thumb": "thumbs/17_1_fullsizerender4.jpg",
+      "full": "17_1_FullSizeRender4.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/17_1_fullsizerender4.md.jpg",
+      "md_w": 1200,
+      "shot": "1/242s \u00b7 f/2 \u00b7 ISO 25 \u00b7 52mm",
+      "title": "Rain-slick trail across the boulder field to Dettifoss"
+    },
+    {
+      "thumb": "thumbs/17_2_img_9955.jpg",
+      "full": "17_2_IMG_9955.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/17_2_img_9955.md.jpg",
+      "md_w": 1200,
+      "shot": "1/522s \u00b7 f/1.8 \u00b7 ISO 64 \u00b7 65mm",
+      "title": "The silt-grey curtain of Dettifoss"
+    },
+    {
+      "thumb": "thumbs/17_3_img_9960.jpg",
+      "full": "17_3_IMG_9960.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/17_3_img_9960.md.jpg",
+      "md_w": 1200,
+      "shot": "1/693s \u00b7 f/1.8 \u00b7 ISO 80 \u00b7 24mm",
+      "title": "Dettifoss thundering into J\u00f6kuls\u00e1rglj\u00fafur canyon"
     }
   ]
 }

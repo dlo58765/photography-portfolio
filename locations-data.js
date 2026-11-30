@@ -14,17 +14,24 @@ const LOCATIONS_DATA = {
 
 // 冰島地點坐標數據 — key 對應 Iceland/<slug>/ 資料夾名稱
 const ICELAND_LOCATIONS_DATA = {
-    "Reykjavík":         { lat: 64.1466, lng: -21.9426, name: "Reykjavík",       number: "01" },
-    "Kirkjufell":        { lat: 64.9411, lng: -23.3067, name: "Kirkjufell",      number: "02" },
-    "Kolugljufur canyon":{ lat: 65.3556, lng: -20.5486, name: "Kolugljúfur",     number: "03" },
-    "Siglufjörður":      { lat: 66.1509, lng: -18.9088, name: "Siglufjörður",    number: "04" },
-    "Akureyri":          { lat: 65.6835, lng: -18.0878, name: "Akureyri",        number: "05" },
-    "Goðafoss":          { lat: 65.6828, lng: -17.5500, name: "Goðafoss",        number: "06" },
-    "Mývatn":            { lat: 65.6039, lng: -16.9964, name: "Mývatn",          number: "07" },
-    "Vestrahorn":        { lat: 64.2544, lng: -14.9928, name: "Vestrahorn",      number: "08" },
-    "Jökulsárlón":       { lat: 64.0784, lng: -16.2306, name: "Jökulsárlón",     number: "09" },
-    "Fjaðrárgljúfur":    { lat: 63.7708, lng: -18.1719, name: "Fjaðrárgljúfur",  number: "10" },
-    "Vík":               { lat: 63.4194, lng: -19.0064, name: "Vík",             number: "11" }
+    "Reykjavík":          { lat: 64.1466, lng: -21.9426, name: "Reykjavík", number: "01" },
+    "Kirkjufell":         { lat: 64.9411, lng: -23.3067, name: "Kirkjufell", number: "02" },
+    "Kolugljufur canyon": { lat: 65.3556, lng: -20.5486, name: "Kolugljúfur", number: "03" },
+    "Hvítserkur":         { lat: 65.6060, lng: -20.6367, name: "Hvítserkur", number: "04" },
+    "Siglufjörður":       { lat: 66.1509, lng: -18.9088, name: "Siglufjörður", number: "05" },
+    "Akureyri":           { lat: 65.6835, lng: -18.0878, name: "Akureyri", number: "06" },
+    "Aldeyjarfoss":       { lat: 65.3661, lng: -17.3379, name: "Aldeyjarfoss", number: "07" },
+    "Goðafoss":           { lat: 65.6828, lng: -17.5500, name: "Goðafoss", number: "08" },
+    "Kinn":               { lat: 65.9580, lng: -17.6204, name: "Kinn", number: "09" },
+    "Mývatn":             { lat: 65.6039, lng: -16.9964, name: "Mývatn", number: "10" },
+    "Seyðisfjörður":      { lat: 65.2605, lng: -14.0093, name: "Seyðisfjörður", number: "11" },
+    "Vestrahorn":         { lat: 64.2544, lng: -14.9928, name: "Vestrahorn", number: "12" },
+    "Jökulsárlón":        { lat: 64.0784, lng: -16.2306, name: "Jökulsárlón", number: "13" },
+    "Fjaðrárgljúfur":     { lat: 63.7708, lng: -18.1719, name: "Fjaðrárgljúfur", number: "14" },
+    "Breiðamerkurjökull": { lat: 64.0981, lng: -16.3389, name: "Breiðamerkurjökull Ice Cave", number: "15" },
+    "Vík":                { lat: 63.4194, lng: -19.0064, name: "Vík", number: "16" },
+    "Sólheimajökull":     { lat: 63.5356, lng: -19.3650, name: "Sólheimajökull", number: "17" },
+    "Gullfoss":           { lat: 64.3271, lng: -20.1199, name: "Gullfoss & Geysir", number: "18" }
 };
 
 // 奧地利・匈牙利地點坐標數據 — key 對應 austria/<slug>/ 資料夾名稱

@@ -1,0 +1,108 @@
+{
+  "cover": null,
+  "frames": [
+    {
+      "thumb": "thumbs/01_32.jpg",
+      "full": "01_32.jpg",
+      "w": 1600,
+      "h": 1201,
+      "shape": "wide",
+      "full_w": 2364,
+      "md": "thumbs/01_32.md.jpg",
+      "md_w": 1200,
+      "title": "Paddlers in drysuits walking across stones toward the glacier"
+    },
+    {
+      "thumb": "thumbs/02_33.jpg",
+      "full": "02_33.jpg",
+      "w": 900,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1536,
+      "md": "thumbs/02_33.md.jpg",
+      "md_w": 675,
+      "title": "Kayaker's view over a red bow toward floating ice"
+    },
+    {
+      "thumb": "thumbs/03_29.jpg",
+      "full": "03_29.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2730,
+      "md": "thumbs/03_29.md.jpg",
+      "md_w": 1200,
+      "title": "Two kayakers paddling toward an ash-streaked glacier"
+    },
+    {
+      "thumb": "thumbs/04_30.jpg",
+      "full": "04_30.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2730,
+      "md": "thumbs/04_30.md.jpg",
+      "md_w": 1200,
+      "title": "Kayak group in red boats on a grey glacier lake"
+    },
+    {
+      "thumb": "thumbs/05_img_1306.jpg",
+      "full": "05_IMG_1306.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/05_img_1306.md.jpg",
+      "md_w": 1200,
+      "shot": "1/1524s \u00b7 f/1.8 \u00b7 ISO 64 \u00b7 48mm",
+      "title": "A kayaker paddling toward the ash-streaked glacier snout"
+    },
+    {
+      "thumb": "thumbs/06_31.jpg",
+      "full": "06_31.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2730,
+      "md": "thumbs/06_31.md.jpg",
+      "md_w": 1200,
+      "title": "Ash-darkened icebergs in still water as snow falls"
+    },
+    {
+      "thumb": "thumbs/07_img_1314.jpg",
+      "full": "07_IMG_1314.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/07_img_1314.md.jpg",
+      "md_w": 1200,
+      "shot": "1/1637s \u00b7 f/1.8 \u00b7 ISO 80 \u00b7 24mm",
+      "title": "Kayaks small beneath a grey iceberg on the glacier lagoon"
+    },
+    {
+      "thumb": "thumbs/08_img_1315.jpg",
+      "full": "08_IMG_1315.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/08_img_1315.md.jpg",
+      "md_w": 1200,
+      "shot": "1/792s \u00b7 f/1.8 \u00b7 ISO 64 \u00b7 48mm",
+      "title": "Two kayaks drifting past a stranded iceberg in falling snow"
+    },
+    {
+      "thumb": "thumbs/09_img_1330.jpg",
+      "full": "09_IMG_1330.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/09_img_1330.md.jpg",
+      "md_w": 1200,
+      "shot": "1/1681s \u00b7 f/1.8 \u00b7 ISO 64 \u00b7 48mm",
+      "title": "A kayaker resting beside dark icebergs on still water"
+    }
+  ]
+}

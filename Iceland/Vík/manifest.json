@@ -26,6 +26,18 @@
       "title": "Snow-capped peaks in low sun beyond brown moorland"
     },
     {
+      "thumb": "thumbs/2_1_dsc01707.jpg",
+      "full": "2_1_DSC01707.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/2_1_dsc01707.md.jpg",
+      "md_w": 1200,
+      "shot": "1/125s \u00b7 f/10 \u00b7 ISO 500 \u00b7 97mm",
+      "title": "Last light on the ridge above V\u00edk's rooftops"
+    },
+    {
       "thumb": "thumbs/3.jpg",
       "full": "thumbs/3.lg.jpg",
       "w": 1600,
@@ -38,27 +50,16 @@
       "title": "Reynisdrangar sea stacks silhouetted against an orange sky"
     },
     {
-      "thumb": "thumbs/4.jpg",
-      "full": "thumbs/4.lg.jpg",
-      "w": 1200,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1920,
-      "md": "thumbs/4.md.jpg",
-      "md_w": 900,
-      "shot": "1/99s \u00b7 f/2.8 \u00b7 ISO 32 \u00b7 77mm",
-      "title": "Pebbled black sand, gentle surf and distant sea stacks"
-    },
-    {
-      "thumb": "thumbs/5.jpg",
-      "full": "5.jpg",
+      "thumb": "thumbs/4_dsc01712.jpg",
+      "full": "4_DSC01712.jpg",
       "w": 1600,
-      "h": 1201,
+      "h": 1066,
       "shape": "wide",
-      "full_w": 2364,
-      "md": "thumbs/5.md.jpg",
+      "full_w": 2048,
+      "md": "thumbs/4_dsc01712.md.jpg",
       "md_w": 1200,
-      "title": "Tomato spaghetti, soup and garlic bread on a wooden table"
+      "shot": "1/160s \u00b7 f/10 \u00b7 ISO 500 \u00b7 84mm",
+      "title": "Reynisdrangar in silhouette at dusk"
     },
     {
       "thumb": "thumbs/6.jpg",
@@ -72,17 +73,6 @@
       "title": "Presenter guiding molten lava along a stone-lined channel"
     },
     {
-      "thumb": "thumbs/7.jpg",
-      "full": "7.jpg",
-      "w": 1201,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1774,
-      "md": "thumbs/7.md.jpg",
-      "md_w": 901,
-      "title": "Empty lava channel and screens before an indoor show"
-    },
-    {
       "thumb": "thumbs/10.jpg",
       "full": "10.jpg",
       "w": 1600,
@@ -94,16 +84,16 @@
       "title": "Green and violet aurora over dark hills and lit buildings"
     },
     {
-      "thumb": "thumbs/img_1204.jpg",
-      "full": "IMG_1204.JPG",
+      "thumb": "thumbs/img_1204_dsc01714.jpg",
+      "full": "IMG_1204_DSC01714.jpg",
       "w": 1600,
-      "h": 1200,
+      "h": 1066,
       "shape": "wide",
-      "full_w": 4032,
-      "md": "thumbs/img_1204.md.jpg",
+      "full_w": 2048,
+      "md": "thumbs/img_1204_dsc01714.md.jpg",
       "md_w": 1200,
-      "shot": "1s \u00b7 f/1.8 \u00b7 ISO 12500 \u00b7 24mm",
-      "title": "Green aurora rising above parked cars and a dark ridge"
+      "shot": "13s \u00b7 f/4 \u00b7 ISO 6400 \u00b7 34mm",
+      "title": "Aurora curtain spilling over the dark ridge"
     },
     {
       "thumb": "thumbs/s__458924036_0.jpg",
@@ -115,17 +105,6 @@
       "md": "thumbs/s__458924036_0.md.jpg",
       "md_w": 1200,
       "title": "Wire fence and tall grass below starlit snowy peaks"
-    },
-    {
-      "thumb": "thumbs/s__458924037_0.jpg",
-      "full": "S__458924037_0.jpg",
-      "w": 1600,
-      "h": 1067,
-      "shape": "wide",
-      "full_w": 2508,
-      "md": "thumbs/s__458924037_0.md.jpg",
-      "md_w": 1200,
-      "title": "Faint aurora glow over dark hills on a starry night"
     },
     {
       "thumb": "thumbs/s__458924056_0.jpg",

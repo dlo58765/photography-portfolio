@@ -2,6 +2,18 @@
   "cover": null,
   "frames": [
     {
+      "thumb": "thumbs/0_dsc00628.jpg",
+      "full": "0_DSC00628.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/0_dsc00628.md.jpg",
+      "md_w": 1200,
+      "shot": "1/320s \u00b7 f/6.3 \u00b7 ISO 250 \u00b7 400mm",
+      "title": "Riders on Icelandic horses heading up the golden valley"
+    },
+    {
       "thumb": "thumbs/1.jpg",
       "full": "thumbs/1.lg.jpg",
       "w": 1600,
@@ -26,16 +38,16 @@
       "title": "Backlit cascades pouring into the gorge under broken cloud"
     },
     {
-      "thumb": "thumbs/3.jpg",
-      "full": "3.jpg",
-      "w": 1600,
-      "h": 1069,
-      "shape": "wide",
-      "full_w": 1616,
-      "md": "thumbs/3.md.jpg",
-      "md_w": 1200,
-      "shot": "4s \u00b7 f/16 \u00b7 ISO 50 \u00b7 24mm",
-      "title": "Row of falls smoothed by long exposure, pale sky"
+      "thumb": "thumbs/2_1_dsc00648.jpg",
+      "full": "2_1_DSC00648.jpg",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1365,
+      "md": "thumbs/2_1_dsc00648.md.jpg",
+      "md_w": 800,
+      "shot": "1/200s \u00b7 f/6.3 \u00b7 ISO 125 \u00b7 30mm",
+      "title": "The river falling in steps into the basalt gorge"
     },
     {
       "thumb": "thumbs/4.jpg",
@@ -61,51 +73,16 @@
       "title": "Hiker on the rim, a viewing platform above"
     },
     {
-      "thumb": "thumbs/6.jpg",
-      "full": "6.jpg",
+      "thumb": "thumbs/5_1_dsc00653.jpg",
+      "full": "5_1_DSC00653.jpg",
       "w": 1600,
-      "h": 1069,
+      "h": 1066,
       "shape": "wide",
-      "full_w": 1616,
-      "md": "thumbs/6.md.jpg",
+      "full_w": 2048,
+      "md": "thumbs/5_1_dsc00653.md.jpg",
       "md_w": 1200,
-      "shot": "1/200s \u00b7 f/5.6 \u00b7 ISO 64 \u00b7 57mm",
-      "title": "Twin-arched sea stack in calm blue water"
-    },
-    {
-      "thumb": "thumbs/8.jpg",
-      "full": "8.jpg",
-      "w": 1069,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1080,
-      "md": "thumbs/8.md.jpg",
-      "md_w": 802,
-      "shot": "1/160s \u00b7 f/6.3 \u00b7 ISO 64 \u00b7 227mm",
-      "title": "Hooded walker in sunlit golden grass above the water"
-    },
-    {
-      "thumb": "thumbs/9.jpg",
-      "full": "9.jpg",
-      "w": 1600,
-      "h": 1069,
-      "shape": "wide",
-      "full_w": 1616,
-      "md": "thumbs/9.md.jpg",
-      "md_w": 1200,
-      "shot": "1/160s \u00b7 f/5.6 \u00b7 ISO 64 \u00b7 58mm",
-      "title": "Golden grass slopes and black sand flats below snowy peaks"
-    },
-    {
-      "thumb": "thumbs/10.jpg",
-      "full": "10.jpg",
-      "w": 1600,
-      "h": 1067,
-      "shape": "wide",
-      "full_w": 2508,
-      "md": "thumbs/10.md.jpg",
-      "md_w": 1200,
-      "title": "Lone walker on a grassy path beside the water"
+      "shot": "1/125s \u00b7 f/6.3 \u00b7 ISO 125 \u00b7 24mm",
+      "title": "Turquoise river deep between moss-streaked canyon walls"
     }
   ]
 }

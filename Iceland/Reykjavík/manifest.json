@@ -37,6 +37,18 @@
       "title": "Green-spired white church above a pond full of swans"
     },
     {
+      "thumb": "thumbs/2_1_8.jpg",
+      "full": "thumbs/2_1_8.lg.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 2560,
+      "md": "thumbs/2_1_8.md.jpg",
+      "md_w": 1200,
+      "shot": "1/53s \u00b7 f/2.8 \u00b7 ISO 640 \u00b7 80mm",
+      "title": "Ginger-and-white cat against a green wall"
+    },
+    {
       "thumb": "thumbs/3.jpg",
       "full": "3.jpg",
       "w": 1201,
@@ -103,17 +115,6 @@
       "title": "Handful of white mud over a misty blue lagoon"
     },
     {
-      "thumb": "thumbs/9.jpg",
-      "full": "9.jpg",
-      "w": 1201,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1774,
-      "md": "thumbs/9.md.jpg",
-      "md_w": 901,
-      "title": "Blue drink raised over a misty geothermal lagoon"
-    },
-    {
       "thumb": "thumbs/10.jpg",
       "full": "10.jpg",
       "w": 1600,
@@ -145,18 +146,6 @@
       "md": "thumbs/12.md.jpg",
       "md_w": 900,
       "title": "Sun Voyager plaque with the steel ship sculpture behind"
-    },
-    {
-      "thumb": "thumbs/13.jpg",
-      "full": "thumbs/13.lg.jpg",
-      "w": 1200,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1920,
-      "md": "thumbs/13.md.jpg",
-      "md_w": 900,
-      "shot": "1/60s \u00b7 f/1.8 \u00b7 ISO 800 \u00b7 24mm",
-      "title": "Airport sign reading 'Exit to Iceland'"
     }
   ]
 }

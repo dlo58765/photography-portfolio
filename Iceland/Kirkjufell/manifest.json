@@ -49,6 +49,18 @@
       "title": "Lone hiker looking over mossy lava and water"
     },
     {
+      "thumb": "thumbs/4_1_dsc00524.jpg",
+      "full": "4_1_DSC00524.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/4_1_dsc00524.md.jpg",
+      "md_w": 1200,
+      "shot": "1/500s \u00b7 f/6.3 \u00b7 ISO 400 \u00b7 73mm",
+      "title": "Moss-covered lava below red and grey volcanic cones"
+    },
+    {
       "thumb": "thumbs/5.jpg",
       "full": "5.jpg",
       "w": 1069,
@@ -85,6 +97,18 @@
       "title": "Low green plants on grey rock, autumn moor beyond"
     },
     {
+      "thumb": "thumbs/7_1_img_8862.jpg",
+      "full": "7_1_IMG_8862.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/7_1_img_8862.md.jpg",
+      "md_w": 1200,
+      "shot": "1/60s \u00b7 f/2.8 \u00b7 ISO 320 \u00b7 77mm",
+      "title": "Gravel track winding through red heath toward snowy peaks"
+    },
+    {
       "thumb": "thumbs/8.jpg",
       "full": "thumbs/8.lg.jpg",
       "w": 1200,
@@ -119,6 +143,18 @@
       "md_w": 1200,
       "shot": "1/500s \u00b7 f/6.3 \u00b7 ISO 400 \u00b7 296mm",
       "title": "Photographer climbing through red autumn heath above a lake"
+    },
+    {
+      "thumb": "thumbs/10_1_img_8729.jpg",
+      "full": "10_1_IMG_8729.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/10_1_img_8729.md.jpg",
+      "md_w": 1200,
+      "shot": "1/1238s \u00b7 f/1.8 \u00b7 ISO 64 \u00b7 64mm",
+      "title": "Road curving over a causeway between lakes and bare hills"
     }
   ]
 }

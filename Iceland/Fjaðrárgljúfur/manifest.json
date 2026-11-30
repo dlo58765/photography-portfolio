@@ -2,15 +2,16 @@
   "cover": null,
   "frames": [
     {
-      "thumb": "thumbs/s__458907727_0.jpg",
-      "full": "S__458907727_0.jpg",
+      "thumb": "thumbs/s__458907727_0_img_0919.jpg",
+      "full": "S__458907727_0_IMG_0919.jpg",
       "w": 1600,
       "h": 900,
       "shape": "wide",
-      "full_w": 2730,
-      "md": "thumbs/s__458907727_0.md.jpg",
+      "full_w": 2048,
+      "md": "thumbs/s__458907727_0_img_0919.md.jpg",
       "md_w": 1200,
-      "title": "Light snow on the rim above the winding canyon"
+      "shot": "1/189s \u00b7 f/1.8 \u00b7 ISO 64 \u00b7 24mm",
+      "title": "Snow-dusted ledge above a bend of the Fja\u00f0r\u00e1"
     },
     {
       "thumb": "thumbs/s__458907728_0.jpg",
@@ -35,15 +36,16 @@
       "title": "Fja\u00f0r\u00e1 river threading between moss-covered rock towers"
     },
     {
-      "thumb": "thumbs/s__458907731_0.jpg",
-      "full": "S__458907731_0.jpg",
+      "thumb": "thumbs/s__458907731_0_img_0865.jpg",
+      "full": "S__458907731_0_IMG_0865.jpg",
       "w": 1600,
-      "h": 900,
+      "h": 1200,
       "shape": "wide",
-      "full_w": 2730,
-      "md": "thumbs/s__458907731_0.md.jpg",
+      "full_w": 2048,
+      "md": "thumbs/s__458907731_0_img_0865.md.jpg",
       "md_w": 1200,
-      "title": "Moss-clad rock fins lining the gorge in grey light"
+      "shot": "1/287s \u00b7 f/1.8 \u00b7 ISO 80 \u00b7 24mm",
+      "title": "Fja\u00f0r\u00e1 curving between moss-clad cliffs"
     },
     {
       "thumb": "thumbs/s__458907732_0.jpg",
@@ -99,6 +101,30 @@
       "md": "thumbs/s__458907736_0.md.jpg",
       "md_w": 1200,
       "title": "Hooded figure watching water pour over a broad rock lip"
+    },
+    {
+      "thumb": "thumbs/s__458907736_0_1_img_0913.jpg",
+      "full": "S__458907736_0_1_IMG_0913.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/s__458907736_0_1_img_0913.md.jpg",
+      "md_w": 1200,
+      "shot": "1/99s \u00b7 f/2.2 \u00b7 ISO 125 \u00b7 14mm",
+      "title": "Waterfall plunging into a green pool between mossy walls"
+    },
+    {
+      "thumb": "thumbs/s__458907736_0_2_dsc01699.jpg",
+      "full": "S__458907736_0_2_DSC01699.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/s__458907736_0_2_dsc01699.md.jpg",
+      "md_w": 1200,
+      "shot": "1/640s \u00b7 f/5 \u00b7 ISO 160 \u00b7 40mm",
+      "title": "Foss \u00e1 S\u00ed\u00f0u spilling down sunlit cliffs"
     }
   ]
 }
