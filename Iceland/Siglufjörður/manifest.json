@@ -24,6 +24,18 @@
       "title": "Fresh snow on a ridge rising straight from the fjord"
     },
     {
+      "thumb": "thumbs/2_1_img_9236.jpg",
+      "full": "2_1_IMG_9236.jpg",
+      "w": 1600,
+      "h": 900,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/2_1_img_9236.md.jpg",
+      "md_w": 1200,
+      "shot": "1/3413s \u00b7 f/1.8 \u00b7 ISO 100 \u00b7 24mm",
+      "title": "A picnic table on the fjord shore below snow-capped peaks"
+    },
+    {
       "thumb": "thumbs/3_dsc00814.jpg",
       "full": "3_DSC00814.jpg",
       "w": 1600,
@@ -103,6 +115,17 @@
       "md_w": 675,
       "shot": "1/442s \u00b7 f/2.8 \u00b7 ISO 25 \u00b7 77mm",
       "title": "Road vanishing into the tunnel beneath a snow-capped slope"
+    },
+    {
+      "thumb": "thumbs/8_2_img_9273.jpg",
+      "full": "8_2_IMG_9273.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 2048,
+      "md": "thumbs/8_2_img_9273.md.jpg",
+      "md_w": 1200,
+      "title": "Through the windscreen: two figures facing a snowy range across the fjord"
     }
   ]
 }
