@@ -98,16 +98,28 @@
       "title": "Kabelv\u00e5g rooftops around a large wooden church"
     },
     {
-      "thumb": "thumbs/dsc08880.jpg",
-      "full": "DSC08880.JPG",
+      "thumb": "thumbs/dsc08878_1_dsc08876.jpg",
+      "full": "DSC08878_1_DSC08876.jpg",
       "w": 1600,
-      "h": 1069,
+      "h": 1066,
       "shape": "wide",
       "full_w": 1616,
-      "md": "thumbs/dsc08880.md.jpg",
+      "md": "thumbs/dsc08878_1_dsc08876.md.jpg",
       "md_w": 1200,
       "shot": "1/125s \u00b7 f/9 \u00b7 ISO 100 \u00b7 28mm",
-      "title": "Brown heath above a frozen lake in flat grey light"
+      "title": "Hiker resting on a rock above frozen lakes and a glittering sea"
+    },
+    {
+      "thumb": "thumbs/dsc08880_0_dsc08885.jpg",
+      "full": "DSC08880_0_DSC08885.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc08880_0_dsc08885.md.jpg",
+      "md_w": 1200,
+      "shot": "1/125s \u00b7 f/8 \u00b7 ISO 100 \u00b7 30mm",
+      "title": "Frozen lakes, dark spruce ridges and snowy peaks from the ridge"
     },
     {
       "thumb": "thumbs/dsc08881.jpg",
@@ -336,6 +348,30 @@
       "md_w": 1200,
       "shot": "1/160s \u00b7 f/10 \u00b7 ISO 100 \u00b7 58mm",
       "title": "Small red-clad hiker on the snowy ridge above the sea"
+    },
+    {
+      "thumb": "thumbs/dsc08956_1_img_2050.jpg",
+      "full": "DSC08956_1_IMG_2050.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc08956_1_img_2050.md.jpg",
+      "md_w": 1200,
+      "shot": "1/4405s \u00b7 f/1.8 \u00b7 ISO 100 \u00b7 24mm",
+      "title": "Hiker descending through birch scrub, Svolv\u00e6r and island peaks beyond"
+    },
+    {
+      "thumb": "thumbs/dsc08956_2_dsc08965.jpg",
+      "full": "DSC08956_2_DSC08965.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc08956_2_dsc08965.md.jpg",
+      "md_w": 1200,
+      "shot": "1/125s \u00b7 f/7.1 \u00b7 ISO 100 \u00b7 71mm",
+      "title": "Empty road leading toward sunlit snowy peaks near Svolv\u00e6r"
     }
   ]
 }

@@ -14,16 +14,28 @@
       "title": "Snow-covered plateau and frozen lakes from a plane window"
     },
     {
-      "thumb": "thumbs/02.jpg",
-      "full": "02.jpg",
+      "thumb": "thumbs/01_1_dsc05821.jpg",
+      "full": "01_1_DSC05821.jpg",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1077,
+      "md": "thumbs/01_1_dsc05821.md.jpg",
+      "md_w": 800,
+      "shot": "1/320s \u00b7 f/10 \u00b7 ISO 100 \u00b7 60mm",
+      "title": "Wind-carved snow ridges and a frozen lake far below"
+    },
+    {
+      "thumb": "thumbs/02_0_dsc05870.jpg",
+      "full": "02_0_DSC05870.jpg",
       "w": 1600,
-      "h": 1069,
+      "h": 1066,
       "shape": "wide",
       "full_w": 1616,
-      "md": "thumbs/02.md.jpg",
+      "md": "thumbs/02_0_dsc05870.md.jpg",
       "md_w": 1200,
-      "shot": "1/40s \u00b7 f/4.5 \u00b7 ISO 25600 \u00b7 54mm",
-      "title": "City lights across the strait, framed by spruce at dusk"
+      "shot": "1/30s \u00b7 f/1.4 \u00b7 ISO 16000 \u00b7 24mm",
+      "title": "Aurora over spruce lit orange by street lamps"
     },
     {
       "thumb": "thumbs/03.jpg",
@@ -62,6 +74,66 @@
       "title": "Snowy summit with buildings, seen through spruce branches"
     },
     {
+      "thumb": "thumbs/05_1_dsc05926.jpg",
+      "full": "05_1_DSC05926.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/05_1_dsc05926.md.jpg",
+      "md_w": 1200,
+      "shot": "1/500s \u00b7 f/8 \u00b7 ISO 400 \u00b7 154mm",
+      "title": "Spruce, fjord and a snowy peak above the rooftops"
+    },
+    {
+      "thumb": "thumbs/05_2_dsc05966.jpg",
+      "full": "05_2_DSC05966.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/05_2_dsc05966.md.jpg",
+      "md_w": 1200,
+      "shot": "1/2000s \u00b7 f/5 \u00b7 ISO 400 \u00b7 91mm",
+      "title": "Sitting by the marina, the Arctic Cathedral across the water"
+    },
+    {
+      "thumb": "thumbs/05_3_img_7080.jpg",
+      "full": "05_3_IMG_7080.jpg",
+      "w": 1200,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1212,
+      "md": "thumbs/05_3_img_7080.md.jpg",
+      "md_w": 900,
+      "shot": "1/988s \u00b7 f/1.8 \u00b7 ISO 100 \u00b7 24mm",
+      "title": "Wooden shopfront with reindeer figures in the snow"
+    },
+    {
+      "thumb": "thumbs/05_4_dsc05996.jpg",
+      "full": "05_4_DSC05996.jpg",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1077,
+      "md": "thumbs/05_4_dsc05996.md.jpg",
+      "md_w": 800,
+      "shot": "1/200s \u00b7 f/6.3 \u00b7 ISO 100 \u00b7 165mm",
+      "title": "Ducks asleep on a snowy pontoon beside an orange reflection"
+    },
+    {
+      "thumb": "thumbs/05_5_dsc05987.jpg",
+      "full": "05_5_DSC05987.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/05_5_dsc05987.md.jpg",
+      "md_w": 1200,
+      "shot": "1/160s \u00b7 f/8 \u00b7 ISO 100 \u00b7 83mm",
+      "title": "Harbour pontoon with the bridge and Arctic Cathedral beyond"
+    },
+    {
       "thumb": "thumbs/06.jpg",
       "full": "06.jpg",
       "w": 1600,
@@ -86,16 +158,16 @@
       "title": "Arctic Cathedral and bridge below snowy hills in low sun"
     },
     {
-      "thumb": "thumbs/08.jpg",
-      "full": "08.jpg",
+      "thumb": "thumbs/08_0_dsc06047.jpg",
+      "full": "08_0_DSC06047.jpg",
       "w": 1600,
-      "h": 1069,
+      "h": 1066,
       "shape": "wide",
       "full_w": 1616,
-      "md": "thumbs/08.md.jpg",
+      "md": "thumbs/08_0_dsc06047.md.jpg",
       "md_w": 1200,
-      "shot": "1/320s \u00b7 f/5.6 \u00b7 ISO 100 \u00b7 76mm",
-      "title": "City across the strait from high above in low sun"
+      "shot": "1/125s \u00b7 f/8 \u00b7 ISO 100 \u00b7 36mm",
+      "title": "Hikers on the slope above the city and strait"
     },
     {
       "thumb": "thumbs/09.jpg",
@@ -120,6 +192,66 @@
       "md_w": 1200,
       "shot": "1/100s \u00b7 f/7.1 \u00b7 ISO 400 \u00b7 110mm",
       "title": "Hooded hiker with camera overlooking the strait and peaks"
+    },
+    {
+      "thumb": "thumbs/10_1_dsc06087.jpg",
+      "full": "10_1_DSC06087.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/10_1_dsc06087.md.jpg",
+      "md_w": 1200,
+      "shot": "1/250s \u00b7 f/7.1 \u00b7 ISO 400 \u00b7 53mm",
+      "title": "Spindrift over the Storsteinen ledge, visitors along the rail"
+    },
+    {
+      "thumb": "thumbs/10_2_dsc06114.jpg",
+      "full": "10_2_DSC06114.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/10_2_dsc06114.md.jpg",
+      "md_w": 1200,
+      "shot": "1/160s \u00b7 f/3.2 \u00b7 ISO 10000 \u00b7 35mm",
+      "title": "City lights spreading across the island at blue hour"
+    },
+    {
+      "thumb": "thumbs/10_3_dsc06115.jpg",
+      "full": "10_3_DSC06115.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/10_3_dsc06115.md.jpg",
+      "md_w": 1200,
+      "shot": "1/80s \u00b7 f/5 \u00b7 ISO 12800 \u00b7 141mm",
+      "title": "Arctic Cathedral and bridge lights from above at blue hour"
+    },
+    {
+      "thumb": "thumbs/10_4_dsc06140.jpg",
+      "full": "10_4_DSC06140.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/10_4_dsc06140.md.jpg",
+      "md_w": 1200,
+      "shot": "1/50s \u00b7 f/3.2 \u00b7 ISO 12800 \u00b7 39mm",
+      "title": "Hooded figure looking down on Troms\u00f8's lights at blue hour"
+    },
+    {
+      "thumb": "thumbs/10_5_img_7229.jpg",
+      "full": "10_5_IMG_7229.jpg",
+      "w": 1200,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1212,
+      "md": "thumbs/10_5_img_7229.md.jpg",
+      "md_w": 900,
+      "shot": "1/14s \u00b7 f/1.8 \u00b7 ISO 1250 \u00b7 24mm",
+      "title": "Arctic Cathedral lit at night, a lone figure before it"
     }
   ]
 }

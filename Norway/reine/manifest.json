@@ -14,16 +14,16 @@
       "title": "Feet up by tall windows facing misty granite peaks"
     },
     {
-      "thumb": "thumbs/02.jpg",
-      "full": "02.jpg",
+      "thumb": "thumbs/02_0_dsc08419.jpg",
+      "full": "02_0_DSC08419.jpg",
       "w": 1600,
-      "h": 1069,
+      "h": 1066,
       "shape": "wide",
       "full_w": 1616,
-      "md": "thumbs/02.md.jpg",
+      "md": "thumbs/02_0_dsc08419.md.jpg",
       "md_w": 1200,
-      "shot": "1/160s \u00b7 f/2 \u00b7 ISO 8000 \u00b7 24mm",
-      "title": "Moored boats on a lit pontoon at blue hour"
+      "shot": "1.6s \u00b7 f/3.2 \u00b7 ISO 100 \u00b7 24mm",
+      "title": "Peak and lit cabins mirrored in a still harbour at blue hour"
     },
     {
       "thumb": "thumbs/03.jpg",
@@ -38,16 +38,28 @@
       "title": "Painting of a red cabin and peak beside a window"
     },
     {
-      "thumb": "thumbs/04.jpg",
-      "full": "04.jpg",
-      "w": 1069,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1080,
-      "md": "thumbs/04.md.jpg",
-      "md_w": 802,
-      "shot": "1/20s \u00b7 f/7.1 \u00b7 ISO 100 \u00b7 40mm",
-      "title": "Living room with a drying rack and grey sea view"
+      "thumb": "thumbs/04_0_dsc08474.jpg",
+      "full": "04_0_DSC08474.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/04_0_dsc08474.md.jpg",
+      "md_w": 1200,
+      "shot": "1/160s \u00b7 f/2 \u00b7 ISO 1600 \u00b7 24mm",
+      "title": "Lamp-lit corner lounge with windows onto the harbour at dusk"
+    },
+    {
+      "thumb": "thumbs/04_1_dsc08277.jpg",
+      "full": "04_1_DSC08277.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/04_1_dsc08277.md.jpg",
+      "md_w": 1200,
+      "shot": "1/30s \u00b7 f/7.1 \u00b7 ISO 100 \u00b7 76mm",
+      "title": "Fishing boats and red cabins in a mist-filled harbour"
     },
     {
       "thumb": "thumbs/05.jpg",
@@ -62,6 +74,18 @@
       "title": "Red cabins on a rocky point beneath a mist-shrouded peak"
     },
     {
+      "thumb": "thumbs/05_1_img_1118.jpg",
+      "full": "05_1_IMG_1118.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/05_1_img_1118.md.jpg",
+      "md_w": 1200,
+      "shot": "1/1098s \u00b7 f/1.8 \u00b7 ISO 100 \u00b7 24mm",
+      "title": "Peak floating above low cloud, mirrored in a calm fjord"
+    },
+    {
       "thumb": "thumbs/06.jpg",
       "full": "06.jpg",
       "w": 1600,
@@ -72,6 +96,18 @@
       "md_w": 1200,
       "shot": "1/100s \u00b7 f/5.6 \u00b7 ISO 100 \u00b7 64mm",
       "title": "Lone red house on the shore beneath drifting mist"
+    },
+    {
+      "thumb": "thumbs/06_1_dsc08326.jpg",
+      "full": "06_1_DSC08326.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/06_1_dsc08326.md.jpg",
+      "md_w": 1200,
+      "shot": "1/100s \u00b7 f/4.5 \u00b7 ISO 100 \u00b7 63mm",
+      "title": "Row of ochre cabins on stilts at Sakris\u00f8y, mist above"
     },
     {
       "thumb": "thumbs/07.jpg",
@@ -144,6 +180,18 @@
       "md_w": 802,
       "shot": "1/2s \u00b7 f/10 \u00b7 ISO 50 \u00b7 28mm",
       "title": "Surf swirling below red cabins and a granite peak"
+    },
+    {
+      "thumb": "thumbs/12_1_dsc08649.jpg",
+      "full": "12_1_DSC08649.JPG",
+      "w": 1069,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1080,
+      "md": "thumbs/12_1_dsc08649.md.jpg",
+      "md_w": 802,
+      "shot": "1/25s \u00b7 f/11 \u00b7 ISO 200 \u00b7 24mm",
+      "title": "Red cabins on a rocky point under flat grey light"
     },
     {
       "thumb": "thumbs/13.jpg",
@@ -242,6 +290,18 @@
       "title": "Bridge spanning the sound at blue hour, snowy peaks beyond"
     },
     {
+      "thumb": "thumbs/20_1_dsc08541.jpg",
+      "full": "20_1_DSC08541.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/20_1_dsc08541.md.jpg",
+      "md_w": 1200,
+      "shot": "1/25s \u00b7 f/3.5 \u00b7 ISO 12800 \u00b7 44mm",
+      "title": "White houses lit at blue hour below snowy peaks"
+    },
+    {
       "thumb": "thumbs/21.jpg",
       "full": "21.jpg",
       "w": 1600,
@@ -264,6 +324,30 @@
       "md_w": 802,
       "shot": "1/100s \u00b7 f/4.5 \u00b7 ISO 500 \u00b7 94mm",
       "title": "Spiny sea urchin on weathered wooden boards"
+    },
+    {
+      "thumb": "thumbs/dsc08225_1_dsc08574.jpg",
+      "full": "DSC08225_1_DSC08574.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc08225_1_dsc08574.md.jpg",
+      "md_w": 1200,
+      "shot": "5s \u00b7 f/2.2 \u00b7 ISO 1600 \u00b7 24mm",
+      "title": "Green aurora curtain above the shoreline rocks at night"
+    },
+    {
+      "thumb": "thumbs/dsc08225_2_dsc08589.jpg",
+      "full": "DSC08225_2_DSC08589.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc08225_2_dsc08589.md.jpg",
+      "md_w": 1200,
+      "shot": "2s \u00b7 f/1.4 \u00b7 ISO 1600 \u00b7 24mm",
+      "title": "Standing on the shore rocks under the northern lights"
     },
     {
       "thumb": "thumbs/dsc08602.jpg",
@@ -290,6 +374,18 @@
       "title": "Waves foaming over rocks below lit cabins at night"
     },
     {
+      "thumb": "thumbs/dsc08606_1_dsc08631.jpg",
+      "full": "DSC08606_1_DSC08631.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc08606_1_dsc08631.md.jpg",
+      "md_w": 1200,
+      "shot": "1.6s \u00b7 f/2.2 \u00b7 ISO 1600 \u00b7 24mm",
+      "title": "Faint aurora over the harbour, a sailboat moored below"
+    },
+    {
       "thumb": "thumbs/dsc08639.jpg",
       "full": "DSC08639.JPG",
       "w": 1600,
@@ -312,18 +408,6 @@
       "md_w": 1200,
       "shot": "1/25s \u00b7 f/11 \u00b7 ISO 200 \u00b7 24mm",
       "title": "Walker crossing a bridge between snowy peaks, grey sky"
-    },
-    {
-      "thumb": "thumbs/dsc08649.jpg",
-      "full": "DSC08649.JPG",
-      "w": 1069,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1080,
-      "md": "thumbs/dsc08649.md.jpg",
-      "md_w": 802,
-      "shot": "1/25s \u00b7 f/11 \u00b7 ISO 200 \u00b7 24mm",
-      "title": "Red cabins on a rocky point under flat grey light"
     },
     {
       "thumb": "thumbs/dsc08662.jpg",
@@ -420,6 +504,18 @@
       "md_w": 1200,
       "shot": "1/160s \u00b7 f/5.6 \u00b7 ISO 200 \u00b7 160mm",
       "title": "Empty drying racks by the water, workers in orange"
+    },
+    {
+      "thumb": "thumbs/dsc08716_1_dsc08723.jpg",
+      "full": "DSC08716_1_DSC08723.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc08716_1_dsc08723.md.jpg",
+      "md_w": 1200,
+      "shot": "1/125s \u00b7 f/5.6 \u00b7 ISO 100 \u00b7 88mm",
+      "title": "Road winding toward a surf beach beneath misty snowy peaks"
     },
     {
       "thumb": "thumbs/dsc08734.jpg",

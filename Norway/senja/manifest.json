@@ -2,6 +2,42 @@
   "cover": null,
   "frames": [
     {
+      "thumb": "thumbs/0_1_img_9201.jpg",
+      "full": "0_1_IMG_9201.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/0_1_img_9201.md.jpg",
+      "md_w": 1200,
+      "shot": "1/850s \u00b7 f/1.6 \u00b7 ISO 50 \u00b7 41mm",
+      "title": "Jagged ridge across a dark fjord under afternoon cloud"
+    },
+    {
+      "thumb": "thumbs/0_2_dsc06298.jpg",
+      "full": "0_2_DSC06298.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/0_2_dsc06298.md.jpg",
+      "md_w": 1200,
+      "shot": "1/160s \u00b7 f/4.5 \u00b7 ISO 250 \u00b7 95mm",
+      "title": "Figure in a grey down jacket before a sunlit snowy mountain"
+    },
+    {
+      "thumb": "thumbs/0_3_dsc06321.jpg",
+      "full": "0_3_DSC06321.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/0_3_dsc06321.md.jpg",
+      "md_w": 1200,
+      "shot": "1/160s \u00b7 f/4 \u00b7 ISO 200 \u00b7 41mm",
+      "title": "Snow-covered jetty pointing towards jagged peaks at dusk"
+    },
+    {
       "thumb": "thumbs/01.jpg",
       "full": "01.jpg",
       "w": 1600,
@@ -38,6 +74,54 @@
       "title": "Village lights reflected in the fjord at night"
     },
     {
+      "thumb": "thumbs/03_1_dsc06379.jpg",
+      "full": "03_1_DSC06379.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/03_1_dsc06379.md.jpg",
+      "md_w": 1200,
+      "shot": "1/13s \u00b7 f/3.2 \u00b7 ISO 12800 \u00b7 35mm",
+      "title": "Holding up a light by the fjord, village lights across the water"
+    },
+    {
+      "thumb": "thumbs/03_2_dsc06385.jpg",
+      "full": "03_2_DSC06385.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/03_2_dsc06385.md.jpg",
+      "md_w": 1200,
+      "shot": "1/13s \u00b7 f/3.2 \u00b7 ISO 12800 \u00b7 42mm",
+      "title": "A small light held up against the dark fjord and peaks"
+    },
+    {
+      "thumb": "thumbs/03_3_dsc06369.jpg",
+      "full": "03_3_DSC06369.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/03_3_dsc06369.md.jpg",
+      "md_w": 1200,
+      "shot": "0.6s \u00b7 f/4.5 \u00b7 ISO 12800 \u00b7 95mm",
+      "title": "A tiny figure with a light on the seawall below snowy mountains"
+    },
+    {
+      "thumb": "thumbs/03_4_dsc06445.jpg",
+      "full": "03_4_DSC06445.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/03_4_dsc06445.md.jpg",
+      "md_w": 1200,
+      "shot": "1/200s \u00b7 f/5.6 \u00b7 ISO 5000 \u00b7 28mm",
+      "title": "Snowy rooftops and a pointed peak in the blue before dawn"
+    },
+    {
       "thumb": "thumbs/04.jpg",
       "full": "04.jpg",
       "w": 1600,
@@ -50,16 +134,28 @@
       "title": "Red snow pole and boulders facing a steep mountain wall"
     },
     {
-      "thumb": "thumbs/05.jpg",
-      "full": "05.jpg",
+      "thumb": "thumbs/05_0_dsc06501.jpg",
+      "full": "05_0_DSC06501.jpg",
       "w": 1600,
-      "h": 1069,
+      "h": 1066,
       "shape": "wide",
       "full_w": 1616,
-      "md": "thumbs/05.md.jpg",
+      "md": "thumbs/05_0_dsc06501.md.jpg",
       "md_w": 1200,
-      "shot": "1/160s \u00b7 f/5 \u00b7 ISO 50 \u00b7 38mm",
-      "title": "Icy village road leading to snowy peaks in hazy sun"
+      "shot": "1/160s \u00b7 f/5 \u00b7 ISO 50 \u00b7 73mm",
+      "title": "Icy road curving beneath a sunlit cliff wall"
+    },
+    {
+      "thumb": "thumbs/05_1_dsc06522.jpg",
+      "full": "05_1_DSC06522.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/05_1_dsc06522.md.jpg",
+      "md_w": 1200,
+      "shot": "1/250s \u00b7 f/10 \u00b7 ISO 100 \u00b7 28mm",
+      "title": "Segla's rock fin above the fjord, seen from Hesten"
     },
     {
       "thumb": "thumbs/06.jpg",
@@ -74,6 +170,42 @@
       "title": "Village along a deep-blue fjord beneath snowy peaks"
     },
     {
+      "thumb": "thumbs/06_1_dsc06533.jpg",
+      "full": "06_1_DSC06533.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/06_1_dsc06533.md.jpg",
+      "md_w": 1200,
+      "shot": "1/400s \u00b7 f/10 \u00b7 ISO 100 \u00b7 28mm",
+      "title": "Sun glare on the fjord below snowy peaks, seen from Hesten"
+    },
+    {
+      "thumb": "thumbs/06_2_img_8387.jpg",
+      "full": "06_2_IMG_8387.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/06_2_img_8387.md.jpg",
+      "md_w": 1200,
+      "shot": "1/885s \u00b7 f/1.9 \u00b7 ISO 25 \u00b7 23mm",
+      "title": "Summit selfie on Hesten, Segla's rock fin behind"
+    },
+    {
+      "thumb": "thumbs/06_3_dsc06541.jpg",
+      "full": "06_3_DSC06541.jpg",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1077,
+      "md": "thumbs/06_3_dsc06541.md.jpg",
+      "md_w": 800,
+      "shot": "1/160s \u00b7 f/10 \u00b7 ISO 100 \u00b7 30mm",
+      "title": "Hiker in a red hat watching a group below Segla"
+    },
+    {
       "thumb": "thumbs/07.jpg",
       "full": "07.jpg",
       "w": 1069,
@@ -84,6 +216,18 @@
       "md_w": 802,
       "shot": "1/200s \u00b7 f/10 \u00b7 ISO 100 \u00b7 33mm",
       "title": "Segla's sheer rock fin against a blue sky"
+    },
+    {
+      "thumb": "thumbs/07_1_dsc06546.jpg",
+      "full": "07_1_DSC06546.jpg",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1077,
+      "md": "thumbs/07_1_dsc06546.md.jpg",
+      "md_w": 800,
+      "shot": "1/400s \u00b7 f/10 \u00b7 ISO 100 \u00b7 52mm",
+      "title": "Lone birch on a snowy ridge below a sharp summit"
     },
     {
       "thumb": "thumbs/10.jpg",

@@ -2,6 +2,18 @@
   "cover": null,
   "frames": [
     {
+      "thumb": "thumbs/0_1_dsc06843.jpg",
+      "full": "0_1_DSC06843.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/0_1_dsc06843.md.jpg",
+      "md_w": 1200,
+      "shot": "1/200s \u00b7 f/9 \u00b7 ISO 100 \u00b7 95mm",
+      "title": "Snowy mountains across a deep-blue fjord near Bjerkvik"
+    },
+    {
       "thumb": "thumbs/dsc06866.jpg",
       "full": "DSC06866.JPG",
       "w": 1600,
@@ -98,6 +110,18 @@
       "title": "Moored vessel with deck lights on at blue hour"
     },
     {
+      "thumb": "thumbs/dsc06932_1_dsc06952.jpg",
+      "full": "DSC06932_1_DSC06952.JPG",
+      "w": 1069,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1080,
+      "md": "thumbs/dsc06932_1_dsc06952.md.jpg",
+      "md_w": 802,
+      "shot": "1/20s \u00b7 f/8 \u00b7 ISO 400 \u00b7 79mm",
+      "title": "Ship's mast and wheelhouse against a deep blue night"
+    },
+    {
       "thumb": "thumbs/dsc06946.jpg",
       "full": "DSC06946.JPG",
       "w": 1600,
@@ -146,18 +170,6 @@
       "title": "Modern waterfront block lit up at blue hour"
     },
     {
-      "thumb": "thumbs/dsc06952.jpg",
-      "full": "DSC06952.JPG",
-      "w": 1069,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1080,
-      "md": "thumbs/dsc06952.md.jpg",
-      "md_w": 802,
-      "shot": "1/20s \u00b7 f/8 \u00b7 ISO 400 \u00b7 79mm",
-      "title": "Ship's mast and wheelhouse against a deep blue night"
-    },
-    {
       "thumb": "thumbs/dsc06968.jpg",
       "full": "DSC06968.JPG",
       "w": 1600,
@@ -194,16 +206,16 @@
       "title": "Overcast harbour view through a rain-flecked window"
     },
     {
-      "thumb": "thumbs/dsc06977.jpg",
-      "full": "DSC06977.JPG",
+      "thumb": "thumbs/dsc06977_0_dsc06980.jpg",
+      "full": "DSC06977_0_DSC06980.jpg",
       "w": 1600,
-      "h": 1069,
+      "h": 1066,
       "shape": "wide",
       "full_w": 1616,
-      "md": "thumbs/dsc06977.md.jpg",
+      "md": "thumbs/dsc06977_0_dsc06980.md.jpg",
       "md_w": 1200,
-      "shot": "1/15s \u00b7 f/14 \u00b7 ISO 160 \u00b7 200mm",
-      "title": "Wheel loader and red truck in a snowy yard"
+      "shot": "1/80s \u00b7 f/4.5 \u00b7 ISO 250 \u00b7 79mm",
+      "title": "Red-and-white vessel in a dry dock, shipyard yard beyond"
     },
     {
       "thumb": "thumbs/dsc06978.jpg",

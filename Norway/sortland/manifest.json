@@ -2,6 +2,18 @@
   "cover": null,
   "frames": [
     {
+      "thumb": "thumbs/0_1_dsc08991.jpg",
+      "full": "0_1_DSC08991.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/0_1_dsc08991.md.jpg",
+      "md_w": 1200,
+      "shot": "1/160s \u00b7 f/4.5 \u00b7 ISO 800 \u00b7 102mm",
+      "title": "Sortland across the sound, wind turbines on the snowy ridge"
+    },
+    {
       "thumb": "thumbs/dsc08993.jpg",
       "full": "DSC08993.JPG",
       "w": 1600,
@@ -50,6 +62,54 @@
       "title": "Breakfast plate of croissant, ham and beetroot"
     },
     {
+      "thumb": "thumbs/dsc09013_1_dsc09021.jpg",
+      "full": "DSC09013_1_DSC09021.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc09013_1_dsc09021.md.jpg",
+      "md_w": 1200,
+      "shot": "1/250s \u00b7 f/7.1 \u00b7 ISO 100 \u00b7 24mm",
+      "title": "Silhouette at a caf\u00e9 window, harbour and clouds beyond"
+    },
+    {
+      "thumb": "thumbs/dsc09013_2_dsc09025.jpg",
+      "full": "DSC09013_2_DSC09025.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc09013_2_dsc09025.md.jpg",
+      "md_w": 1200,
+      "shot": "1/5000s \u00b7 f/5.6 \u00b7 ISO 500 \u00b7 98mm",
+      "title": "Walkers on the waterfront pier under shafts of light"
+    },
+    {
+      "thumb": "thumbs/dsc09013_3_dsc09028.jpg",
+      "full": "DSC09013_3_DSC09028.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc09013_3_dsc09028.md.jpg",
+      "md_w": 1200,
+      "shot": "1/200s \u00b7 f/7.1 \u00b7 ISO 100 \u00b7 130mm",
+      "title": "Red fishing boat with orange buoys, Sortland Bridge beyond"
+    },
+    {
+      "thumb": "thumbs/dsc09013_4_dsc09029.jpg",
+      "full": "DSC09013_4_DSC09029.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc09013_4_dsc09029.md.jpg",
+      "md_w": 1200,
+      "shot": "1/160s \u00b7 f/9 \u00b7 ISO 100 \u00b7 78mm",
+      "title": "Blue, red and ochre wooden buildings at a town street corner"
+    },
+    {
       "thumb": "thumbs/dsc09039.jpg",
       "full": "DSC09039.JPG",
       "w": 1600,
@@ -96,6 +156,30 @@
       "md_w": 1200,
       "shot": "1/100s \u00b7 f/10 \u00b7 ISO 100 \u00b7 141mm",
       "title": "Cruise ship with a painted bow, the long bridge beyond"
+    },
+    {
+      "thumb": "thumbs/dsc09071_1_dsc09081.jpg",
+      "full": "DSC09071_1_DSC09081.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc09071_1_dsc09081.md.jpg",
+      "md_w": 1200,
+      "shot": "1/100s \u00b7 f/10 \u00b7 ISO 100 \u00b7 28mm",
+      "title": "Floating pontoons on choppy blue water, fishing boats at the quay"
+    },
+    {
+      "thumb": "thumbs/dsc09071_2_img_2374.jpg",
+      "full": "DSC09071_2_IMG_2374.jpg",
+      "w": 1200,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1212,
+      "md": "thumbs/dsc09071_2_img_2374.md.jpg",
+      "md_w": 900,
+      "shot": "1/60s \u00b7 f/1.8 \u00b7 ISO 125 \u00b7 24mm",
+      "title": "Red pillars, pews and chandeliers inside the town church"
     },
     {
       "thumb": "thumbs/dsc09094.jpg",

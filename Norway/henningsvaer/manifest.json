@@ -2,16 +2,28 @@
   "cover": null,
   "frames": [
     {
-      "thumb": "thumbs/dsc08748.jpg",
-      "full": "DSC08748.JPG",
+      "thumb": "thumbs/dsc08748_0_dsc08743.jpg",
+      "full": "DSC08748_0_DSC08743.jpg",
       "w": 1600,
-      "h": 1069,
+      "h": 1066,
       "shape": "wide",
       "full_w": 1616,
-      "md": "thumbs/dsc08748.md.jpg",
+      "md": "thumbs/dsc08748_0_dsc08743.md.jpg",
       "md_w": 1200,
-      "shot": "1/160s \u00b7 f/5 \u00b7 ISO 12800 \u00b7 117mm",
-      "title": "Waterfront houses and boats below cloud-capped mountains at dusk"
+      "shot": "1/160s \u00b7 f/5.6 \u00b7 ISO 12800 \u00b7 160mm",
+      "title": "Orange fishing boat entering the harbour below a mist-wrapped mountain wall"
+    },
+    {
+      "thumb": "thumbs/dsc08748_1_dsc08747.jpg",
+      "full": "DSC08748_1_DSC08747.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc08748_1_dsc08747.md.jpg",
+      "md_w": 1200,
+      "shot": "1/100s \u00b7 f/5.6 \u00b7 ISO 12800 \u00b7 200mm",
+      "title": "Gull perched on the peeling boards of an old fishing shed"
     },
     {
       "thumb": "thumbs/dsc08749.jpg",
@@ -110,6 +122,18 @@
       "title": "Village lights beyond a rock breakwater at dusk"
     },
     {
+      "thumb": "thumbs/dsc08781_1_dsc08782.jpg",
+      "full": "DSC08781_1_DSC08782.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc08781_1_dsc08782.md.jpg",
+      "md_w": 1200,
+      "shot": "1/25s \u00b7 f/3.2 \u00b7 ISO 12800 \u00b7 38mm",
+      "title": "Lattice mast on a dark skerry under a breaking evening sky"
+    },
+    {
       "thumb": "thumbs/dsc08783.jpg",
       "full": "DSC08783.JPG",
       "w": 1600,
@@ -122,16 +146,16 @@
       "title": "Bare shrubs framing the lit village at nightfall"
     },
     {
-      "thumb": "thumbs/dsc08786.jpg",
-      "full": "DSC08786.JPG",
+      "thumb": "thumbs/dsc08786_0_dsc08785.jpg",
+      "full": "DSC08786_0_DSC08785.jpg",
       "w": 1600,
-      "h": 1069,
+      "h": 1066,
       "shape": "wide",
       "full_w": 1616,
-      "md": "thumbs/dsc08786.md.jpg",
+      "md": "thumbs/dsc08786_0_dsc08785.md.jpg",
       "md_w": 1200,
-      "shot": "1/5s \u00b7 f/5.6 \u00b7 ISO 2500 \u00b7 35mm",
-      "title": "Orange fishing boat moored at a lit pontoon at night"
+      "shot": "1/25s \u00b7 f/3.2 \u00b7 ISO 12800 \u00b7 38mm",
+      "title": "Orange fishing boat at a lit pontoon, harbour lights on still water"
     },
     {
       "thumb": "thumbs/dsc08788.jpg",
@@ -254,6 +278,18 @@
       "title": "Pinned world map asking visitors where they are from"
     },
     {
+      "thumb": "thumbs/dsc08809_1_dsc08805.jpg",
+      "full": "DSC08809_1_DSC08805.jpg",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1077,
+      "md": "thumbs/dsc08809_1_dsc08805.md.jpg",
+      "md_w": 800,
+      "shot": "0.6s \u00b7 f/8 \u00b7 ISO 80 \u00b7 24mm",
+      "title": "Candle on a checked tablecloth in a dark wood-panelled lounge"
+    },
+    {
       "thumb": "thumbs/dsc08810.jpg",
       "full": "DSC08810.JPG",
       "w": 1069,
@@ -336,6 +372,18 @@
       "md_w": 802,
       "shot": "1/160s \u00b7 f/4 \u00b7 ISO 250 \u00b7 64mm",
       "title": "Grinning troll beside a shop board of groceries and sweaters"
+    },
+    {
+      "thumb": "thumbs/dsc08832_1_dsc08841.jpg",
+      "full": "DSC08832_1_DSC08841.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc08832_1_dsc08841.md.jpg",
+      "md_w": 1200,
+      "shot": "1/60s \u00b7 f/4 \u00b7 ISO 100 \u00b7 51mm",
+      "title": "Narrow bridge road leading out of Henningsv\u00e6r below a rocky peak"
     }
   ]
 }

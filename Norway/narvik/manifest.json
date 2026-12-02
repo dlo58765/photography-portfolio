@@ -2,6 +2,30 @@
   "cover": null,
   "frames": [
     {
+      "thumb": "thumbs/0_1_img_2530.jpg",
+      "full": "0_1_IMG_2530.jpg",
+      "w": 1200,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1212,
+      "md": "thumbs/0_1_img_2530.md.jpg",
+      "md_w": 900,
+      "shot": "1/142s \u00b7 f/2.8 \u00b7 ISO 25 \u00b7 77mm",
+      "title": "H\u00e5logaland Bridge tower on the road into Narvik"
+    },
+    {
+      "thumb": "thumbs/0_2_dsc09113.jpg",
+      "full": "0_2_DSC09113.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/0_2_dsc09113.md.jpg",
+      "md_w": 1200,
+      "shot": "1/160s \u00b7 f/4 \u00b7 ISO 4000 \u00b7 58mm",
+      "title": "Antler chandelier glowing against a dusk window over Narvik"
+    },
+    {
       "thumb": "thumbs/dsc09120.jpg",
       "full": "DSC09120.JPG",
       "w": 1600,
@@ -12,6 +36,18 @@
       "md_w": 1200,
       "shot": "1/200s \u00b7 f/5.6 \u00b7 ISO 5000 \u00b7 200mm",
       "title": "Dark conifers and a distant snowy range in twilight"
+    },
+    {
+      "thumb": "thumbs/dsc09120_1_dsc09123.jpg",
+      "full": "DSC09120_1_DSC09123.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc09120_1_dsc09123.md.jpg",
+      "md_w": 1200,
+      "shot": "1/15s \u00b7 f/4 \u00b7 ISO 12800 \u00b7 53mm",
+      "title": "Narvik's lights along the fjord at blue hour"
     },
     {
       "thumb": "thumbs/dsc09130.jpg",
@@ -110,6 +146,18 @@
       "title": "Toddler in a bobble hat among plaza benches"
     },
     {
+      "thumb": "thumbs/dsc09168_1_img_2630.jpg",
+      "full": "DSC09168_1_IMG_2630.jpg",
+      "w": 1600,
+      "h": 1200,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc09168_1_img_2630.md.jpg",
+      "md_w": 1200,
+      "shot": "1/21s \u00b7 f/1.8 \u00b7 ISO 1000 \u00b7 24mm",
+      "title": "Field guns and wartime photographs in the War Museum hall"
+    },
+    {
       "thumb": "thumbs/dsc09172.jpg",
       "full": "DSC09172.JPG",
       "w": 1600,
@@ -170,16 +218,100 @@
       "title": "Bronze sleeping baby on a stone plinth by the street"
     },
     {
-      "thumb": "thumbs/dsc09196.jpg",
-      "full": "DSC09196.JPG",
+      "thumb": "thumbs/dsc09187_1_dsc09189.jpg",
+      "full": "DSC09187_1_DSC09189.jpg",
       "w": 1600,
-      "h": 1069,
+      "h": 1066,
       "shape": "wide",
       "full_w": 1616,
-      "md": "thumbs/dsc09196.md.jpg",
+      "md": "thumbs/dsc09187_1_dsc09189.md.jpg",
       "md_w": 1200,
-      "shot": "1/160s \u00b7 f/5.6 \u00b7 ISO 500 \u00b7 156mm",
-      "title": "Rooftops in warm low sun above the fjord"
+      "shot": "1/100s \u00b7 f/4.5 \u00b7 ISO 100 \u00b7 55mm",
+      "title": "Turf-roofed wooden cabin under pines in low afternoon sun"
+    },
+    {
+      "thumb": "thumbs/dsc09196_0_dsc09197.jpg",
+      "full": "DSC09196_0_DSC09197.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc09196_0_dsc09197.md.jpg",
+      "md_w": 1200,
+      "shot": "1/200s \u00b7 f/5.6 \u00b7 ISO 800 \u00b7 200mm",
+      "title": "H\u00e5logaland Bridge beyond rooftops in warm evening light"
+    },
+    {
+      "thumb": "thumbs/dsc09196_1_dsc09198.jpg",
+      "full": "DSC09196_1_DSC09198.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc09196_1_dsc09198.md.jpg",
+      "md_w": 1200,
+      "shot": "1/160s \u00b7 f/4.5 \u00b7 ISO 320 \u00b7 103mm",
+      "title": "Ofotfjord in silver evening light above the town's rooftops"
+    },
+    {
+      "thumb": "thumbs/dsc09196_2_dsc09212.jpg",
+      "full": "DSC09196_2_DSC09212.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc09196_2_dsc09212.md.jpg",
+      "md_w": 1200,
+      "shot": "1/100s \u00b7 f/4 \u00b7 ISO 2500 \u00b7 54mm",
+      "title": "Watching dusk settle over the Ofotfjord from the balcony"
+    },
+    {
+      "thumb": "thumbs/dsc09196_3_dsc09231.jpg",
+      "full": "DSC09196_3_DSC09231.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc09196_3_dsc09231.md.jpg",
+      "md_w": 1200,
+      "shot": "2s \u00b7 f/2.8 \u00b7 ISO 3200 \u00b7 24mm",
+      "title": "Aurora swirling over the lit town and the fjord"
+    },
+    {
+      "thumb": "thumbs/dsc09196_4_dsc09236.jpg",
+      "full": "DSC09196_4_DSC09236.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc09196_4_dsc09236.md.jpg",
+      "md_w": 1200,
+      "shot": "2.5s \u00b7 f/3.5 \u00b7 ISO 1600 \u00b7 24mm",
+      "title": "Hooded figure on the balcony beneath a band of aurora"
+    },
+    {
+      "thumb": "thumbs/dsc09196_5_dsc09242.jpg",
+      "full": "DSC09196_5_DSC09242.jpg",
+      "w": 1066,
+      "h": 1600,
+      "shape": "portrait",
+      "full_w": 1077,
+      "md": "thumbs/dsc09196_5_dsc09242.md.jpg",
+      "md_w": 800,
+      "shot": "1s \u00b7 f/1.8 \u00b7 ISO 1250 \u00b7 24mm",
+      "title": "Aurora curling above a bare tree and the town lights"
+    },
+    {
+      "thumb": "thumbs/dsc09196_6_dsc09292.jpg",
+      "full": "DSC09196_6_DSC09292.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/dsc09196_6_dsc09292.md.jpg",
+      "md_w": 1200,
+      "shot": "1.6s \u00b7 f/1.8 \u00b7 ISO 1250 \u00b7 24mm",
+      "title": "Watching the aurora over Narvik's lights after midnight"
     }
   ]
 }

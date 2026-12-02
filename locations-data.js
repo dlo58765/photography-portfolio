@@ -1,15 +1,19 @@
 // 挪威地點坐標數據
 const LOCATIONS_DATA = {
-    "harstad": { lat: 68.7933, lng: 16.5436, name: "Harstad", number: "03" },
-    "henningsvaer": { lat: 68.1397, lng: 13.5783, name: "Henningsvær", number: "07" },
-    "mannen": { lat: 68.4522, lng: 14.8975, name: "Mannen", number: "05" },
-    "narvik": { lat: 68.4397, lng: 17.4228, name: "Narvik", number: "10" },
-    "reine": { lat: 67.9319, lng: 13.0906, name: "Reine", number: "06" },
-    "senja": { lat: 69.5361, lng: 17.5192, name: "Senja", number: "02" },
-    "sortland": { lat: 68.6931, lng: 15.4933, name: "Sortland", number: "09" },
-    "svolvaer": { lat: 68.2414, lng: 14.5711, name: "Svolvær", number: "04" },
-    "tjeldbergtinden": { lat: 68.2195, lng: 14.4583, name: "Tjeldbergtinden", number: "08" },
-    "tromso": { lat: 69.6492, lng: 18.9553, name: "Tromsø", number: "01" }
+    "tromso":          { lat: 69.6492, lng: 18.9553, name: "Tromsø", number: "01" },
+    "kvaloya":         { lat: 69.6930, lng: 18.6160, name: "Kvaløya", number: "02" },
+    "senja":           { lat: 69.5361, lng: 17.5192, name: "Senja", number: "03" },
+    "frovaghamn":      { lat: 69.0761, lng: 17.0502, name: "Frovåghamn", number: "04" },
+    "harstad":         { lat: 68.7933, lng: 16.5436, name: "Harstad", number: "05" },
+    "svolvaer":        { lat: 68.2414, lng: 14.5711, name: "Svolvær", number: "06" },
+    "trollfjord":      { lat: 68.3640, lng: 14.9550, name: "Trollfjord", number: "07" },
+    "stamsund":        { lat: 68.1257, lng: 13.8580, name: "Stamsund", number: "08" },
+    "mannen":          { lat: 68.2000, lng: 13.5200, name: "Mannen", number: "09" },
+    "reine":           { lat: 67.9319, lng: 13.0906, name: "Reine", number: "10" },
+    "henningsvaer":    { lat: 68.1550, lng: 14.2030, name: "Henningsvær", number: "11" },
+    "tjeldbergtinden": { lat: 68.2290, lng: 14.5040, name: "Tjeldbergtinden", number: "12" },
+    "sortland":        { lat: 68.6931, lng: 15.4933, name: "Sortland", number: "13" },
+    "narvik":          { lat: 68.4397, lng: 17.4228, name: "Narvik", number: "14" }
 };
 
 // 冰島地點坐標數據 — key 對應 Iceland/<slug>/ 資料夾名稱

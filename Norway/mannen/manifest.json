@@ -2,52 +2,16 @@
   "cover": null,
   "frames": [
     {
-      "thumb": "thumbs/01.jpg",
-      "full": "01.jpg",
+      "thumb": "thumbs/04_0_dsc07661.jpg",
+      "full": "04_0_DSC07661.jpg",
       "w": 1600,
-      "h": 1069,
+      "h": 1066,
       "shape": "wide",
       "full_w": 1616,
-      "md": "thumbs/01.md.jpg",
+      "md": "thumbs/04_0_dsc07661.md.jpg",
       "md_w": 1200,
-      "shot": "1/125s \u00b7 f/9 \u00b7 ISO 100 \u00b7 36mm",
-      "title": "Harbour warehouse on wooden piles below a sunlit peak"
-    },
-    {
-      "thumb": "thumbs/02.jpg",
-      "full": "02.jpg",
-      "w": 1600,
-      "h": 1069,
-      "shape": "wide",
-      "full_w": 1616,
-      "md": "thumbs/02.md.jpg",
-      "md_w": 1200,
-      "shot": "1/640s \u00b7 f/13 \u00b7 ISO 1000 \u00b7 142mm",
-      "title": "Hooded walker on the porch of a red cabin"
-    },
-    {
-      "thumb": "thumbs/03.jpg",
-      "full": "03.jpg",
-      "w": 1600,
-      "h": 1069,
-      "shape": "wide",
-      "full_w": 1616,
-      "md": "thumbs/03.md.jpg",
-      "md_w": 1200,
-      "shot": "1/200s \u00b7 f/8 \u00b7 ISO 160 \u00b7 175mm",
-      "title": "Red trawler at the quay, small boat heading in"
-    },
-    {
-      "thumb": "thumbs/04.jpg",
-      "full": "04.jpg",
-      "w": 1600,
-      "h": 1069,
-      "shape": "wide",
-      "full_w": 1616,
-      "md": "thumbs/04.md.jpg",
-      "md_w": 1200,
-      "shot": "1/500s \u00b7 f/10 \u00b7 ISO 640 \u00b7 28mm",
-      "title": "Frozen lake below snow-covered peaks, seen from the car"
+      "shot": "1/500s \u00b7 f/10 \u00b7 ISO 640 \u00b7 55mm",
+      "title": "Frozen lake below snow-covered peaks under low cloud"
     },
     {
       "thumb": "thumbs/05.jpg",
@@ -86,6 +50,18 @@
       "title": "Snow-streaked mountain above a valley settlement in low sun"
     },
     {
+      "thumb": "thumbs/07_1_dsc07719.jpg",
+      "full": "07_1_DSC07719.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/07_1_dsc07719.md.jpg",
+      "md_w": 1200,
+      "shot": "1/160s \u00b7 f/10 \u00b7 ISO 100 \u00b7 31mm",
+      "title": "Hiker on the icy coast road above a turquoise bay"
+    },
+    {
       "thumb": "thumbs/08.jpg",
       "full": "08.jpg",
       "w": 1600,
@@ -98,16 +74,16 @@
       "title": "Low sun glittering on the bay beside a rocky shore"
     },
     {
-      "thumb": "thumbs/09.jpg",
-      "full": "09.jpg",
+      "thumb": "thumbs/09_0_dsc07691.jpg",
+      "full": "09_0_DSC07691.jpg",
       "w": 1600,
-      "h": 1069,
+      "h": 1066,
       "shape": "wide",
       "full_w": 1616,
-      "md": "thumbs/09.md.jpg",
+      "md": "thumbs/09_0_dsc07691.md.jpg",
       "md_w": 1200,
-      "shot": "1/2500s \u00b7 f/5 \u00b7 ISO 640 \u00b7 117mm",
-      "title": "Grassy headland over choppy water and distant mountains"
+      "shot": "1/160s \u00b7 f/6.3 \u00b7 ISO 100 \u00b7 104mm",
+      "title": "Turquoise bay and rocky shore below snowy peaks"
     },
     {
       "thumb": "thumbs/10.jpg",
@@ -122,6 +98,18 @@
       "title": "Russet grass slope above the bay under drifting clouds"
     },
     {
+      "thumb": "thumbs/10_1_dsc07764.jpg",
+      "full": "10_1_DSC07764.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/10_1_dsc07764.md.jpg",
+      "md_w": 1200,
+      "shot": "1/8000s \u00b7 f/4.5 \u00b7 ISO 640 \u00b7 94mm",
+      "title": "Snow squall sweeping over a dark headland"
+    },
+    {
       "thumb": "thumbs/11.jpg",
       "full": "11.jpg",
       "w": 1600,
@@ -134,6 +122,18 @@
       "title": "Moss and low shrubs on a ledge above rough water"
     },
     {
+      "thumb": "thumbs/11_1_dsc07836.jpg",
+      "full": "11_1_DSC07836.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/11_1_dsc07836.md.jpg",
+      "md_w": 1200,
+      "shot": "1/320s \u00b7 f/6.3 \u00b7 ISO 200 \u00b7 200mm",
+      "title": "Two walkers on the coast path below a snowy massif"
+    },
+    {
       "thumb": "thumbs/12.jpg",
       "full": "12.jpg",
       "w": 1600,
@@ -144,6 +144,18 @@
       "md_w": 1200,
       "shot": "1/200s \u00b7 f/5.6 \u00b7 ISO 125 \u00b7 200mm",
       "title": "Hikers on a snow-patched trail beneath a rock wall"
+    },
+    {
+      "thumb": "thumbs/12_1_dsc07881.jpg",
+      "full": "12_1_DSC07881.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/12_1_dsc07881.md.jpg",
+      "md_w": 1200,
+      "shot": "1/100s \u00b7 f/7.1 \u00b7 ISO 100 \u00b7 49mm",
+      "title": "Golden grassland and Uttakleiv beach under a passing shower"
     },
     {
       "thumb": "thumbs/13.jpg",
@@ -218,16 +230,28 @@
       "title": "Snowy trail between boulders, the open sea beyond"
     },
     {
-      "thumb": "thumbs/19.jpg",
-      "full": "19.jpg",
+      "thumb": "thumbs/18_1_dsc07960.jpg",
+      "full": "18_1_DSC07960.jpg",
       "w": 1600,
-      "h": 1069,
+      "h": 1066,
       "shape": "wide",
       "full_w": 1616,
-      "md": "thumbs/19.md.jpg",
+      "md": "thumbs/18_1_dsc07960.md.jpg",
       "md_w": 1200,
-      "shot": "1/160s \u00b7 f/8 \u00b7 ISO 100 \u00b7 82mm",
-      "title": "Pale light breaking over snowy peaks and a dark island"
+      "shot": "1/125s \u00b7 f/9 \u00b7 ISO 100 \u00b7 28mm",
+      "title": "Frozen lake and road winding through a snowy valley"
+    },
+    {
+      "thumb": "thumbs/19_0_dsc08000.jpg",
+      "full": "19_0_DSC08000.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/19_0_dsc08000.md.jpg",
+      "md_w": 1200,
+      "shot": "1/125s \u00b7 f/6.3 \u00b7 ISO 100 \u00b7 64mm",
+      "title": "Sunbeams over the peaks and Haukland's white-sand bay"
     },
     {
       "thumb": "thumbs/20.jpg",
@@ -266,64 +290,16 @@
       "title": "Hikers with poles climbing a snowy trail above the beach"
     },
     {
-      "thumb": "thumbs/23.jpg",
-      "full": "23.jpg",
+      "thumb": "thumbs/22_1_dsc08128.jpg",
+      "full": "22_1_DSC08128.jpg",
       "w": 1600,
-      "h": 1069,
+      "h": 1066,
       "shape": "wide",
       "full_w": 1616,
-      "md": "thumbs/23.md.jpg",
+      "md": "thumbs/22_1_dsc08128.md.jpg",
       "md_w": 1200,
-      "shot": "1/1000s \u00b7 f/5.6 \u00b7 ISO 1600 \u00b7 200mm",
-      "title": "Gulls wheeling around a red trawler at dusk"
-    },
-    {
-      "thumb": "thumbs/24.jpg",
-      "full": "24.jpg",
-      "w": 1600,
-      "h": 1069,
-      "shape": "wide",
-      "full_w": 1616,
-      "md": "thumbs/24.md.jpg",
-      "md_w": 1200,
-      "shot": "1/50s \u00b7 f/8 \u00b7 ISO 640 \u00b7 56mm",
-      "title": "Red cabins on a stone seawall below a rocky peak"
-    },
-    {
-      "thumb": "thumbs/25.jpg",
-      "full": "25.jpg",
-      "w": 1069,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1080,
-      "md": "thumbs/25.md.jpg",
-      "md_w": 802,
-      "shot": "1/160s \u00b7 f/4 \u00b7 ISO 250 \u00b7 50mm",
-      "title": "Smooth rock shore and pools at dusk, snowy peak beyond"
-    },
-    {
-      "thumb": "thumbs/26.jpg",
-      "full": "26.jpg",
-      "w": 1069,
-      "h": 1600,
-      "shape": "portrait",
-      "full_w": 1080,
-      "md": "thumbs/26.md.jpg",
-      "md_w": 802,
-      "shot": "1/4s \u00b7 f/4.5 \u00b7 ISO 500 \u00b7 24mm",
-      "title": "Glass fishing floats wrapped in rope netting"
-    },
-    {
-      "thumb": "thumbs/27.jpg",
-      "full": "27.jpg",
-      "w": 1600,
-      "h": 1069,
-      "shape": "wide",
-      "full_w": 1616,
-      "md": "thumbs/27.md.jpg",
-      "md_w": 1200,
-      "shot": "1/60s \u00b7 f/4 \u00b7 ISO 200 \u00b7 24mm",
-      "title": "Kitchen window looking out on red cabins"
+      "shot": "1/100s \u00b7 f/11 \u00b7 ISO 250 \u00b7 28mm",
+      "title": "Hiker on a path toward a cloud-capped mountain cirque"
     }
   ]
 }
