@@ -9,11 +9,12 @@ const LOCATIONS_DATA = {
     "trollfjord":      { lat: 68.3640, lng: 14.9550, name: "Trollfjord", number: "07" },
     "stamsund":        { lat: 68.1257, lng: 13.8580, name: "Stamsund", number: "08" },
     "mannen":          { lat: 68.2000, lng: 13.5200, name: "Mannen", number: "09" },
-    "reine":           { lat: 67.9319, lng: 13.0906, name: "Reine", number: "10" },
-    "henningsvaer":    { lat: 68.1550, lng: 14.2030, name: "Henningsvær", number: "11" },
-    "tjeldbergtinden": { lat: 68.2290, lng: 14.5040, name: "Tjeldbergtinden", number: "12" },
-    "sortland":        { lat: 68.6931, lng: 15.4933, name: "Sortland", number: "13" },
-    "narvik":          { lat: 68.4397, lng: 17.4228, name: "Narvik", number: "14" }
+    "kyllingdalen":    { lat: 68.0846, lng: 13.5319, name: "Kyllingdalen", number: "10" },
+    "reine":           { lat: 67.9319, lng: 13.0906, name: "Reine", number: "11" },
+    "henningsvaer":    { lat: 68.1550, lng: 14.2030, name: "Henningsvær", number: "12" },
+    "tjeldbergtinden": { lat: 68.2290, lng: 14.5040, name: "Tjeldbergtinden", number: "13" },
+    "sortland":        { lat: 68.6931, lng: 15.4933, name: "Sortland", number: "14" },
+    "narvik":          { lat: 68.4397, lng: 17.4228, name: "Narvik", number: "15" }
 };
 
 // 冰島地點坐標數據 — key 對應 Iceland/<slug>/ 資料夾名稱

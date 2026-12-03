@@ -395,6 +395,24 @@
   observeReveals();
   initChapterRail();
 
+  // ===== Sticky intros: only pin the ones that fit under the fixed buttons =====
+  // Must match `.chapter-intro { top }` in styles.css; 24px keeps a gap at the bottom.
+  const INTRO_TOP = 96;
+  function fitStickyIntros() {
+    const room = window.innerHeight - INTRO_TOP - 24;
+    document.querySelectorAll('.chapter-intro').forEach((intro) => {
+      intro.classList.toggle('is-tall', intro.offsetHeight > room);
+    });
+  }
+  let fitQueued = false;
+  window.addEventListener('resize', () => {
+    if (fitQueued) return;
+    fitQueued = true;
+    requestAnimationFrame(() => { fitQueued = false; fitStickyIntros(); });
+  });
+  fitStickyIntros();
+  if (document.fonts) document.fonts.ready.then(fitStickyIntros);
+
   // ===== Handle URL hash to scroll to chapter =====
   if (window.location.hash) {
     const target = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));

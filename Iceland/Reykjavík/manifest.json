@@ -14,7 +14,7 @@
     },
     {
       "thumb": "thumbs/1.jpg",
-      "full": "thumbs/1.lg.jpg",
+      "full": "1.JPG",
       "w": 1600,
       "h": 900,
       "shape": "wide",
@@ -30,7 +30,7 @@
       "w": 900,
       "h": 1600,
       "shape": "portrait",
-      "full_w": 2268,
+      "full_w": 1440,
       "md": "thumbs/2.md.jpg",
       "md_w": 675,
       "shot": "1/99s \u00b7 f/2.8 \u00b7 ISO 50 \u00b7 77mm",
@@ -38,7 +38,7 @@
     },
     {
       "thumb": "thumbs/2_1_8.jpg",
-      "full": "thumbs/2_1_8.lg.jpg",
+      "full": "2_1_8.JPG",
       "w": 1600,
       "h": 1200,
       "shape": "wide",

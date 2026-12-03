@@ -1,0 +1,101 @@
+{
+  "cover": null,
+  "frames": [
+    {
+      "thumb": "thumbs/01_dsc08131.jpg",
+      "full": "01_DSC08131.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/01_dsc08131.md.jpg",
+      "md_w": 1200,
+      "shot": "1/100s \u00b7 f/11 \u00b7 ISO 250 \u00b7 33mm",
+      "title": "Walking the path toward the cloud-capped cirque"
+    },
+    {
+      "thumb": "thumbs/02_dsc08115.jpg",
+      "full": "02_DSC08115.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/02_dsc08115.md.jpg",
+      "md_w": 1200,
+      "shot": "1/125s \u00b7 f/8 \u00b7 ISO 125 \u00b7 84mm",
+      "title": "A snow-filled cirque above a farm in the valley"
+    },
+    {
+      "thumb": "thumbs/03_dsc08116.jpg",
+      "full": "03_DSC08116.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/03_dsc08116.md.jpg",
+      "md_w": 1200,
+      "shot": "1/125s \u00b7 f/8 \u00b7 ISO 125 \u00b7 33mm",
+      "title": "Jagged peak above the icy edge of the lake"
+    },
+    {
+      "thumb": "thumbs/04_dsc08118.jpg",
+      "full": "04_DSC08118.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/04_dsc08118.md.jpg",
+      "md_w": 1200,
+      "shot": "1/100s \u00b7 f/6.3 \u00b7 ISO 100 \u00b7 28mm",
+      "title": "A stream running down the path toward the peaks"
+    },
+    {
+      "thumb": "thumbs/05_dsc08121.jpg",
+      "full": "05_DSC08121.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/05_dsc08121.md.jpg",
+      "md_w": 1200,
+      "shot": "1/100s \u00b7 f/6.3 \u00b7 ISO 100 \u00b7 28mm",
+      "title": "Red barn below a sharp snowy peak"
+    },
+    {
+      "thumb": "thumbs/06_dsc08165.jpg",
+      "full": "06_DSC08165.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/06_dsc08165.md.jpg",
+      "md_w": 1200,
+      "shot": "1/125s \u00b7 f/14 \u00b7 ISO 320 \u00b7 64mm",
+      "title": "Frozen lakes and dark spruce below the mountains"
+    },
+    {
+      "thumb": "thumbs/07_dsc08166.jpg",
+      "full": "07_DSC08166.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/07_dsc08166.md.jpg",
+      "md_w": 1200,
+      "shot": "1/100s \u00b7 f/14 \u00b7 ISO 320 \u00b7 89mm",
+      "title": "Looking out over the islands toward the open sea"
+    },
+    {
+      "thumb": "thumbs/08_dsc08182.jpg",
+      "full": "08_DSC08182.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/08_dsc08182.md.jpg",
+      "md_w": 1200,
+      "shot": "1/125s \u00b7 f/5.6 \u00b7 ISO 100 \u00b7 92mm",
+      "title": "Farmhouses above the frozen lake, Ballstad harbour beyond"
+    }
+  ]
+}

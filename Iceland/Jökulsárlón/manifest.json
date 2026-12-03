@@ -14,7 +14,7 @@
     },
     {
       "thumb": "thumbs/2.jpg",
-      "full": "thumbs/2.lg.jpg",
+      "full": "2.JPG",
       "w": 1600,
       "h": 1067,
       "shape": "wide",
@@ -38,7 +38,7 @@
     },
     {
       "thumb": "thumbs/4.jpg",
-      "full": "thumbs/4.lg.jpg",
+      "full": "4.JPG",
       "w": 1067,
       "h": 1600,
       "shape": "portrait",
@@ -243,7 +243,7 @@
     },
     {
       "thumb": "thumbs/17.jpg",
-      "full": "thumbs/17.lg.jpg",
+      "full": "17.JPG",
       "w": 1600,
       "h": 1067,
       "shape": "wide",
@@ -255,7 +255,7 @@
     },
     {
       "thumb": "thumbs/18.jpg",
-      "full": "thumbs/18.lg.jpg",
+      "full": "18.JPG",
       "w": 1600,
       "h": 1067,
       "shape": "wide",
@@ -300,7 +300,7 @@
     },
     {
       "thumb": "thumbs/23.jpg",
-      "full": "thumbs/23.lg.jpg",
+      "full": "23.JPG",
       "w": 1067,
       "h": 1600,
       "shape": "portrait",

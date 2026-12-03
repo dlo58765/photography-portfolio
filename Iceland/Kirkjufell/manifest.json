@@ -74,7 +74,7 @@
     },
     {
       "thumb": "thumbs/6.jpg",
-      "full": "thumbs/6.lg.jpg",
+      "full": "6.JPG",
       "w": 1200,
       "h": 1600,
       "shape": "portrait",
@@ -110,7 +110,7 @@
     },
     {
       "thumb": "thumbs/8.jpg",
-      "full": "thumbs/8.lg.jpg",
+      "full": "8.JPG",
       "w": 1200,
       "h": 1600,
       "shape": "portrait",
@@ -126,7 +126,7 @@
       "w": 1200,
       "h": 1600,
       "shape": "portrait",
-      "full_w": 3024,
+      "full_w": 1920,
       "md": "thumbs/9.md.jpg",
       "md_w": 900,
       "shot": "1/854s \u00b7 f/1.8 \u00b7 ISO 64 \u00b7 48mm",

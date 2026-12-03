@@ -3,7 +3,7 @@
   "frames": [
     {
       "thumb": "thumbs/01.jpg",
-      "full": "thumbs/01.lg.jpg",
+      "full": "01.jpg",
       "w": 1067,
       "h": 1600,
       "shape": "portrait",
@@ -168,6 +168,30 @@
       "md_w": 1200,
       "shot": "1/125s \u00b7 f/8 \u00b7 ISO 100 \u00b7 36mm",
       "title": "Hikers on the slope above the city and strait"
+    },
+    {
+      "thumb": "thumbs/08_1_dsc06065.jpg",
+      "full": "08_1_DSC06065.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/08_1_dsc06065.md.jpg",
+      "md_w": 1200,
+      "shot": "1/200s \u00b7 f/5.6 \u00b7 ISO 125 \u00b7 163mm",
+      "title": "Troms\u00f8 Bridge and the Arctic Cathedral from the mountainside"
+    },
+    {
+      "thumb": "thumbs/08_2_dsc06071.jpg",
+      "full": "08_2_DSC06071.jpg",
+      "w": 1600,
+      "h": 1066,
+      "shape": "wide",
+      "full_w": 1616,
+      "md": "thumbs/08_2_dsc06071.md.jpg",
+      "md_w": 1200,
+      "shot": "1/125s \u00b7 f/5 \u00b7 ISO 100 \u00b7 113mm",
+      "title": "Resting on a snowy ledge above the city and the strait"
     },
     {
       "thumb": "thumbs/09.jpg",

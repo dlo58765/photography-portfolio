@@ -3,7 +3,7 @@
   "frames": [
     {
       "thumb": "thumbs/1.jpg",
-      "full": "thumbs/1.lg.jpg",
+      "full": "1.JPG",
       "w": 1600,
       "h": 1067,
       "shape": "wide",
@@ -15,7 +15,7 @@
     },
     {
       "thumb": "thumbs/2.jpg",
-      "full": "thumbs/2.lg.jpg",
+      "full": "2.JPG",
       "w": 1600,
       "h": 1067,
       "shape": "wide",
@@ -39,7 +39,7 @@
     },
     {
       "thumb": "thumbs/3.jpg",
-      "full": "thumbs/3.lg.jpg",
+      "full": "3.JPG",
       "w": 1600,
       "h": 1200,
       "shape": "wide",

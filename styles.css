@@ -495,7 +495,8 @@ html.gallery-page main {
   min-height: 78vh;
   display: flex;
   align-items: flex-end;
-  padding: 0 8vw 8vh;
+  /* Top padding keeps a tall hero clear of the fixed Back link and map button. */
+  padding: 96px 8vw 8vh;
   overflow: hidden;
   isolation: isolate;
 }
@@ -879,10 +880,14 @@ html.gallery-page body::before {
   pointer-events: none;
 }
 
+/* Pinned below the fixed Back link and map button (both end ~77px down).
+   gallery.js adds .is-tall to an intro that would not fit under that line,
+   so it scrolls with the page instead of hiding its own notes. */
 .chapter-intro {
   position: sticky;
-  top: 40px;
+  top: 96px;
 }
+.chapter-intro.is-tall { position: static; }
 .chapter-intro .eyebrow {
   margin-bottom: 20px;
   color: var(--accent);
@@ -1030,7 +1035,7 @@ html.gallery-page body::before {
 @media (max-width: 640px) {
   .gallery-back { top: 18px; left: 24px; }
   .gallery-map { top: 18px; right: 24px; }
-  .gallery-hero { padding: 0 24px 8vh; min-height: 70vh; }
+  .gallery-hero { padding: 80px 24px 8vh; min-height: 70vh; }
   .gallery-meta { gap: 20px; }
 }
 
