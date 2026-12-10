@@ -881,13 +881,13 @@ html.gallery-page body::before {
 }
 
 /* Pinned below the fixed Back link and map button (both end ~77px down).
-   gallery.js adds .is-tall to an intro that would not fit under that line,
-   so it scrolls with the page instead of hiding its own notes. */
+   An intro taller than the window gets a negative `top` from gallery.js:
+   it scrolls normally until its last line is on screen, then pins there,
+   so no notes are ever hidden. */
 .chapter-intro {
   position: sticky;
   top: 96px;
 }
-.chapter-intro.is-tall { position: static; }
 .chapter-intro .eyebrow {
   margin-bottom: 20px;
   color: var(--accent);

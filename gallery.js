@@ -395,13 +395,17 @@
   observeReveals();
   initChapterRail();
 
-  // ===== Sticky intros: only pin the ones that fit under the fixed buttons =====
-  // Must match `.chapter-intro { top }` in styles.css; 24px keeps a gap at the bottom.
+  // ===== Sticky intros =====
+  // One that fits under the fixed buttons pins at INTRO_TOP (must match
+  // `.chapter-intro { top }` in styles.css). A taller one pins by its bottom
+  // edge instead (a negative top): it scrolls until its last line is on
+  // screen, then stays while the photos go by. 24px keeps a gap at the bottom.
   const INTRO_TOP = 96;
   function fitStickyIntros() {
     const room = window.innerHeight - INTRO_TOP - 24;
     document.querySelectorAll('.chapter-intro').forEach((intro) => {
-      intro.classList.toggle('is-tall', intro.offsetHeight > room);
+      const h = intro.offsetHeight;
+      intro.style.top = h > room ? `${window.innerHeight - h - 24}px` : '';
     });
   }
   let fitQueued = false;
